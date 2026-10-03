@@ -1,4 +1,4 @@
-# Photography inquiry tracker — LIVE
+# Photography inquiry tracker: LIVE
 **Canonical state for every open inquiry and every booked client's next milestone.**
 Updated: 3 October 2026 (Yusuf proposal inquiry in, Selina selections in, Chic contract built). Jodie maintains this. It opens every morning brief.
 Cadence and templates: `.claude/templates/inquiry-follow-up-playbook.md`
@@ -28,7 +28,7 @@ Both confirmed silent by Hadi on 29 Sept. Drafts ready.
 
 ---
 
-## BOOKED — next milestone
+## BOOKED: next milestone
 
 | Who | Event | Status | Next milestone | When |
 |---|---|---|---|---|
@@ -46,8 +46,8 @@ Both confirmed silent by Hadi on 29 Sept. Drafts ready.
 | **Arijit Deb & Raima Banerjee** | **LOST.** Said yes 21 Sept, asked for next steps, booking link sent, no payment, no reply. Shoot date 23 Sept passed. | 29 Sept | **Hadi's read (29 Sept): they opened the email, the link and the proposal, then went quiet. Their plans likely changed.** So this was probably a decision rather than an oversight, and a follow-up may not have converted it. What a day-1 call WOULD have done is tell us why, which is worth knowing. Still the Track C stage that killed LaMure, still no mechanism at the time. £680. |
 | **Michael Curtis & Carly** | **LOST.** Silent since our reply 4 Sept. Day-5 phone trigger written into the priorities file, never fired. Shoot dates 23/24 Sept passed. | 29 Sept | **Track B failure.** Fixed travel dates from Orlando. The one lead type where email alone never works, and email alone is what they got. £680. |
 | John Waite & Oksana Ryjouk | Silent since 24 Aug (36 days). 10 Jul 2027 wedding. Day-14 close-out never sent. | 29 Sept | Close out properly or leave dormant. Hadi's call. Wedding is 9 months out so a Track A close-out email costs nothing and may reopen it. |
-| Implant + Perio Clinic (agency) | Parked. One-line touch diarised first week of Jan 2027. | 14 Sept | — |
-| Kanaka, Samantha, Maria, Andrey (scam) | Lost / closed earlier | — | — |
+| Implant + Perio Clinic (agency) | Parked. One-line touch diarised first week of Jan 2027. | 14 Sept | n/a |
+| Kanaka, Samantha, Maria, Andrey (scam) | Lost / closed earlier | n/a | n/a |
 
 **Two bookings lost to our own silence in September. £1,360.** Neither couple said no. Neither was asked twice.
 
