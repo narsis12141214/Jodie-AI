@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steva Questionnaire</title>
+<style>
+  :root{
+    --cream:#FBF6EE; --cream-dk:#F3EBDD; --charcoal:#1A1613; --ink:#2A2320;
+    --body:#3A322D; --gold:#B8945A; --gold-dk:#8F6E3A; --taupe:#8A7A6D;
+    --hair:#E4D8C6; --white:#fff; --warn:#8a3a2a; --warn-bg:#fdf3f0;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+    --serif:ui-serif,Georgia,"Iowan Old Style","Times New Roman",serif;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--cream); color:var(--body);
+    font:16px/1.65 var(--sans); -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:780px; margin:0 auto; padding:0 16px 80px}
+
+  header{
+    background:var(--charcoal); color:var(--cream); margin:0 -16px 28px;
+    padding:26px 24px 22px; border-bottom:2px solid var(--gold);
+  }
+  header .eyebrow{
+    font-size:11px; letter-spacing:.18em; text-transform:uppercase;
+    color:var(--gold); margin:0 0 8px;
+  }
+  header h1{font:600 24px/1.25 var(--serif); margin:0 0 10px; color:var(--cream)}
+  header .facts{font-size:13px; color:#C9BDAD; margin:0}
+  header .facts b{color:var(--cream)}
+
+  .bar{
+    display:flex; flex-wrap:wrap; gap:10px; align-items:center;
+    margin:0 0 22px;
+  }
+  button{
+    font:600 13px/1 var(--sans); letter-spacing:.02em;
+    padding:11px 16px; border-radius:3px; cursor:pointer;
+    border:1px solid var(--gold-dk); background:var(--charcoal); color:var(--cream);
+    transition:background .15s, transform .05s;
+  }
+  button:hover{background:#2a241f}
+  button:active{transform:translateY(1px)}
+  button.ghost{background:transparent; color:var(--ink); border-color:var(--hair)}
+  button.ghost:hover{background:var(--cream-dk)}
+  .hint{font-size:12.5px; color:var(--taupe)}
+
+  .label{
+    font-size:11px; letter-spacing:.16em; text-transform:uppercase;
+    color:var(--gold-dk); margin:0 0 7px; font-weight:600;
+  }
+  .subject{
+    background:var(--white); border:1px solid var(--hair);
+    border-left:3px solid var(--gold); padding:12px 14px;
+    font:15px/1.4 var(--serif); color:var(--ink); margin:0 0 26px;
+  }
+
+  /* the region that gets copied */
+  #email{
+    background:var(--white); border:1px solid var(--hair);
+    padding:34px 36px; font:16.5px/1.72 var(--serif); color:var(--ink);
+  }
+  #email p{margin:0 0 15px}
+  #email p:last-child{margin-bottom:0}
+  #email strong{color:var(--charcoal)}
+  #email .grp{
+    font:600 12px/1 var(--sans); letter-spacing:.14em; text-transform:uppercase;
+    color:var(--gold-dk); margin:30px 0 14px; padding-top:18px;
+    border-top:1px solid var(--hair);
+  }
+  #email ol{margin:0 0 15px; padding-left:24px}
+  #email ol li{margin:0 0 13px; padding-left:4px}
+  #email .opt{color:var(--taupe); font-style:italic}
+  #email hr{border:0; border-top:1px solid var(--hair); margin:26px 0}
+  #email .sig{margin-top:22px}
+
+  details.notes{
+    margin:34px 0 0; background:var(--cream-dk);
+    border:1px solid var(--hair); border-radius:3px;
+  }
+  details.notes>summary{
+    cursor:pointer; padding:14px 18px; font:600 13px/1 var(--sans);
+    letter-spacing:.04em; color:var(--ink); list-style:none;
+  }
+  details.notes>summary::-webkit-details-marker{display:none}
+  details.notes>summary::before{content:"▸ "; color:var(--gold-dk)}
+  details.notes[open]>summary::before{content:"▾ "}
+  details.notes .inner{padding:0 18px 18px; font-size:14.5px}
+  details.notes h3{
+    font:600 13px/1.3 var(--sans); letter-spacing:.03em;
+    color:var(--charcoal); margin:18px 0 6px;
+  }
+  details.notes p{margin:0 0 10px}
+  details.notes ul{margin:0 0 10px; padding-left:20px}
+  details.notes li{margin:0 0 5px}
+  .flag{
+    background:var(--warn-bg); border-left:3px solid var(--warn);
+    padding:11px 14px; margin:0 0 12px; font-size:14px; color:#5a2a1e;
+  }
+  .flag b{color:var(--warn)}
+  .tl{width:100%; border-collapse:collapse; margin:0 0 12px; font-size:14px}
+  .tl td{padding:6px 10px 6px 0; border-bottom:1px solid var(--hair); vertical-align:top}
+  .tl td:first-child{white-space:nowrap; font-weight:600; color:var(--charcoal); width:1%}
+
+  .toast{
+    position:fixed; left:50%; bottom:26px; transform:translateX(-50%) translateY(14px);
+    background:var(--charcoal); color:var(--cream); padding:12px 20px;
+    border-radius:3px; font:600 13px/1 var(--sans); border:1px solid var(--gold-dk);
+    opacity:0; pointer-events:none; transition:opacity .2s, transform .2s; z-index:9;
+  }
+  .toast.on{opacity:1; transform:translateX(-50%) translateY(0)}
+
+  @media (max-width:560px){
+    #email{padding:24px 20px; font-size:16px}
+    header h1{font-size:21px}
+  }
+  @media print{
+    body{background:#fff}
+    header{background:#fff; color:#000; border-bottom:1px solid #000}
+    header h1,header .facts b{color:#000}
+    .bar,.toast,details.notes{display:none}
+    #email{border:0; padding:0}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap" style="padding-bottom:0">
+    <p class="eyebrow">Hadi Photography London</p>
+    <h1>Steva &amp; Percy: wedding questionnaire</h1>
+    <p class="facts">
+      <b>Saturday 10 October 2026</b> &nbsp;·&nbsp; Bexleyheath, historic house + park
+      &nbsp;·&nbsp; The Bloom, 4 hours &nbsp;·&nbsp; <b>paid in full</b>
+      &nbsp;·&nbsp; <b>5 days out</b><br>
+      Reply on her existing thread &nbsp;·&nbsp; stevaalexander@icloud.com &nbsp;·&nbsp; +44 7398 764836
+    </p>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <div class="bar">
+    <button id="copyBtn">Copy the email</button>
+    <button class="ghost" id="selBtn">Select it instead</button>
+    <span class="hint">Formatting is preserved, so bold survives the paste into Gmail.</span>
+  </div>
+
+  <p class="label">Subject line</p>
+  <p class="subject">Keep her existing thread subject. Do not start a new one.</p>
+
+  <p class="label">The email</p>
+
+  <div id="email">
+    <p>Hi Steva,</p>
+
+    <p>Payment received, thank you. Everything is settled, and Saturday is fully yours.</p>
+
+    <p>Here is the questionnaire I promised. I have kept it deliberately short, because you are in the
+    last week and your attention belongs on the day itself rather than on my paperwork.</p>
+
+    <p>Everything below feeds straight into how I plan Saturday: where I am standing when you walk in,
+    who I am watching for, and what I make certain not to miss. Just reply to this email and answer in
+    line. No form to fill in. Rough answers are better than polished ones, and bullet points are
+    perfect.</p>
+
+    <p>If you can get this back to me by <strong>Wednesday</strong>, I will send you the plan for the day
+    on <strong>Thursday</strong>, along with the forecast and the exact timings, so you both know what
+    happens and when.</p>
+
+    <p class="grp">The day</p>
+    <ol>
+      <li>The venue name and full address, and the address of the park if we are using it.</li>
+      <li>What time does the ceremony start, and what time have you been asked to arrive?</li>
+      <li>Our four hours. Where would you like them to begin and end? Most couples in your position
+      either start with the arrival and the last of the getting ready and finish after the two of you
+      have had some time alone, or start at the ceremony and carry further into the celebration. Either
+      works. I would like it to be your choice rather than mine.</li>
+      <li>Has the registrar or the venue given you a timetable? Send it exactly as they wrote it,
+      however rough.</li>
+      <li>The park. Has the council come back to you, and roughly where in the day would we walk
+      over?</li>
+      <li>What happens once our four hours finish? A meal, drinks, people heading home?</li>
+    </ol>
+
+    <p class="grp">The people</p>
+    <ol start="7">
+      <li>Who will be with you? First names and how they relate to the two of you is plenty.</li>
+      <li>Which group photographs do you definitely want? List the combinations as they come to you.</li>
+      <li>Is there one person, not you and not Percy, who knows everybody and would not mind being asked
+      to gather people when it is time? A name and a mobile number if you have it. This one small thing
+      saves more time on the day than anything else.</li>
+      <li>Anyone I must not miss? Someone who has travelled a long way, someone frail, someone who
+      matters more than a list would suggest.</li>
+      <li>Anything delicate I should know? Family who are better photographed apart, or anyone being
+      remembered on the day. Only if it applies, and a single line is enough. <span class="opt">(optional)</span></li>
+    </ol>
+
+    <p class="grp">The practical part</p>
+    <ol start="12">
+      <li>Where should I arrive, and is there parking?</li>
+      <li>What are the two of you wearing? A line each, or a photograph.</li>
+      <li>Is there anything you would rather I did not photograph?</li>
+    </ol>
+
+    <p class="grp">One last thing</p>
+    <ol start="15">
+      <li>If only three photographs from the whole day survived, what would you want them to be?</li>
+    </ol>
+
+    <hr>
+
+    <p>I would still like twenty minutes on the phone before Saturday to walk through your answers,
+    whenever suits you. That planning conversation is part of what you have booked, and it is the single
+    thing that makes a day like yours run without anybody having to think about me.</p>
+
+    <p>Really looking forward to Saturday.</p>
+
+    <p class="sig">Warmly,<br>Hadi</p>
+  </div>
+
+  <details class="notes">
+    <summary>Internal notes, not part of the email</summary>
+    <div class="inner">
+
+      <h3>The timeline this sets up</h3>
+      <table class="tl">
+        <tr><td>Mon 5 Oct</td><td>Send this</td></tr>
+        <tr><td>Wed 7 Oct</td><td>Answers back from her</td></tr>
+        <tr><td>Thu 8 Oct</td><td>Plan, forecast and exact timings to her. Doubles as the 48 hour weather check.</td></tr>
+        <tr><td>Fri 9 Oct</td><td>Buffer</td></tr>
+        <tr><td>Sat 10 Oct</td><td>Wedding</td></tr>
+      </table>
+
+      <h3>Why this is not the canonical questionnaire</h3>
+      <p>The canonical wedding questionnaire is five parts and around thirty questions, built to go out
+      right after payment with weeks of runway. This wedding is in five days. The relationship discovery
+      block is cut because Hadi has photographed both of them twice already, and because it is the
+      heaviest emotional ask in wedding week. Question 15 carries the same weight on its own. Mood boards
+      are cut because a wedding's look is already decided. Camera comfort is cut because they are repeat
+      clients.</p>
+      <p>Send as plain text in the email body, not as a form. Replying inline is faster for her this
+      week than clicking into a tool.</p>
+
+      <h3>Two live risks</h3>
+      <div class="flag"><b>Question 3 is the one that matters most.</b> Four hours across a civil
+      ceremony day can be placed very differently and nobody has yet agreed where they start. If only
+      one answer comes back, this is the one you need.</div>
+      <div class="flag"><b>Question 5 is a real risk.</b> The park permit was still an application as of
+      29 September. If the council has refused it or gone quiet, the park leaves the route. Better known
+      Wednesday than Saturday morning.</div>
+      <p><b>Question 9 is the quiet winner.</b> Immediate family only makes the wrangler easy to find,
+      and having a name and number before the day means never breaking off from photographing to go and
+      collect people.</p>
+
+      <h3>Two promises still open from 13 August</h3>
+      <ul>
+        <li><b>The planning conversation.</b> Promised as around 45 minutes, diarised for the week of
+        22 September, never confirmed held. Asked for twenty here instead, because that is honest about
+        her week and the questionnaire now carries most of what the longer call was for. Needs to happen
+        Wednesday or Thursday.</li>
+        <li><b>The style and outfit guide.</b> Promised in the same email, status unknown since. Honest
+        read: too late to send, and you should not. They bought their outfits weeks ago. Arriving with an
+        outfit guide five days out reads as mistimed rather than thoughtful, and question 13 gets you
+        what you actually need. If the answer to 13 concerns you, that is a sentence in the planning
+        call, not a document.</li>
+      </ul>
+
+      <h3>Afterwards</h3>
+      <p>The full version at <code>projects/photography/02-10-26/wedding-planning-questionnaire.md</code>
+      stays as built for clients with normal runway. Keep this trimmed version as the wedding week
+      fallback, because the situation recurs whenever a wedding books late or a questionnaire slips.</p>
+
+    </div>
+  </details>
+
+</div>
+
+<div class="toast" id="toast">Copied</div>
+
+<script>
+(function(){
+  var email = document.getElementById('email');
+  var toast = document.getElementById('toast');
+  var t;
+
+  function say(msg){
+    toast.textContent = msg;
+    toast.classList.add('on');
+    clearTimeout(t);
+    t = setTimeout(function(){ toast.classList.remove('on'); }, 1900);
+  }
+
+  function selectEmail(){
+    var r = document.createRange();
+    r.selectNodeContents(email);
+    var s = window.getSelection();
+    s.removeAllRanges();
+    s.addRange(r);
+    return r;
+  }
+
+  // Plain-text version, for clients that strip formatting.
+  function plain(){
+    var out = [];
+    email.childNodes.forEach(function(n){
+      if(n.nodeType !== 1) return;
+      if(n.tagName === 'P'){
+        out.push(n.textContent.replace(/\s+/g,' ').trim());
+      } else if(n.tagName === 'OL'){
+        var start = parseInt(n.getAttribute('start') || '1', 10);
+        n.querySelectorAll('li').forEach(function(li, i){
+          out.push((start + i) + '. ' + li.textContent.replace(/\s+/g,' ').trim());
+        });
+      } else if(n.tagName === 'HR'){
+        out.push('');
+      }
+    });
+    return out.join('\n\n');
+  }
+
+  function legacyCopy(){
+    selectEmail();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch(e){ ok = false; }
+    if(ok){
+      window.getSelection().removeAllRanges();
+      say('Copied');
+    } else {
+      say('Selected. Press Cmd+C');
+    }
+  }
+
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var html = email.innerHTML;
+    if(window.ClipboardItem && navigator.clipboard && navigator.clipboard.write){
+      navigator.clipboard.write([new ClipboardItem({
+        'text/html':  new Blob([html],   {type:'text/html'}),
+        'text/plain': new Blob([plain()],{type:'text/plain'})
+      })]).then(function(){ say('Copied'); }, legacyCopy);
+    } else {
+      legacyCopy();
+    }
+  });
+
+  document.getElementById('selBtn').addEventListener('click', function(){
+    selectEmail();
+    say('Selected. Press Cmd+C');
+  });
+})();
+</script>
+</body>
+</html>
