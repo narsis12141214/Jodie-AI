@@ -1,6 +1,6 @@
 # Photography inquiry tracker: LIVE
 **Canonical state for every open inquiry and every booked client's next milestone.**
-Updated: 3 October 2026 (Yusuf proposal inquiry in, Selina selections in, Chic contract built). Jodie maintains this. It opens every morning brief.
+Updated: 5 October 2026 (Steva paid in full, wedding-week questionnaire built, Yusuf reply sent). Jodie maintains this. It opens every morning brief.
 Cadence and templates: `.claude/templates/inquiry-follow-up-playbook.md`
 
 ---
@@ -24,7 +24,7 @@ Both confirmed silent by Hadi on 29 Sept. Drafts ready.
 |---|---|---|---|---|---|---|
 | Nicole Wong & Ioannis Andoniou | 17 Jun 2027, Islington Town Hall → Underground → Royal Exchange → Waterhouse Project | The Bloom £2,300 (Glow £3,500 realistic) | A | Inquiry reply sent 21 Sept, The Bloom named, asked to hold the date | Follow-up #1 | **OVERDUE** |
 | Margareth Cartagena & Liviu Tudor | 24 May 2027 (Mon), Chelsea Old Town Hall. Wedding + pre-wedding | TBC, Glow-shaped if both | A | Discovery questions sent 21 Sept, no price yet | Follow-up #1 | **OVERDUE** |
-| **Yusuf Cakar & Melike** | **Fri 23 Oct 2026**, surprise proposal, Big Ben and Parliament. Window 21 to 26 Oct | Proposal collection from £680 (90 min) + floral setup £350 to £600. Video collections to follow | **B** | Inquiry 3 Oct. Hadi available. Reply drafted: `projects/photography/03-10-26/email-yusuf-proposal-reply.md` | Send reply | **TODAY** |
+| **Yusuf Cakar & Melike** | **Fri 23 Oct 2026**, surprise proposal, Big Ben and Parliament. Window 21 to 26 Oct | Proposal collection from £680 (90 min) + floral setup £350 to £600. Video collections to follow | **B** | **Reply SENT 3 Oct.** Date held, morning recommended, £680 + £350-600 setup quoted, video collections held back pending his direction on flowers | Follow-up #1 (Track B: WhatsApp) | **Day 1 overdue. +90 533 041 0061** |
 
 ---
 
@@ -32,8 +32,10 @@ Both confirmed silent by Hadi on 29 Sept. Drafts ready.
 
 | Who | Event | Status | Next milestone | When |
 |---|---|---|---|---|
-| **Steva Alexander & Percy Jacks** | 10 Oct 2026, Bexleyheath historic house. The Bloom £2,300 | Deposit £690 paid | **Balance £1,610 due** | **TODAY, Fri 3 Oct** |
-| | | | Planning conversation | Trigger was 21 Sept, status unverified. She is clearly mid-planning (park permit applied for, insurance checked), so this may be happening informally by email. |
+| **Steva Alexander & Percy Jacks** | **Sat 10 Oct 2026, Bexleyheath historic house + park. The Bloom £2,300, 4 hrs** | **PAID IN FULL** (deposit 14 Aug, balance 5 Oct) | **Questionnaire out, answers needed Wed 7 Oct** | **5 DAYS. Draft: `projects/photography/05-10-26/questionnaire-steva-wedding-week.md`** |
+| | | | Planning conversation, 20 min | **Wed 7 or Thu 8 Oct.** Promised 13 Aug, never confirmed held. Questionnaire now carries most of it. |
+| | | | Plan + forecast + exact timings to her (also the 48h weather check) | **Thu 8 Oct** |
+| | | | ⚠️ Park permit: still an application as of 29 Sept | **Confirm by Wed 7 Oct or the park leaves the route** |
 | **Selina Khuu & Marli Oshlack** | Shot 12 Sept, Westminster. Grace collection, paid | 50 selections received 2 Oct ✅ Reply sent confirming delivery date | **Final gallery delivered** | **Fri 16 Oct, committed in writing** |
 | | | | **Review ask + referral ask** go IN the 16 Oct gallery email | Not a separate task. Template: `.claude/templates/delivery-email-standard-paragraphs.md`. Have the Google review link ready. First use of both paragraphs. |
 
