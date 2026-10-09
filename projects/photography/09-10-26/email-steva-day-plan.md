@@ -14,7 +14,11 @@
 
 Hi Steva,
 
-Thank you, this is exactly what I needed. Everything below is built from your answers.
+This time tomorrow, the two of you will be married.
+
+I have been looking forward to this one since August. Photographing you and Percy again is a pleasure on any day, and tomorrow is not any day.
+
+Thank you for the answers. They are exactly what I needed, and everything below is built from them.
 
 **Tomorrow, as I have it:**
 
@@ -38,17 +42,15 @@ The wind is the part worth preparing for. Around 14 degrees, but with the breeze
 
 So please bring a coat or a wrap. Not only for between photographs. A good coat or a long wrap photographs beautifully and I would happily use it rather than work around it. And if you have somewhere warm to step into, even just the car, tell me where and I will build short breaks into the park time rather than keeping you out there in one go.
 
-**Two questions, and they are the only two.**
-
-First, the park permission. You were applying to the council back in September and I have not heard whether it came through. Could you confirm tonight? If it has not arrived, the grounds immediately around the house give us plenty and nothing is lost. I would just rather know this evening than tomorrow.
-
-Second, the finish. I have us ending at 14:30, four hours from 10:30. Does that match what you were expecting?
+**One question, and it is the only one.** The finish. I have us ending at 14:30, four hours from 10:30. Does that match what you were expecting?
 
 **One suggestion, take it or leave it.** You have asked for parents with you and siblings with you. There will be cousins and aunts there too. One photograph of everybody together takes about three minutes, and it is the one couples most often tell me afterwards they wish they had taken. Shall I add it?
 
 And do not worry about the form not accepting your photographs. If you want me to see the dress beforehand, just text them to me on this number.
 
-Nothing else needed from you tonight. Enjoy the evening.
+If you would like a quick chat before tomorrow, I am around all day. Say the word and I will call you.
+
+Otherwise nothing else is needed from you tonight. Enjoy the evening.
 
 See you in the morning.
 
@@ -85,10 +87,9 @@ to build in breaks. On the day, read her rather than the schedule. **The time is
 she has had enough at 13:45 then the day is finished, and finishing warm and happy beats finishing on
 the clock.**
 
-## Two things to resolve tonight
-- **The park permit.** She never mentioned it in the questionnaire, and on 29 Sept it was still an
-  application. Danson Park is Bexley Council land. If it was refused or never answered, the back half of
-  the plan changes and you need to know tonight. **If she has not replied by this evening, phone her.**
+## One thing to resolve tonight
+- ~~The park permit.~~ **GRANTED, confirmed by Hadi 9 Oct.** The park is on. Question removed from
+  the email.
 - **"Our tree hours."** The form question has a typo where my draft said "Our four hours." If it rendered
   to her as "three hours" there is an expectation gap against the four she paid for. The email resolves
   it by stating 14:30 plainly and asking her to confirm, so no need to raise the typo itself. Worth
