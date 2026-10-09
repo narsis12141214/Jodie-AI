@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Steva Day Plan</title>
+<style>
+  :root{
+    --cream:#FBF6EE; --cream-dk:#F3EBDD; --charcoal:#1A1613; --ink:#2A2320;
+    --body:#3A322D; --gold:#B8945A; --gold-dk:#8F6E3A; --taupe:#8A7A6D;
+    --hair:#E4D8C6; --white:#fff; --warn:#8a3a2a; --warn-bg:#fdf3f0;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+    --serif:ui-serif,Georgia,"Iowan Old Style","Times New Roman",serif;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--cream); color:var(--body);
+    font:16px/1.65 var(--sans); -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:780px; margin:0 auto; padding:0 16px 80px}
+
+  header{
+    background:var(--charcoal); color:var(--cream); margin:0 -16px 28px;
+    padding:26px 24px 22px; border-bottom:2px solid var(--gold);
+  }
+  header .eyebrow{
+    font-size:11px; letter-spacing:.18em; text-transform:uppercase;
+    color:var(--gold); margin:0 0 8px;
+  }
+  header h1{font:600 24px/1.25 var(--serif); margin:0 0 10px; color:var(--cream)}
+  header .facts{font-size:13px; color:#C9BDAD; margin:0}
+  header .facts b{color:var(--cream)}
+
+  .bar{
+    display:flex; flex-wrap:wrap; gap:10px; align-items:center;
+    margin:0 0 22px;
+  }
+  button{
+    font:600 13px/1 var(--sans); letter-spacing:.02em;
+    padding:11px 16px; border-radius:3px; cursor:pointer;
+    border:1px solid var(--gold-dk); background:var(--charcoal); color:var(--cream);
+    transition:background .15s, transform .05s;
+  }
+  button:hover{background:#2a241f}
+  button:active{transform:translateY(1px)}
+  button.ghost{background:transparent; color:var(--ink); border-color:var(--hair)}
+  button.ghost:hover{background:var(--cream-dk)}
+  .hint{font-size:12.5px; color:var(--taupe)}
+
+  .label{
+    font-size:11px; letter-spacing:.16em; text-transform:uppercase;
+    color:var(--gold-dk); margin:0 0 7px; font-weight:600;
+  }
+  .subject{
+    background:var(--white); border:1px solid var(--hair);
+    border-left:3px solid var(--gold); padding:12px 14px;
+    font:15px/1.4 var(--serif); color:var(--ink); margin:0 0 26px;
+  }
+
+  /* the region that gets copied */
+  #email{
+    background:var(--white); border:1px solid var(--hair);
+    padding:34px 36px; font:16.5px/1.72 var(--serif); color:var(--ink);
+  }
+  #email p{margin:0 0 15px}
+  #email p:last-child{margin-bottom:0}
+  #email strong{color:var(--charcoal)}
+  #email .grp{
+    font:600 12px/1 var(--sans); letter-spacing:.14em; text-transform:uppercase;
+    color:var(--gold-dk); margin:30px 0 14px; padding-top:18px;
+    border-top:1px solid var(--hair);
+  }
+  #email ol{margin:0 0 15px; padding-left:24px}
+  #email ol li{margin:0 0 13px; padding-left:4px}
+  #email .opt{color:var(--taupe); font-style:italic}
+  #email hr{border:0; border-top:1px solid var(--hair); margin:26px 0}
+  #email .sig{margin-top:22px}
+
+  details.notes{
+    margin:34px 0 0; background:var(--cream-dk);
+    border:1px solid var(--hair); border-radius:3px;
+  }
+  details.notes>summary{
+    cursor:pointer; padding:14px 18px; font:600 13px/1 var(--sans);
+    letter-spacing:.04em; color:var(--ink); list-style:none;
+  }
+  details.notes>summary::-webkit-details-marker{display:none}
+  details.notes>summary::before{content:"▸ "; color:var(--gold-dk)}
+  details.notes[open]>summary::before{content:"▾ "}
+  details.notes .inner{padding:0 18px 18px; font-size:14.5px}
+  details.notes h3{
+    font:600 13px/1.3 var(--sans); letter-spacing:.03em;
+    color:var(--charcoal); margin:18px 0 6px;
+  }
+  details.notes p{margin:0 0 10px}
+  details.notes ul{margin:0 0 10px; padding-left:20px}
+  details.notes li{margin:0 0 5px}
+  .flag{
+    background:var(--warn-bg); border-left:3px solid var(--warn);
+    padding:11px 14px; margin:0 0 12px; font-size:14px; color:#5a2a1e;
+  }
+  .flag b{color:var(--warn)}
+  .tl{width:100%; border-collapse:collapse; margin:0 0 12px; font-size:14px}
+  .tl td{padding:6px 10px 6px 0; border-bottom:1px solid var(--hair); vertical-align:top}
+  .tl td:first-child{white-space:nowrap; font-weight:600; color:var(--charcoal); width:1%}
+
+  .toast{
+    position:fixed; left:50%; bottom:26px; transform:translateX(-50%) translateY(14px);
+    background:var(--charcoal); color:var(--cream); padding:12px 20px;
+    border-radius:3px; font:600 13px/1 var(--sans); border:1px solid var(--gold-dk);
+    opacity:0; pointer-events:none; transition:opacity .2s, transform .2s; z-index:9;
+  }
+  .toast.on{opacity:1; transform:translateX(-50%) translateY(0)}
+
+  @media (max-width:560px){
+    #email{padding:24px 20px; font-size:16px}
+    header h1{font-size:21px}
+  }
+  @media print{
+    body{background:#fff}
+    header{background:#fff; color:#000; border-bottom:1px solid #000}
+    header h1,header .facts b{color:#000}
+    .bar,.toast,details.notes{display:none}
+    #email{border:0; padding:0}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap" style="padding-bottom:0">
+    <p class="eyebrow">Hadi Photography London</p>
+    <h1>Steva &amp; Percy: the day plan</h1>
+    <p class="facts">
+      <b>TOMORROW, Saturday 10 October</b> &nbsp;·&nbsp; Danson House, Danson Park, DA6 8HL
+      &nbsp;·&nbsp; Ceremony 11:00 in The Salon &nbsp;·&nbsp; <b>Dry, feels like 9C, windy</b><br>
+      Reply on her existing thread &nbsp;·&nbsp; stevaalexander@icloud.com &nbsp;·&nbsp; 07398 764836
+      &nbsp;·&nbsp; Wrangler: Caren Jacks +44 7429 233412
+    </p>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <div class="bar">
+    <button id="copyBtn">Copy the email</button>
+    <button class="ghost" id="selBtn">Select it instead</button>
+    <span class="hint">Send tonight. Two questions in it need an answer before tomorrow.</span>
+  </div>
+
+  <p class="label">Subject line</p>
+  <p class="subject">Keep her existing thread subject. Do not start a new one.</p>
+
+  <p class="label">The email</p>
+
+  <div id="email">
+    <p>Hi Steva,</p>
+
+    <p>Thank you, this is exactly what I needed. Everything below is built from your answers.</p>
+
+    <p><strong>Tomorrow, as I have it:</strong></p>
+
+    <p>10:15, I arrive and speak with the registration team, as Danson House asks.<br>
+    10:30, coverage begins. I would rather be there before you than arrive alongside you.<br>
+    10:50, I am in position inside The Salon.<br>
+    11:00, you walk in together.<br>
+    11:00 to 11:30, the ceremony.<br>
+    11:35, outside on the stairs. Leaving the building first, while it is actually happening rather than
+    recreated afterwards.<br>
+    11:45, the two group photographs. Caren is gathering people, which will make this quick and
+    painless.<br>
+    12:00 onwards, Danson Park, the two of you.<br>
+    14:30, coverage ends.</p>
+
+    <p><strong>Your three photographs.</strong> The kiss when it becomes official, walking into the room
+    together, and leaving the building. All three happen in the first forty five minutes, so that is
+    where my attention will be sharpest and where I will take no chances. The park afterwards is where we
+    get to enjoy ourselves.</p>
+
+    <p><strong>The weather, and one thing I would like you to plan for.</strong></p>
+
+    <p>Tomorrow is dry. Almost no chance of rain at any point, which for a day that finishes outdoors is
+    the best news I could give you. It will also be cloudy from midday, and that is quietly good for you:
+    soft light, no harsh shadows, nobody squinting.</p>
+
+    <p>The wind is the part worth preparing for. Around 14 degrees, but with the breeze it will feel
+    closer to 9 for most of the afternoon. In a bandeau dress, out in the park for a stretch, that is
+    genuinely cold.</p>
+
+    <p>So please bring a coat or a wrap. Not only for between photographs. A good coat or a long wrap
+    photographs beautifully and I would happily use it rather than work around it. And if you have
+    somewhere warm to step into, even just the car, tell me where and I will build short breaks into the
+    park time rather than keeping you out there in one go.</p>
+
+    <p><strong>Two questions, and they are the only two.</strong></p>
+
+    <p>First, the park permission. You were applying to the council back in September and I have not
+    heard whether it came through. Could you confirm tonight? If it has not arrived, the grounds
+    immediately around the house give us plenty and nothing is lost. I would just rather know this
+    evening than tomorrow.</p>
+
+    <p>Second, the finish. I have us ending at 14:30, four hours from 10:30. Does that match what you
+    were expecting?</p>
+
+    <p><strong>One suggestion, take it or leave it.</strong> You have asked for parents with you and
+    siblings with you. There will be cousins and aunts there too. One photograph of everybody together
+    takes about three minutes, and it is the one couples most often tell me afterwards they wish they had
+    taken. Shall I add it?</p>
+
+    <p>And do not worry about the form not accepting your photographs. If you want me to see the dress
+    beforehand, just text them to me on this number.</p>
+
+    <p>Nothing else needed from you tonight. Enjoy the evening.</p>
+
+    <p class="sig">See you in the morning.<br><br>Hadi</p>
+  </div>
+
+  <details class="notes">
+    <summary>Internal notes, not part of the email</summary>
+    <div class="inner">
+
+      <h3>Four things in her answers that change tomorrow</h3>
+
+      <div class="flag"><b>1. The first forty five minutes carry the whole day.</b> All three of her
+      must-have photographs are in or around the house before midday: the kiss, walking in together,
+      leaving the building. <b>None are in the park</b>, even though most of the coverage time sits
+      there. Treat 10:50 to 11:40 as the high-stakes window and the park as the generous part.</div>
+
+      <div class="flag"><b>2. The venue requires you to speak to the registration team on arrival.</b>
+      Stated twice, called "vital". Hence 10:15. Use that conversation to settle what her answers cannot:
+      <b>where you may stand during the ceremony, and whether you can shoot the legal part.</b> Registrars
+      commonly restrict movement and sometimes photography during the vows and signing. Her number one
+      photograph is the kiss when it becomes official, so this is the most important sixty seconds of the
+      day to agree in advance.</div>
+
+      <p><b>3. Danson House is NOT exclusive.</b> Another ceremony may run at the same time, and the
+      stairs area outside is the obvious contested spot. Worth a plan B in the grounds before you need
+      it.</p>
+
+      <p><b>4. No drones.</b> House, grounds and park.</p>
+
+      <h3>The cold is the real risk, not the rain</h3>
+      <p>White midi <b>bandeau</b> dress, bare shoulders and arms, outdoors roughly two and a half hours,
+      at a feels-like of 8 to 9C with wind 20 to 26 km/h peaking around 2pm. The Marli heat problem
+      inverted, and more acute because strapless. The email asks her to bring a coat and offers breaks.
+      On the day, read her rather than the schedule. <b>The time is hers, not a quota. If she has had
+      enough at 13:45 the day is finished. Warm and happy beats on the clock.</b></p>
+
+      <h3>Two things to resolve tonight</h3>
+      <div class="flag"><b>The park permit.</b> She never mentioned it in the questionnaire, and on
+      29 September it was still an application. Danson Park is Bexley Council land. If it was refused or
+      never answered, the back half of the plan changes. <b>If she has not replied by this evening,
+      phone her.</b></div>
+      <p><b>"Our tree hours."</b> The form question carries a typo where the draft said "Our four
+      hours." If it read to her as three, there is a gap against the four she paid for. The email
+      resolves it by stating 14:30 plainly and asking her to confirm, so there is no need to raise the
+      typo itself. Worth fixing in the form before the next client.</p>
+
+      <h3>Smaller notes</h3>
+      <ul>
+        <li><b>Group photographs:</b> she listed "parents and couple" and "siblings and couple". Percy
+        has two parents, Steva listed her mum only. Compose that one with care on the day. She answered
+        "not applicable" to the delicate question, so do not raise it.</li>
+        <li><b>The form is titled "London Elopement Photography Questionnaire"</b> but this is a wedding.
+        Built from the elopement template. Cosmetic, worth correcting before the next one.</li>
+        <li><b>She tried to upload dress photographs and the form refused them.</b> The email invites her
+        to text them instead.</li>
+        <li><b>Light:</b> sunrise 07:14, sunset 18:18, golden hour 17:18 to 18:18. Coverage ends 14:30 so
+        golden hour is not in play. Overcast midday is doing the work instead, and it suits what she
+        wants.</li>
+      </ul>
+
+    </div>
+  </details>
+
+</div>
+
+<div class="toast" id="toast">Copied</div>
+
+<script>
+(function(){
+  var email = document.getElementById('email');
+  var toast = document.getElementById('toast');
+  var t;
+
+  function say(msg){
+    toast.textContent = msg;
+    toast.classList.add('on');
+    clearTimeout(t);
+    t = setTimeout(function(){ toast.classList.remove('on'); }, 1900);
+  }
+
+  function selectEmail(){
+    var r = document.createRange();
+    r.selectNodeContents(email);
+    var s = window.getSelection();
+    s.removeAllRanges();
+    s.addRange(r);
+    return r;
+  }
+
+  // Plain-text version, for clients that strip formatting.
+  function plain(){
+    var out = [];
+    email.childNodes.forEach(function(n){
+      if(n.nodeType !== 1) return;
+      if(n.tagName === 'P'){
+        out.push(n.textContent.replace(/\s+/g,' ').trim());
+      } else if(n.tagName === 'OL'){
+        var start = parseInt(n.getAttribute('start') || '1', 10);
+        n.querySelectorAll('li').forEach(function(li, i){
+          out.push((start + i) + '. ' + li.textContent.replace(/\s+/g,' ').trim());
+        });
+      } else if(n.tagName === 'HR'){
+        out.push('');
+      }
+    });
+    return out.join('\n\n');
+  }
+
+  function legacyCopy(){
+    selectEmail();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch(e){ ok = false; }
+    if(ok){
+      window.getSelection().removeAllRanges();
+      say('Copied');
+    } else {
+      say('Selected. Press Cmd+C');
+    }
+  }
+
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var html = email.innerHTML;
+    if(window.ClipboardItem && navigator.clipboard && navigator.clipboard.write){
+      navigator.clipboard.write([new ClipboardItem({
+        'text/html':  new Blob([html],   {type:'text/html'}),
+        'text/plain': new Blob([plain()],{type:'text/plain'})
+      })]).then(function(){ say('Copied'); }, legacyCopy);
+    } else {
+      legacyCopy();
+    }
+  });
+
+  document.getElementById('selBtn').addEventListener('click', function(){
+    selectEmail();
+    say('Selected. Press Cmd+C');
+  });
+})();
+</script>
+</body>
+</html>
