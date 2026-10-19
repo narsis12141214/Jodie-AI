@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marli Gallery Fixed</title>
+<style>
+  :root{
+    --cream:#FBF6EE; --cream-dk:#F3EBDD; --charcoal:#1A1613; --ink:#2A2320;
+    --body:#3A322D; --gold:#B8945A; --gold-dk:#8F6E3A; --taupe:#8A7A6D;
+    --hair:#E4D8C6; --white:#fff; --warn:#8a3a2a; --warn-bg:#fdf3f0;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+    --serif:ui-serif,Georgia,"Iowan Old Style","Times New Roman",serif;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--cream); color:var(--body);
+    font:16px/1.65 var(--sans); -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:780px; margin:0 auto; padding:0 16px 80px}
+
+  header{
+    background:var(--charcoal); color:var(--cream); margin:0 -16px 28px;
+    padding:26px 24px 22px; border-bottom:2px solid var(--gold);
+  }
+  header .eyebrow{
+    font-size:11px; letter-spacing:.18em; text-transform:uppercase;
+    color:var(--gold); margin:0 0 8px;
+  }
+  header h1{font:600 24px/1.25 var(--serif); margin:0 0 10px; color:var(--cream)}
+  header .facts{font-size:13px; color:#C9BDAD; margin:0}
+  header .facts b{color:var(--cream)}
+
+  .bar{
+    display:flex; flex-wrap:wrap; gap:10px; align-items:center;
+    margin:0 0 22px;
+  }
+  button{
+    font:600 13px/1 var(--sans); letter-spacing:.02em;
+    padding:11px 16px; border-radius:3px; cursor:pointer;
+    border:1px solid var(--gold-dk); background:var(--charcoal); color:var(--cream);
+    transition:background .15s, transform .05s;
+  }
+  button:hover{background:#2a241f}
+  button:active{transform:translateY(1px)}
+  button.ghost{background:transparent; color:var(--ink); border-color:var(--hair)}
+  button.ghost:hover{background:var(--cream-dk)}
+  .hint{font-size:12.5px; color:var(--taupe)}
+
+  .label{
+    font-size:11px; letter-spacing:.16em; text-transform:uppercase;
+    color:var(--gold-dk); margin:0 0 7px; font-weight:600;
+  }
+  .subject{
+    background:var(--white); border:1px solid var(--hair);
+    border-left:3px solid var(--gold); padding:12px 14px;
+    font:15px/1.4 var(--serif); color:var(--ink); margin:0 0 26px;
+  }
+
+  /* the region that gets copied */
+  #email{
+    background:var(--white); border:1px solid var(--hair);
+    padding:34px 36px; font:16.5px/1.72 var(--serif); color:var(--ink);
+  }
+  #email p{margin:0 0 15px}
+  #email p:last-child{margin-bottom:0}
+  #email strong{color:var(--charcoal)}
+  #email .grp{
+    font:600 12px/1 var(--sans); letter-spacing:.14em; text-transform:uppercase;
+    color:var(--gold-dk); margin:30px 0 14px; padding-top:18px;
+    border-top:1px solid var(--hair);
+  }
+  #email ol{margin:0 0 15px; padding-left:24px}
+  #email ol li{margin:0 0 13px; padding-left:4px}
+  #email .opt{color:var(--taupe); font-style:italic}
+  #email hr{border:0; border-top:1px solid var(--hair); margin:26px 0}
+  #email .sig{margin-top:22px}
+
+  details.notes{
+    margin:34px 0 0; background:var(--cream-dk);
+    border:1px solid var(--hair); border-radius:3px;
+  }
+  details.notes>summary{
+    cursor:pointer; padding:14px 18px; font:600 13px/1 var(--sans);
+    letter-spacing:.04em; color:var(--ink); list-style:none;
+  }
+  details.notes>summary::-webkit-details-marker{display:none}
+  details.notes>summary::before{content:"▸ "; color:var(--gold-dk)}
+  details.notes[open]>summary::before{content:"▾ "}
+  details.notes .inner{padding:0 18px 18px; font-size:14.5px}
+  details.notes h3{
+    font:600 13px/1.3 var(--sans); letter-spacing:.03em;
+    color:var(--charcoal); margin:18px 0 6px;
+  }
+  details.notes p{margin:0 0 10px}
+  details.notes ul{margin:0 0 10px; padding-left:20px}
+  details.notes li{margin:0 0 5px}
+  .flag{
+    background:var(--warn-bg); border-left:3px solid var(--warn);
+    padding:11px 14px; margin:0 0 12px; font-size:14px; color:#5a2a1e;
+  }
+  .flag b{color:var(--warn)}
+  .tl{width:100%; border-collapse:collapse; margin:0 0 12px; font-size:14px}
+  .tl td{padding:6px 10px 6px 0; border-bottom:1px solid var(--hair); vertical-align:top}
+  .tl td:first-child{white-space:nowrap; font-weight:600; color:var(--charcoal); width:1%}
+
+  .toast{
+    position:fixed; left:50%; bottom:26px; transform:translateX(-50%) translateY(14px);
+    background:var(--charcoal); color:var(--cream); padding:12px 20px;
+    border-radius:3px; font:600 13px/1 var(--sans); border:1px solid var(--gold-dk);
+    opacity:0; pointer-events:none; transition:opacity .2s, transform .2s; z-index:9;
+  }
+  .toast.on{opacity:1; transform:translateX(-50%) translateY(0)}
+
+  @media (max-width:560px){
+    #email{padding:24px 20px; font-size:16px}
+    header h1{font-size:21px}
+  }
+  @media print{
+    body{background:#fff}
+    header{background:#fff; color:#000; border-bottom:1px solid #000}
+    header h1,header .facts b{color:#000}
+    .bar,.toast,details.notes{display:none}
+    #email{border:0; padding:0}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap" style="padding-bottom:0">
+    <p class="eyebrow">Hadi Photography London</p>
+    <h1>Marli: gallery access resolved</h1>
+    <p class="facts">
+      Selina &amp; Marli &nbsp;·&nbsp; couples session 12 Sept, Westminster, Grace collection<br>
+      Pic-Time sharing permissions, now fixed &nbsp;·&nbsp; reply on her existing thread
+      &nbsp;·&nbsp; <b>no review ask in this one, see notes</b>
+    </p>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <div class="bar">
+    <button id="copyBtn">Copy the email</button>
+    <button class="ghost" id="selBtn">Select it instead</button>
+    <span class="hint">Check the spelling of her name before you send.</span>
+  </div>
+
+  <p class="label">Subject line</p>
+  <p class="subject">Keep her existing thread subject. Do not start a new one.</p>
+
+  <p class="label">The email</p>
+
+  <div id="email">
+    <p>Hi Marli,</p>
+
+    <p>It is sorted. The gallery is open to you both now.</p>
+
+    <p>Thank you for the screenshots, they were exactly what I needed. It turned out to be a permissions
+    setting on the gallery platform rather than anything to do with your logins, and that has now been
+    corrected.</p>
+
+    <p>The original link will work as it should. If you still have the page open from earlier, close it
+    and follow the link fresh so it picks up the change.</p>
+
+    <p>I am sorry for the run-around. Waiting for your photographs and then not being able to open them
+    is a frustrating way to finish, and not how I wanted this to go.</p>
+
+    <p>If anything is still not right when you look, text me rather than emailing and I will sort it
+    straight away.</p>
+
+    <p>Enjoy them. I have been looking forward to you both seeing these.</p>
+
+    <p class="sig">Hadi</p>
+  </div>
+
+  <details class="notes">
+    <summary>Internal notes, not part of the email</summary>
+    <div class="inner">
+
+      <div class="flag"><b>The review ask is deliberately NOT here, and this is not an oversight.</b>
+      The standard paragraphs template says it plainly: <i>"If the delivery had a problem, the review
+      ask is removed from that email and returns after the problem is fixed."</i> This is exactly that
+      case. Asking for a Google review in the same breath as apologising for an access failure would
+      read badly and would probably cost you the review.</div>
+
+      <h3>It is moved, not cancelled</h3>
+      <p>Once they confirm they can see the gallery and have had a few days with it, that follow-up
+      carries both standard paragraphs: the review ask and the one-line referral ask. Selina remains
+      first in the review velocity restart, which has had nothing new on Google since May.
+      <b>Diarise for roughly 23 October, or send it the moment they reply saying the photographs are
+      lovely</b>, which is the better trigger.</p>
+
+      <h3>Why it is worded this way</h3>
+      <ul>
+        <li><b>Leads with the fix, not the apology.</b> That is the sentence they want first.</li>
+        <li><b>Pic-Time is not named.</b> The reason is given honestly without hiding behind the vendor.
+        Whose fault it was is your business, not theirs.</li>
+        <li><b>"Rather than anything to do with your logins"</b> matters more than it looks. It tells
+        them plainly they did nothing wrong, which is what someone locked out of their own account
+        quietly wonders.</li>
+        <li><b>The stale-session line is the practical one.</b> A permissions fix often appears not to
+        work because the browser still holds the old session. This heads off a second round of
+        screenshots.</li>
+        <li><b>Text rather than email for escalation.</b> They have been let down once through this
+        channel already.</li>
+      </ul>
+
+      <h3>No gesture or discount offered, deliberately</h3>
+      <p>Nothing was actually lost. Their website launch in mid-September was covered by the five
+      placeholder images, so this was an inconvenience rather than a missed deadline. The 23 August
+      principle applies: bend it once and it becomes the expectation. If they come back unhappy, that is
+      a different conversation.</p>
+
+      <div class="flag"><b>Check the spelling of her name before sending.</b> You wrote "Selena and
+      Molly". Every record in this repo, taken from her own emails and the signed agreement, has
+      <b>Selina Khuu and Marli Oshlack</b>, so I have used Marli. Two seconds to confirm, because
+      getting a name wrong in an apology email undoes the apology.</div>
+
+    </div>
+  </details>
+
+</div>
+
+<div class="toast" id="toast">Copied</div>
+
+<script>
+(function(){
+  var email = document.getElementById('email');
+  var toast = document.getElementById('toast');
+  var t;
+
+  function say(msg){
+    toast.textContent = msg;
+    toast.classList.add('on');
+    clearTimeout(t);
+    t = setTimeout(function(){ toast.classList.remove('on'); }, 1900);
+  }
+
+  function selectEmail(){
+    var r = document.createRange();
+    r.selectNodeContents(email);
+    var s = window.getSelection();
+    s.removeAllRanges();
+    s.addRange(r);
+    return r;
+  }
+
+  // Plain-text version, for clients that strip formatting.
+  function plain(){
+    var out = [];
+    email.childNodes.forEach(function(n){
+      if(n.nodeType !== 1) return;
+      if(n.tagName === 'P'){
+        out.push(n.textContent.replace(/\s+/g,' ').trim());
+      } else if(n.tagName === 'OL'){
+        var start = parseInt(n.getAttribute('start') || '1', 10);
+        n.querySelectorAll('li').forEach(function(li, i){
+          out.push((start + i) + '. ' + li.textContent.replace(/\s+/g,' ').trim());
+        });
+      } else if(n.tagName === 'HR'){
+        out.push('');
+      }
+    });
+    return out.join('\n\n');
+  }
+
+  function legacyCopy(){
+    selectEmail();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch(e){ ok = false; }
+    if(ok){
+      window.getSelection().removeAllRanges();
+      say('Copied');
+    } else {
+      say('Selected. Press Cmd+C');
+    }
+  }
+
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var html = email.innerHTML;
+    if(window.ClipboardItem && navigator.clipboard && navigator.clipboard.write){
+      navigator.clipboard.write([new ClipboardItem({
+        'text/html':  new Blob([html],   {type:'text/html'}),
+        'text/plain': new Blob([plain()],{type:'text/plain'})
+      })]).then(function(){ say('Copied'); }, legacyCopy);
+    } else {
+      legacyCopy();
+    }
+  });
+
+  document.getElementById('selBtn').addEventListener('click', function(){
+    selectEmail();
+    say('Selected. Press Cmd+C');
+  });
+})();
+</script>
+</body>
+</html>
