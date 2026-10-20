@@ -68,25 +68,41 @@ build the real timeline two or three days before, once the forecast is in. Sun, 
 where we go and in what order, and a plan made in October cannot know that. Book the ceremony now, and
 we shape the rest when we can see what the day is giving us.
 
-**What this means for the collection**
+**What this means for the collection, and this is the part I would most like you to read**
 
-Seven hours and four locations takes you out of The Bloom. The Bloom covers two locations and four
-hours, so it was never quite built for the day you are describing. The right fit is **The Glow, at
-£3,500**, which is built for exactly this: seven hours of continuous coverage, three or more locations,
-and a custom timeline.
+Because you want film as well as photographs, there is something worth saying plainly, since most
+couples only discover it on the day itself.
 
-It also includes two things that matter for a day as tightly choreographed as yours. A location
-scouting session, where we walk your route together beforehand so nothing on the day is a first
-encounter. And a pre-wedding shoot on a separate day, which is honestly the single most useful thing in
-my work. By the time your wedding morning arrives, being photographed already feels normal to you both,
-and that shows in every frame afterwards.
+A film is not made by pointing a second camera at the moments I am photographing. A videographer needs
+their own angles, their own setups, and their own time with the two of you. Put both of us inside four
+hours and one of two things happens. Either we are quietly competing for the same minutes, or you
+receive a thinner version of both things rather than a complete version of either.
 
-**Videography**
+Giving the day more room is what solves it. Across seven hours we each have space to do the work
+properly. I am not hurrying you between locations to make a clock work, and the videographer is
+building a real film rather than catching what he can between my frames. You end up with the whole of
+your day told twice, once in photographs and once in film, instead of a compressed version of each.
 
-Yes, and what you have described is the right instinct. Film alongside the photography comes to
-**£1,200**, and includes a highlights film of five to seven minutes covering the day, and your vow
-exchange recorded in full and delivered as its own separate film. The film is what you will show
-people. The vows are what you will come back to on your own.
+That is the honest reason I would move you to **The Glow, at £3,500**.
+
+The Bloom covers four hours and two locations. Your day is seven hours and four locations before a film
+crew is added to it, so it was never quite built for what you are describing. The Glow is: seven hours
+of continuous coverage, three or more locations, and a timeline designed around the day rather than
+imposed on it.
+
+It carries two other things that matter here. A location scouting session, where we walk your route
+together beforehand so that nothing on the day is a first encounter, which counts for a lot when there
+are two teams moving between four places. And a pre-wedding shoot on a separate day, which is the
+single most useful thing in my work. By your wedding morning, being photographed already feels ordinary
+to you both, and it shows in every frame. With a film crew there as well, that matters more rather than
+less, because there will be two lenses on you instead of one and you will already be used to the
+feeling.
+
+**The film itself**
+
+It comes to **£1,200**, and includes a highlights film of five to seven minutes covering the day, and
+your vow exchange recorded in full and delivered as its own separate film. The highlights film is what
+you will show people. The vows are what you will come back to on your own, years from now.
 
 The videographer works alongside me throughout, so you have one team on the day rather than two trying
 to stay out of each other's way.
@@ -111,7 +127,13 @@ Golden hour on 17 June runs 20:05 to 21:20. Finishing at 20:30 gives you 25 minu
 through it gives away the thing they are paying for. It also lands exactly: **14:00 plus seven hours is
 21:00.** The collection and the light agree with each other.
 
-**2. The Glow, not Bloom plus hours. This is not an upsell, it is the correct product.**
+**2. The videography time argument now LEADS the collection section**, per your note. It reframes the
+upgrade from "buy more" into "this is what you have asked for, properly resourced", which is a much
+stronger and more honest place to argue from. It also lets the pre-wedding shoot do double duty: two
+lenses on a couple is more daunting than one, so the shoot that gets them comfortable matters more when
+there is a film crew present, not less.
+
+**3. The Glow, not Bloom plus hours. This is not an upsell, it is the correct product.**
 The Bloom includes **two** curated locations. Their day has **four**. Bolting three extra hours onto a
 collection that does not structurally fit their day is the wrong shape, and the numbers say so too:
 
@@ -131,16 +153,16 @@ realistic."
 
 **Total offer: £3,500 plus £1,200 = £4,700.**
 
-**3. Confirm the videography economics.** £1,200 for a videographer across seven hours plus two edits
+**4. Confirm the videography economics.** £1,200 for a videographer across seven hours plus two edits
 is £171 an hour before the edit time. Confirm what your videographer charges for that day so you know
 what margin is left, and confirm they are covering the full seven hours rather than the ceremony alone.
 Nicole asked for a film "capturing the day", so full day is what she is expecting.
 
-**4. Add your mobile** at the sign-off.
+**5. Add your mobile** at the sign-off.
 
-**5. Fix the spam filter.** Sixty eight days since Steva's inquiry landed there, item one on the
+**6. Fix the spam filter.** Sixty eight days since Steva's inquiry landed there, item one on the
 September pre-mortem, and it has now swallowed two emails from a couple about to spend £4,700.
 
-**6. For the canonical file afterwards:** the £350 additional hour rate and this £1,200 video product
+**7. For the canonical file afterwards:** the £350 additional hour rate and this £1,200 video product
 both need writing into `shared/presence-method-packages.md`. The film section at line 148 still says
 "specification PENDING", which is what made this question hard to answer three times running.
