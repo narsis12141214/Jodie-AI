@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nicole Four Hours</title>
+<style>
+  :root{
+    --cream:#FBF6EE; --cream-dk:#F3EBDD; --charcoal:#1A1613; --ink:#2A2320;
+    --body:#3A322D; --gold:#B8945A; --gold-dk:#8F6E3A; --taupe:#8A7A6D;
+    --hair:#E4D8C6; --white:#fff; --warn:#8a3a2a; --warn-bg:#fdf3f0;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+    --serif:ui-serif,Georgia,"Iowan Old Style","Times New Roman",serif;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--cream); color:var(--body);
+    font:16px/1.65 var(--sans); -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:780px; margin:0 auto; padding:0 16px 80px}
+
+  header{
+    background:var(--charcoal); color:var(--cream); margin:0 -16px 28px;
+    padding:26px 24px 22px; border-bottom:2px solid var(--gold);
+  }
+  header .eyebrow{
+    font-size:11px; letter-spacing:.18em; text-transform:uppercase;
+    color:var(--gold); margin:0 0 8px;
+  }
+  header h1{font:600 24px/1.25 var(--serif); margin:0 0 10px; color:var(--cream)}
+  header .facts{font-size:13px; color:#C9BDAD; margin:0}
+  header .facts b{color:var(--cream)}
+
+  .bar{
+    display:flex; flex-wrap:wrap; gap:10px; align-items:center;
+    margin:0 0 22px;
+  }
+  button{
+    font:600 13px/1 var(--sans); letter-spacing:.02em;
+    padding:11px 16px; border-radius:3px; cursor:pointer;
+    border:1px solid var(--gold-dk); background:var(--charcoal); color:var(--cream);
+    transition:background .15s, transform .05s;
+  }
+  button:hover{background:#2a241f}
+  button:active{transform:translateY(1px)}
+  button.ghost{background:transparent; color:var(--ink); border-color:var(--hair)}
+  button.ghost:hover{background:var(--cream-dk)}
+  .hint{font-size:12.5px; color:var(--taupe)}
+
+  .label{
+    font-size:11px; letter-spacing:.16em; text-transform:uppercase;
+    color:var(--gold-dk); margin:0 0 7px; font-weight:600;
+  }
+  .subject{
+    background:var(--white); border:1px solid var(--hair);
+    border-left:3px solid var(--gold); padding:12px 14px;
+    font:15px/1.4 var(--serif); color:var(--ink); margin:0 0 26px;
+  }
+
+  /* the region that gets copied */
+  #email{
+    background:var(--white); border:1px solid var(--hair);
+    padding:34px 36px; font:16.5px/1.72 var(--serif); color:var(--ink);
+  }
+  #email p{margin:0 0 15px}
+  #email p:last-child{margin-bottom:0}
+  #email strong{color:var(--charcoal)}
+  #email .grp{
+    font:600 12px/1 var(--sans); letter-spacing:.14em; text-transform:uppercase;
+    color:var(--gold-dk); margin:30px 0 14px; padding-top:18px;
+    border-top:1px solid var(--hair);
+  }
+  #email ol{margin:0 0 15px; padding-left:24px}
+  #email ol li{margin:0 0 13px; padding-left:4px}
+  #email .opt{color:var(--taupe); font-style:italic}
+  #email hr{border:0; border-top:1px solid var(--hair); margin:26px 0}
+  #email .sig{margin-top:22px}
+
+  details.notes{
+    margin:34px 0 0; background:var(--cream-dk);
+    border:1px solid var(--hair); border-radius:3px;
+  }
+  details.notes>summary{
+    cursor:pointer; padding:14px 18px; font:600 13px/1 var(--sans);
+    letter-spacing:.04em; color:var(--ink); list-style:none;
+  }
+  details.notes>summary::-webkit-details-marker{display:none}
+  details.notes>summary::before{content:"▸ "; color:var(--gold-dk)}
+  details.notes[open]>summary::before{content:"▾ "}
+  details.notes .inner{padding:0 18px 18px; font-size:14.5px}
+  details.notes h3{
+    font:600 13px/1.3 var(--sans); letter-spacing:.03em;
+    color:var(--charcoal); margin:18px 0 6px;
+  }
+  details.notes p{margin:0 0 10px}
+  details.notes ul{margin:0 0 10px; padding-left:20px}
+  details.notes li{margin:0 0 5px}
+  .flag{
+    background:var(--warn-bg); border-left:3px solid var(--warn);
+    padding:11px 14px; margin:0 0 12px; font-size:14px; color:#5a2a1e;
+  }
+  .flag b{color:var(--warn)}
+  .tl{width:100%; border-collapse:collapse; margin:0 0 12px; font-size:14px}
+  .tl td{padding:6px 10px 6px 0; border-bottom:1px solid var(--hair); vertical-align:top}
+  .tl td:first-child{white-space:nowrap; font-weight:600; color:var(--charcoal); width:1%}
+
+  .toast{
+    position:fixed; left:50%; bottom:26px; transform:translateX(-50%) translateY(14px);
+    background:var(--charcoal); color:var(--cream); padding:12px 20px;
+    border-radius:3px; font:600 13px/1 var(--sans); border:1px solid var(--gold-dk);
+    opacity:0; pointer-events:none; transition:opacity .2s, transform .2s; z-index:9;
+  }
+  .toast.on{opacity:1; transform:translateX(-50%) translateY(0)}
+
+  @media (max-width:560px){
+    #email{padding:24px 20px; font-size:16px}
+    header h1{font-size:21px}
+  }
+  @media print{
+    body{background:#fff}
+    header{background:#fff; color:#000; border-bottom:1px solid #000}
+    header h1,header .facts b{color:#000}
+    .bar,.toast,details.notes{display:none}
+    #email{border:0; padding:0}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap" style="padding-bottom:0">
+    <p class="eyebrow">Hadi Photography London</p>
+    <h1>Nicole &amp; Ioannis: four hours, as they asked</h1>
+    <p class="facts">
+      Thursday 17 June 2027 &nbsp;·&nbsp; they declined seven hours, dinner is an 11-course tasting
+      menu, one sitting, 19:15<br>
+      <b>14:15 to 18:15</b> &nbsp;·&nbsp; The Bloom £2,300 + film [PENDING]
+      &nbsp;·&nbsp; reply on her existing thread
+    </p>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <div class="bar">
+    <button id="copyBtn">Copy the email</button>
+    <button class="ghost" id="selBtn">Select it instead</button>
+    <span class="hint">One figure to confirm: the film price at four hours.</span>
+  </div>
+
+  <p class="label">Subject line</p>
+  <p class="subject">Keep her existing thread subject. Do not start a new one.</p>
+
+  <p class="label">The email</p>
+
+  <div id="email">
+    <p>Hi Nicole and Ioannis,</p>
+
+    <p>That all makes complete sense, and thank you for setting it out so clearly.</p>
+
+    <p>The tasting menu changes the picture entirely, and I am glad you told me. Eleven courses, one
+    sitting a night, the four of you at the table. That is not an evening to be photographed around or
+    slipped away from, and I would not want to be the reason any of it was interrupted. Knowing that,
+    I would not have proposed the later finish either.</p>
+
+    <p>So, four hours, finishing at Waterhouse before dinner. Here is how I would use them.</p>
+
+    <p><strong>I would start at the Town Hall rather than where you are staying.</strong></p>
+
+    <p>Getting-ready photographs are the most camera-aware part of any wedding day, and they are the
+    first thing I would let go of here. Dropping them buys roughly forty five minutes for the parts of
+    the day you have actually told me matter, and it means the morning stays yours. You arrive already
+    ready, and the first thing in front of a camera is the ceremony.</p>
+
+    <p><strong>The shape of the four hours</strong></p>
+
+    <p>2:15, I meet you at Islington Town Hall. The two of you and your witnesses, a little time before
+    anything formal begins.<br>
+    3:00, the ceremony, running 30 to 40 minutes.<br>
+    Straight after, portraits at and around the Town Hall while the four of you are still in it.<br>
+    From there into the Underground, photographing as we travel rather than treating the journey as
+    dead time.<br>
+    Into the city for the Royal Exchange and the streets around it.<br>
+    6:00, Waterhouse, and your fifteen minutes inside before the doors open.<br>
+    6:15, I am gone, and your evening is entirely your own.</p>
+
+    <p><strong>Three o'clock is the ceremony time I would book.</strong> It gives you forty five
+    minutes beforehand that are unhurried rather than rushed, and it leaves a little over two hours
+    afterwards for everything else. If you would rather have more time in the city than before the
+    ceremony, half past two would buy you another half hour later on. Either works.</p>
+
+    <p><strong>One honest note about the Royal Exchange.</strong> We will be there around five on a
+    Thursday, which is the busiest it gets, and the forecourt in front of the main entrance needs
+    permission that is not usually granted during working hours. Photographs in front of the building
+    and in the streets around it are no problem at all, and I know that corner well enough to find the
+    quieter angles. I would just rather you pictured it accurately now than were surprised on the
+    day.</p>
+
+    <p>If at any point it feels like too much to fit comfortably, the Royal Exchange is the part I
+    would shorten rather than the ceremony or your time together. But I would plan for all four and
+    see how the day runs.</p>
+
+    <p><strong>The quote</strong></p>
+
+    <p>Four hours is <strong>The Bloom, at £2,300</strong>, which is where we started. Film alongside
+    it is <strong>£[FILM]</strong>, and still includes the highlights film of five to seven minutes and
+    your vow exchange recorded in full as its own separate film. That part does not change with the
+    shorter day, because the vows are the ceremony and the ceremony is fully covered.</p>
+
+    <p><strong>What happens once the date is yours</strong></p>
+
+    <p>This is the part that answers the worry in your email, I think. Once the day is secured I send
+    you a questionnaire. It asks about the two of you rather than about photographs: how you met, what
+    you love about each other, what you would rather avoid, what you want these to be for. I build the
+    day from your answers. That is how four hours stops feeling like a schedule and starts feeling like
+    your day with someone quietly alongside it.</p>
+
+    <p>Shall I hold Thursday 17 June for you?</p>
+
+    <p class="sig">Hadi<br>[MOBILE NUMBER]</p>
+  </div>
+
+  <details class="notes">
+    <summary>Internal notes, not part of the email</summary>
+    <div class="inner">
+
+      <div class="flag"><b>One figure to confirm: the film price at four hours.</b> £1,200 was quoted
+      for seven. The shoot day is shorter but the edit is identical, two deliverables, and the edit is
+      usually the larger cost. A small reduction is defensible, proportional is not. <b>My view: hold
+      £1,200, or go to £1,000 if you want the goodwill after they declined the upgrade.</b> Either way
+      you still need your videographer's actual number for 17 June, which has been outstanding since
+      21 September.</div>
+
+      <h3>Why accepting is the professional call, not the soft one</h3>
+      <p>The 14 September rule says never concede a recommendation was wrong when the evidence
+      supported it. It did, on what we knew. What changed is new information: an eleven-course tasting
+      menu with a single sitting. The email says so plainly, <i>"knowing that, I would not have proposed
+      the later finish either"</i>, which accepts the new facts without surrendering the reasoning. No
+      apology, because none is owed.</p>
+
+      <h3>The arithmetic</h3>
+      <table class="tl">
+        <tr><td>Coverage ends</td><td>18:15, before the doors open at Waterhouse</td></tr>
+        <tr><td>Four hours back</td><td>starts 14:15</td></tr>
+        <tr><td>3:00 ceremony</td><td>45 min before, 140 min after</td></tr>
+        <tr><td>2:30 ceremony</td><td>15 min before, 170 min after</td></tr>
+      </table>
+
+      <h3>Dropping the getting-ready is the move that makes four hours work</h3>
+      <p>It buys about forty five minutes, and it is the most camera-aware hour of any wedding day.
+      She told us she does not want the day to feel focused on the photography, so cutting it serves
+      what she asked for rather than what we would prefer. That is why it leads.</p>
+
+      <h3>The Royal Exchange note is yours, not invented</h3>
+      <p>Straight from what you told me on 21 September: fine in front of the building, the forecourt
+      needs permission not usually given during working hours, and the area is at its worst in office
+      hours. Saying it now is the Michael and Carly lesson applied forwards.</p>
+
+      <h3>No pre-wedding shoot pitched, deliberately</h3>
+      <p>It would be the right thing for a couple worried about feeling camera-aware, and The Glow
+      included it. But offering a whole extra shoot days after they declined an upgrade reads as a
+      second run at the same sale. It belongs in the planning conversation once the date is secured,
+      if at all.</p>
+
+      <div class="flag"><b>Did the call happen?</b> You offered 27 to 30 October and that window has
+      passed. Her reply refers to "Hadi's thoughts" in the third person, which reads like Ioannis wrote
+      it, and does not mention a call. If it never happened, say so in a line when you send this.</div>
+
+      <h3>On their yes</h3>
+      <p>Contract and deposit in the same conversation, per the 19 August rule. Then the questionnaire,
+      which is the locked post-booking flow and is what the last paragraph of the email is promising
+      them.</p>
+
+      <p><b>Total if they take both: £2,300 plus the film figure.</b> Worth noting internally that
+      £2,300 plus £1,200 is £3,500, the same as The Glow on its own.</p>
+
+    </div>
+  </details>
+
+</div>
+
+<div class="toast" id="toast">Copied</div>
+
+<script>
+(function(){
+  var email = document.getElementById('email');
+  var toast = document.getElementById('toast');
+  var t;
+
+  function say(msg){
+    toast.textContent = msg;
+    toast.classList.add('on');
+    clearTimeout(t);
+    t = setTimeout(function(){ toast.classList.remove('on'); }, 1900);
+  }
+
+  function selectEmail(){
+    var r = document.createRange();
+    r.selectNodeContents(email);
+    var s = window.getSelection();
+    s.removeAllRanges();
+    s.addRange(r);
+    return r;
+  }
+
+  // Plain-text version, for clients that strip formatting.
+  function plain(){
+    var out = [];
+    email.childNodes.forEach(function(n){
+      if(n.nodeType !== 1) return;
+      if(n.tagName === 'P'){
+        out.push(n.textContent.replace(/\s+/g,' ').trim());
+      } else if(n.tagName === 'OL'){
+        var start = parseInt(n.getAttribute('start') || '1', 10);
+        n.querySelectorAll('li').forEach(function(li, i){
+          out.push((start + i) + '. ' + li.textContent.replace(/\s+/g,' ').trim());
+        });
+      } else if(n.tagName === 'HR'){
+        out.push('');
+      }
+    });
+    return out.join('\n\n');
+  }
+
+  function legacyCopy(){
+    selectEmail();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch(e){ ok = false; }
+    if(ok){
+      window.getSelection().removeAllRanges();
+      say('Copied');
+    } else {
+      say('Selected. Press Cmd+C');
+    }
+  }
+
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var html = email.innerHTML;
+    if(window.ClipboardItem && navigator.clipboard && navigator.clipboard.write){
+      navigator.clipboard.write([new ClipboardItem({
+        'text/html':  new Blob([html],   {type:'text/html'}),
+        'text/plain': new Blob([plain()],{type:'text/plain'})
+      })]).then(function(){ say('Copied'); }, legacyCopy);
+    } else {
+      legacyCopy();
+    }
+  });
+
+  document.getElementById('selBtn').addEventListener('click', function(){
+    selectEmail();
+    say('Selected. Press Cmd+C');
+  });
+})();
+</script>
+</body>
+</html>
