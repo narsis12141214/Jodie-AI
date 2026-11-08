@@ -1,7 +1,61 @@
 # Current Priorities
 
-Last updated: 2026-09-14 (close-out)
+Last updated: 2026-11-08 (Sunday close-out)
 Note: Window 3 targets still not formally set. Window 2 never got a final read.
+
+## MONDAY 9 NOVEMBER
+
+**Status honesty note:** several items below were last touched weeks ago and their current state is
+UNVERIFIED. They are marked. Confirm before acting, do not treat this file as live state.
+
+**⏰ SHOWIT EXPIRES 26 NOVEMBER. EIGHTEEN DAYS.** No notice window, cancel any time. The migration
+decision was taken 11 September and the Astro prototype was approved, but the rebuild never started
+and the design references were never shared. **This needs a decision on Monday, not in week three:**
+either cancel and commit to the migration, or renew and accept another year. Letting it lapse by
+default is the one outcome nobody chose.
+
+**The four that are bleeding (from `projects/20-10-26/recovery-brief.md`):**
+1. **Spam filter, 88 days.** Item one on the September pre-mortem, fifteen minutes. Has eaten Steva's
+   inquiry and two of Nicole's emails, one of them a £3,500+ booking. Still not done.
+2. **Elan, 52 days** past the partner meeting. £6,500 + £500/mo, IT cleared, second demo done. The
+   largest thing in the pipeline and no recorded contact since 17 September. LaMure shape.
+3. **Deploy the follow-up system, 40 days** since it was built for exactly this. One Google Sheet, one
+   ID pasted in, twenty minutes. `projects/photography/n8n-inquiry-followup.json`.
+4. **Monsieur, 86 days.** Terms gathered 14 August, contract never drafted. Cheapest revenue available.
+
+**Needs status confirmed before anything else:**
+- **Yusuf Cakar** — his proposal was 23 October, SIXTEEN DAYS AGO. We replied 3 Oct and never followed
+  up. Did it happen, with us or with someone else? Close him out either way.
+- **Steva** — additional-edits options sent 16 Oct (100 more £400 / 200 more £650, three week
+  turnaround). 23 days, no recorded answer.
+- **Nicole & Ioannis** — four-hour reply sent 3 Nov. Five days. The film price was left as a
+  placeholder, so confirm what went out. Still needs the videographer's figure for 17 June 2027.
+- **Selina & Marli** — gallery access fixed 19 Oct. The review + referral ask was moved to a follow-up
+  once they confirmed, and 20 days have passed. Selina is still first in the review velocity restart,
+  which has had nothing new on Google since May.
+- **Margareth & Liviu** — follow-up drafted 29 Sept, never confirmed sent.
+
+**Ready and waiting on Hadi:**
+- **Chic**: contract revised 16 Oct (Instagram removed, £290/mo). Continuity-rate clause drafted in
+  both 20% and 30% versions. Pick one, then it needs wiring into the four places that quote the price.
+  `projects/agency/16-10-26/`.
+
+**Canonical file is now five items behind reality** (`shared/presence-method-packages.md`): proposal
+pricing (3 Oct), additional-edit rates (16 Oct), the £350 additional-hour rate, the £1,200 film
+product, and the film spec still marked "PENDING" since 21 September. That gap has now made the same
+question hard to answer three times.
+
+**Also carried:** website design references never shared. Cold email rewrite. GBP completeness pass,
+venue brain-dump, Rank Math fix on the 4,039-word post. Perplexity `.env`. Window 3 targets.
+
+Live pipeline (8 Nov, parts unverified):
+- **Agency paid: 4** (Haleh, Kish, Galleria, Chic). **Elan at the closing meeting, 52 days silent.**
+  Monsieur pending contract, 86 days. Parked: Implant + Perio, Hanna, Heny.
+- **Photography:** Steva delivered and in additional-edits discussion. Selina & Marli delivered.
+  Nicole & Ioannis live and warm (17 Jun 2027, four hours, The Bloom £2,300 + film). Yusuf unknown.
+  Margareth & Liviu unconfirmed.
+
+---
 
 ## TUESDAY 15 SEPTEMBER
 

@@ -1,5 +1,25 @@
 # Session Log
 
+## 2026-10-16 into 11-08 (stretch: Steva delivered, Chic reworked, Nicole negotiated down to four hours)
+Done: (1) **Steva wedding delivered**, proofs loved, additional-edit pricing built after I flagged that her
+"200 instead of 100" meant TOTAL and Hadi's draft Option 3 would have overcharged her £150. Two tiers sent,
+labelled additional/total, three week turnaround. (2) **Chic contract rebuilt twice**: October version
+(£690), then Instagram line removed entirely (£290 Click Desk only), including the IP clause that still
+referenced feed posts and reels and the data clause claiming their social accounts. Continuity-rate
+clause drafted in 20% and 30% versions, unsent. (3) **Selina & Marli gallery access failed** on delivery,
+Pic-Time permissions, fixed; recovery email held the review ask back per the delivery-problem carve-out.
+(4) **Nicole & Ioannis**: her 29 Sept and 15 Oct emails were both sitting unseen in junk. Replied with a
+seven-hour evening-ending day and The Glow at £3,500 + £1,200 film. **She declined**, clearly and well:
+seven hours too long, and they have an eleven-course tasting menu at Waterhouse, one sitting, 19:15.
+Accepted four hours, rebuilt the day around dropping the getting-ready, sent 3 Nov. (5) **Recovery brief
+written 20 Oct** after Hadi flagged the workflow had drifted.
+Next: SHOWIT EXPIRES IN 18 DAYS, decide Monday. Confirm Yusuf (his date passed 16 days ago, never
+followed up), Steva's edit choice, Nicole's reply. Spam filter 88 days. Elan 52 days. Deploy the
+follow-up system, 40 days built and never switched on.
+Pipeline: Agency 4 paid, Elan silent 52 days, Monsieur undrafted 86 days, Chic contract ready and unsent.
+Photography: Steva and Selina both delivered, Nicole live and warm at four hours, Yusuf unknown.
+
+
 ## 2026-09-14 (Mon BST — Implant + Perio proposal, pivot, loss, and the pre-mortem it triggered)
 Done: (1) **Showit closed out:** no notice window, cancel any time, expires 26 Nov. Selina proofs go out 15 Sept. (2) **Implant + Perio Clinic proposal built in a day:** live site audit, Companies House financials for both entities (combined net assets ~£809k, £238k retained in one year, £331k acquisitions), market benchmarks, prep doc, two-option PDF in their palette, cover email to Dr Tehrani. Hadi corrected term to monthly rolling, prices held. Section 1 rewritten problem-first at Hadi's request with an indirect brand-value line for a build-and-sell owner. **Sent.** (3) **She declined.** Warm no to the avatar and ongoing package; she wanted "professional photography, genuine video footage of the clinic and team, and perhaps occasional real pieces of content from us as clinicians." Also revealed an existing agency she has had to talk out of influencer-style volume. (4) **Pivot same day:** one-page shoot-day outline (£1,400/day, monthly or bi-monthly, everything included, per-day invoicing) + Closer-drafted reply. **She replied with a thank-you emoji. Parked.** (5) **Hadi's correction on the reply:** the apology ("you were clear from the start, my enthusiasm ran ahead") conceded a position the meeting evidence supported. "Polite and professional are not the same as agreeable." Then the detail that made it worse: **this was a warm referral from a friend both parties trust**, and it received a cold-lead proposal. (6) **Three structural fixes shipped:** lead-source + relationship-temperature is now the FIRST prep-doc field (CLAUDE.md); Jodie states her read before any live-deal reply goes out (CLAUDE.md); hold-your-position rule in closer.md. (7) **Hadi's assignment for tomorrow:** "what else is missing that could cost us another client?" → **pre-mortem written** (`projects/14-09-26/client-loss-premortem.md`, 13 gaps across the lifecycle, every one verified against the record, top 5 ranked). Built tonight to support it: post-meeting debrief template, objections 8 + 9, review + referral standard paragraphs.
 Next: TUESDAY — open with the pre-mortem top five + Michael & Carly phone call. Selina proofs. Elan partner meeting prep (Wed/Thu), agreement page in the room this time. Website references when Hadi shares them.
