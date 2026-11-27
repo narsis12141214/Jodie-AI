@@ -8,3 +8,11 @@ __pycache__/
 *.pyc
 node_modules/
 CLAUDE.local.md
+
+# Showit capture: large binaries and third-party engine source stay local
+projects/photography/27-11-26/site-capture/assets/
+projects/photography/27-11-26/site-capture/html/
+projects/photography/27-11-26/site-capture/engine-ref/
+projects/photography/27-11-26/site-capture/showit-engine.css
+projects/photography/27-11-26/rebuild/img/
+projects/photography/27-11-26/rebuild/fonts/

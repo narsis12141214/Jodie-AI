@@ -3,6 +3,19 @@
 Last updated: 2026-11-08 (Sunday close-out)
 Note: Window 3 targets still not formally set. Window 2 never got a final read.
 
+## FRIDAY 27 NOVEMBER
+
+**SHOWIT EXPIRES 3 DECEMBER (corrected by Hadi; not 26 Nov). Migration is live work and the top priority.**
+Decision 27 Nov: exact copy of the current site, redesign later. Nine pages rebuilt and verified against live. Report: `projects/photography/27-11-26/site-scan-report.html`.
+
+**Hadi, before 3 Dec:** (1) WordPress + WooCommerce backup from Showit, ask support today. (2) Font licences or go-ahead for substitutes. (3) Domain registrar / DNS access.
+**Jodie, next:** blog posts + blog index, redirect map, sitemap, self-hosted Google fonts, VPS deploy, full crawl, then DNS cutover.
+
+**Pipeline as told by Hadi 27 Nov:** Nicole & Ioannis ghosted. Yusuf ghosted. Steva declined additional edits (offer had no lower tier, lesson logged). Selina & Marli fully delivered; review ask still never sent. Elan still waiting on the owner's return, scheduling is the blocker.
+**Unchanged and open:** spam filter (107 days), follow-up system never deployed, Monsieur contract, Chic contract unsent, repo unpushed (23+ commits local only).
+
+---
+
 ## MONDAY 9 NOVEMBER
 
 **Status honesty note:** several items below were last touched weeks ago and their current state is

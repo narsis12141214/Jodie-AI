@@ -1,0 +1,10 @@
+//static.showit.co/file/1VmdcFjY4NfFutyEuW0acg/273347/editorsnote-thin-webfont.woff
+//static.showit.co/file/4wRhFWX7RsmQzY8oVnl0_A/shared/galanthia-regular.woff
+//static.showit.co/file/D_gxBi9NRW-Xeibbih6J_g/shared/promenade-regular.woff
+//static.showit.co/file/NwWmHUjXR1e_w7vDOlGecg/shared/timesnow-extralightitalic.woff
+//static.showit.co/file/bTSByt6PS3WYm0VK9VsVHw/shared/timesnow-light.woff
+//static.showit.co/file/ipp4rYZkTF6HRvMEQnK9Kw/shared/copperplatecc-heavy.woff
+//static.showit.co/file/l9m9NlaJOQIMbuJzUN7aSA/273347/essentialsans-medium.woff
+//static.showit.co/file/mobUncZLTBygae8XSUFoCA/shared/timesnow-lightitalic.woff
+//static.showit.co/file/rKFXxO-tQEK4Z8hJvwNm6g/shared/timesneutra-light.woff
+//static.showit.co/file/xEaYov0jRhiotPKgfEn1WQ/shared/timesnow-extralight.woff

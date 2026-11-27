@@ -1,0 +1,74 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Showit Scan and Rebuild</title>
+<style>
+:root{--bg:#FBF6EE;--ink:#241813;--mut:#7a6d62;--line:#E4D8C6;--gold:#A27E54;--card:#fff;--warn:#8a3a2a;--warnbg:#fdf3f0;--ok:#2f6b46}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.w{max-width:980px;margin:0 auto;padding:0 16px 80px}header{background:#1A1613;color:#FBF6EE;padding:28px 0;border-bottom:2px solid var(--gold);margin-bottom:28px}
+header p{margin:0;color:#C9BDAD;font-size:14px}h1{font:600 26px/1.2 Georgia,serif;margin:0 0 8px}h2{font:600 20px/1.3 Georgia,serif;margin:38px 0 10px;padding-top:18px;border-top:1px solid var(--line)}
+h3{font-size:15px;margin:20px 0 6px}table{width:100%;border-collapse:collapse;font-size:14px;margin:10px 0;background:var(--card)}td,th{padding:8px 10px;border:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:#F3EBDD;font-weight:600}.num{font-variant-numeric:tabular-nums;white-space:nowrap}.flag{background:var(--warnbg);border-left:3px solid var(--warn);padding:12px 14px;margin:12px 0;font-size:15px}
+.good{background:#eef6f0;border-left:3px solid var(--ok);padding:12px 14px;margin:12px 0;font-size:15px}img{max-width:100%;border:1px solid var(--line);display:block;margin:8px 0}
+.cap{font-size:13px;color:var(--mut);margin:0 0 18px}code{background:#F3EBDD;padding:1px 5px;border-radius:3px;font-size:13px}.scroll{overflow-x:auto}li{margin:4px 0}
+</style></head><body>
+<header><div class="w" style="padding-bottom:0"><h1>hadiphotographylondon.com: scan and rebuild</h1><p>27 November 2026 · Showit expires 3 December · six days</p></div></header>
+<div class="w">
+
+<div class="good"><b>Where this stands.</b> All nine Showit pages are captured, decoded and rebuilt as plain HTML and CSS with no Showit engine. On every page, every section sits at the same pixel position as the live site on both desktop (1440) and mobile (390). All 413 images and the 9 font files are rescued to this machine.</div>
+
+<h2>1. How the current site is built</h2>
+<p>Showit does not write a normal responsive page. It draws each page twice, on a fixed <b>1200px desktop canvas</b> and a fixed <b>320px mobile canvas</b>, places every element at absolute coordinates, then uses an 87 KB JavaScript engine plus jQuery to scale the canvas to the screen, swap layouts at 768px, load images, run galleries and handle the menu.</p>
+<p>The useful discovery: every page ships a complete machine-readable model of itself inside the HTML. Each section and element with its type, both sets of coordinates, edge-locking, image crop, transitions and click actions. That is what made an exact copy possible rather than an approximation.</p>
+<div class="scroll"><table><tr><th>Design system</th><th>Value</th></tr>
+<tr><td>Fonts</td><td>Times Now Light / Light Italic (headings), Copperplate CC Heavy (small caps labels), Roboto Slab 300 (body), Inter (UI), Promenade, Times Neutra, Editor's Note, Essential Sans</td></tr>
+<tr><td>Type scale</td><td>Title 48px desktop / 36px mobile · Subheading 13px / 11px uppercase, 0.1em tracking · Body 15px / 12px, line-height 1.5</td></tr>
+<tr><td>Palette</td><td>Bone <code>#E5E3DC</code> · Near-black <code>#070707</code> · Espresso <code>#241813</code> · Brass <code>#A27E54</code> · Sage <code>#A7BBBC</code></td></tr>
+<tr><td>Element types</td><td>text 1,711 · image 261 · icon 197 · line 171 · shape 105 · gallery 30 · svg 28 · embed 24</td></tr>
+<tr><td>Behaviours</td><td>Rotating section states, fade and slide entrances, filmstrip / crossfade / tile galleries, sticky and fixed blocks, scroll triggers, full-height blocks, blocks that grow with live content</td></tr></table></div>
+
+<h2>2. The pages</h2>
+<div class="scroll"><table><tr><th>Page</th><th class="num">Sections</th><th class="num">Elements</th><th class="num">Words</th><th class="num">HTML was</th><th class="num">HTML now</th><th>Match to live</th></tr>
+<tr><td>/</td><td class="num">29</td><td class="num">329</td><td class="num">1,943</td><td class="num">480 KB</td><td class="num">189 KB</td><td>all blocks, d + m</td></tr>
+<tr><td>/about</td><td class="num">16</td><td class="num">137</td><td class="num">616</td><td class="num">189 KB</td><td class="num">61 KB</td><td>all blocks, d + m</td></tr>
+<tr><td>/contact</td><td class="num">7</td><td class="num">122</td><td class="num">306</td><td class="num">165 KB</td><td class="num">48 KB</td><td>all blocks, d + m</td></tr>
+<tr><td>/gallery</td><td class="num">9</td><td class="num">116</td><td class="num">323</td><td class="num">164 KB</td><td class="num">54 KB</td><td>all blocks, d + m</td></tr>
+<tr><td>/elopement-photography-london</td><td class="num">53</td><td class="num">377</td><td class="num">3,932</td><td class="num">500 KB</td><td class="num">188 KB</td><td>all blocks, d + m</td></tr>
+<tr><td>/london-elopement-packages</td><td class="num">39</td><td class="num">326</td><td class="num">3,002</td><td class="num">408 KB</td><td class="num">145 KB</td><td>all blocks, d + m</td></tr>
+<tr><td>/london-engagement-photographer</td><td class="num">62</td><td class="num">404</td><td class="num">4,453</td><td class="num">551 KB</td><td class="num">207 KB</td><td>all blocks, d + m</td></tr>
+<tr><td>/portrait-photographer-london</td><td class="num">30</td><td class="num">259</td><td class="num">2,222</td><td class="num">363 KB</td><td class="num">105 KB</td><td>all blocks, d + m</td></tr>
+<tr><td>/surprise-proposal-photographer-london</td><td class="num">33</td><td class="num">310</td><td class="num">3,448</td><td class="num">448 KB</td><td class="num">142 KB</td><td>all blocks, d + m</td></tr>
+<tr><td>/blog (index)</td><td class="num">15</td><td class="num">147</td><td class="num"></td><td class="num">298 KB</td><td class="num">115 KB</td><td>rendered, not yet verified</td></tr>
+<tr><td>15 blog posts</td><td colspan="5">captured as HTML with all 252 images</td><td>not yet rebuilt</td></tr></table></div>
+<p class="cap">"Match" means every section starts at the same pixel and has the same height as live, measured in a real browser. Element-level matches run 95 to 99%; the remainder are carousels caught on a different slide and a 1px rounding difference in how hairlines are measured.</p>
+
+<h2>3. Side by side</h2>
+<p>Live site on the left, rebuild on the right.</p>
+<img src="report/home-desktop-a.jpg" alt="Homepage desktop comparison, upper sections"><p class="cap">Homepage, desktop. The filmstrip is on a different slide in each capture.</p>
+<img src="report/home-desktop-b.jpg" alt="Homepage desktop comparison, middle sections"><p class="cap">Homepage, desktop, further down.</p>
+<img src="report/about-desktop.jpg" alt="About page desktop comparison"><p class="cap">About page, desktop.</p>
+<img src="report/home-mobile.jpg" alt="Homepage mobile comparison" style="max-width:520px"><p class="cap">Homepage, mobile.</p>
+
+<h2>4. What changes underneath</h2>
+<div class="scroll"><table><tr><th></th><th>Showit today</th><th>Rebuild</th></tr>
+<tr><td>Layout engine</td><td>87 KB Showit engine + jQuery + gallery libraries, required for the page to lay out at all</td><td>Pure CSS. One 9 KB script (3.4 KB compressed) for galleries, menu and animations</td></tr>
+<tr><td>Homepage HTML + CSS, compressed</td><td class="num">46 KB + Showit JS</td><td class="num">25 KB + 23 KB</td></tr>
+<tr><td>JavaScript on homepage</td><td class="num">920 KB in 9 files</td><td class="num">483 KB in 2 files, of which 474 KB is the ElevenLabs voice widget</td></tr>
+<tr><td>Images</td><td>JPEG, sized by script after load</td><td>WebP in four sizes with native <code>srcset</code>, lazy-loaded, hero prioritised</td></tr>
+<tr><td>Sitemap</td><td>Generated by WordPress, which cannot see Showit pages. No money page is in it.</td><td>Generated from the pages themselves, so nothing can be missing</td></tr>
+<tr><td>Works without JavaScript</td><td>No</td><td>Yes, layout and content render fully</td></tr></table></div>
+<div class="flag"><b>The ElevenLabs voice widget is now the single heaviest thing on the page</b> at roughly 474 KB. It is kept exactly as it is for now. Loading it only when someone scrolls or taps would take the homepage's script weight from 483 KB to about 9 KB. Your call, and an easy one to make after launch.</div>
+
+<h2>5. What has to happen before 3 December</h2>
+<div class="flag"><b>1. The blog and the shop live on Showit's WordPress hosting. They disappear with the account.</b> I have every blog post as HTML with its images, so the posts can be rebuilt. The WooCommerce shop (preset packs, gift cards, orders, customer accounts) cannot be reconstructed from outside. <b>You need a full WordPress backup from Showit before the 3rd</b>, either through a migration plugin in WP admin or by asking Showit support for an export. Ask today; support takes time.</div>
+<div class="flag"><b>2. Four of the fonts are licensed through Showit, not owned by you.</b> Times Now, Times Neutra, Copperplate CC and Promenade are served from Showit's shared library. I have the files, but self-hosting them on your own server needs your own licence. Times Now carries almost every heading on the site, so this one matters. Either buy the licences or tell me to find the closest legal match. Editor's Note and Essential Sans are your own uploads and are fine.</div>
+<div class="flag"><b>3. Where is the domain registered, and where is DNS managed?</b> Cutover means pointing the domain at your VPS. I need to know who controls that and that email on the domain will not be touched.</div>
+<p><b>Still to build on my side:</b></p>
+<ul><li>The 15 blog posts and the blog index, on the same template</li><li>The redirect map (the ten rules from August become the cutover list), sitemap and robots file</li><li>Self-hosted Inter and Roboto Slab instead of Google Fonts</li><li>Deployment to the VPS with compression and caching, then a full crawl before DNS moves</li><li>Analytics and Tag Manager carried over with the same IDs</li></ul>
+<p><b>Already carried over untouched:</b> the Dubsado enquiry form (it is an embed and resizes correctly), every title, meta description, canonical and heading, the ElevenLabs assistant, all internal links.</p>
+
+<h2>6. One honest limitation</h2>
+<p>This is an exact copy, which means it inherits Showit's structure: elements positioned by coordinates on two canvases. It fixes the weight, the engine dependency, the sitemap and the hosting. It does not yet make the pages easy to restructure by hand. That is the right trade for a six-day deadline, and each section can be converted to normal flowing layout later, one at a time, with nothing visibly changing.</p>
+
+<h2>7. Where everything is</h2>
+<table><tr><td><code>site-capture/model/</code></td><td>Showit's own page models, one JSON per page</td></tr><tr><td><code>site-capture/blueprint/</code></td><td>Readable per-page outline: sections, text, images, links, SEO</td></tr>
+<tr><td><code>site-capture/assets/</code></td><td>144 site images at full size, 252 blog images, 9 fonts. <b>146 MB, on this machine only.</b></td></tr>
+<tr><td><code>tools/render.py</code></td><td>Turns a captured page into the rebuilt page</td></tr><tr><td><code>tools/site.js</code></td><td>The 9 KB runtime</td></tr><tr><td><code>rebuild/</code></td><td>The rebuilt site. Preview: <code>cd rebuild &amp;&amp; python3 -m http.server 4399</code></td></tr></table>
+</div></body></html>

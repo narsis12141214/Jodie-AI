@@ -1,0 +1,168 @@
+/* Runtime for the rebuilt site. Replaces Showit's 87 KB engine + jQuery.
+   Handles: entrance fades, block show/hide, block states, simple galleries, scroll triggers. */
+(function () {
+  var doc = document, root = doc.documentElement, B = window.__blocks || {};
+  var mq = window.matchMedia('(min-width:768px)');
+  var lay = function () { return mq.matches ? 'd' : 'm'; };
+  var one = function (s, c) { return (c || doc).querySelector(s); };
+  var all = function (s, c) { return Array.prototype.slice.call((c || doc).querySelectorAll(s)); };
+  var blockEl = function (slug) { return doc.getElementById(slug); };
+
+  // true viewport width without the scrollbar, for edge-locked elements
+  var setVw = function () { root.style.setProperty('--vw', root.clientWidth + 'px'); };
+  setVw(); addEventListener('resize', setVw);
+
+  // entrance fades
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    all('.tr').forEach(function (el) { io.observe(el); });
+  } else { all('.tr').forEach(function (el) { el.classList.add('in'); }); }
+
+  // block states
+  function setState(slug, idx) {
+    var b = blockEl(slug); if (!b) return;
+    var ss = all(':scope > .ss', b); if (!ss.length) return;
+    idx = ((idx % ss.length) + ss.length) % ss.length;
+    ss.forEach(function (s, i) { s.classList.toggle('sactive', i === idx); });
+    b.dataset.state = idx;
+  }
+  Object.keys(B).forEach(function (slug) {
+    var aav = B[slug].aav; if (!aav) return;
+    var b = blockEl(slug); if (!b || all(':scope > .ss', b).length < 2) return;
+    var secs = parseFloat(aav[lay()] || aav.d || aav.m); if (!secs) return;
+    setInterval(function () {
+      var r = b.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) return;
+      setState(slug, (+b.dataset.state || 0) + 1);
+    }, Math.max(secs, 1.5) * 1000 + 1000);
+  });
+
+  // show / hide
+  function show(slug, on) {
+    var b = blockEl(slug); if (!b) return;
+    var vis = (B[slug] || {}).vis; if (on && vis && vis !== lay()) return;   // block does not exist on this layout
+    b.style.display = on ? 'block' : 'none';
+    if (on) { b.style.opacity = 0; requestAnimationFrame(function () { b.style.transition = 'opacity .5s'; b.style.opacity = 1; }); }
+  }
+  function step(g, dir) {
+    var im = all('img', g); if (im.length < 2) return;
+    var i = im.findIndex(function (x) { return x.classList.contains('on'); });
+    if (i < 0) i = 0;
+    im[i].classList.remove('on'); im[(i + dir + im.length) % im.length].classList.add('on');
+  }
+  function run(a, src) {
+    if (a.type === 'show') show(a.block, true);
+    else if (a.type === 'hide') show(a.block, false);
+    else if (a.type === 'change') setState(a.block, +a.state || 0);
+    else if (a.type === 'gallery') {
+      var sc = src.closest('.sb') || doc, dir = /prev|back|left/i.test(a.action || '') ? -1 : 1;
+      var f = one('.sf', sc); if (f && f._go) return f._go(dir);
+      var g = one('.sg', sc); if (g) step(g, dir);
+    }
+  }
+  doc.addEventListener('click', function (ev) {
+    var sl = ev.target.closest('[data-state]');
+    if (sl) { ev.preventDefault(); var q = sl.getAttribute('data-state').split('|'), bl = blockEl(q[0]);
+      if (bl) { var cur = +bl.dataset.state || 0; setState(q[0], q[1] === 'next' ? cur + 1 : q[1] === 'prev' ? cur - 1 : +q[1] || 0); } }
+    var t = ev.target.closest('[data-pc]'); if (!t) return;
+    try { JSON.parse(t.getAttribute('data-pc')).forEach(function (a) { run(a, t); }); } catch (e) {}
+  });
+
+  // simple galleries
+  all('.sg').forEach(function (g) {
+    var aa = parseFloat(g.dataset.aa);
+    if (aa) setInterval(function () { var r = g.getBoundingClientRect(); if (r.bottom > 0 && r.top < innerHeight) step(g, 1); }, aa * 1000 + 750);
+    else g.addEventListener('click', function () { step(g, 1); });
+  });
+
+  // filmstrip galleries: selected cell centred, neighbours scaled down, wraps round
+  all('.sf').forEach(function (f) {
+    var track = one('.sf-track', f), cells = all('.sf-cell', track), n = cells.length; if (!n) return;
+    // triple the set so the strip can wrap without a visible jump
+    [0, 1].forEach(function () { cells.forEach(function (c) { var k = c.cloneNode(true); k.setAttribute('aria-hidden', 'true'); k.alt = ''; track.appendChild(k); }); });
+    var allc = all('.sf-cell', track), i = n;
+    function place(anim) {
+      var c = allc[i]; track.style.transition = anim ? '' : 'none';
+      allc.forEach(function (x, k) { x.classList.toggle('on', k === i); });
+      var x = f.clientWidth / 2 - (c.offsetLeft + c.offsetWidth / 2);
+      track.style.transform = 'translate3d(' + x + 'px,0,0)';
+      if (!anim) { track.offsetWidth; track.style.transition = ''; }
+    }
+    f._go = function (dir) {
+      i += dir; place(true);
+      if (i >= 2 * n || i < n) setTimeout(function () { i = ((i % n) + n) % n + n; place(false); }, 650);
+    };
+    var ready = function () { place(false); };
+    ready(); addEventListener('load', ready); addEventListener('resize', ready);
+    allc.forEach(function (c) { if (!c.complete) c.addEventListener('load', ready, { once: true }); });
+    var aa = parseFloat(f.dataset.aa);
+    if (aa) setInterval(function () { var r = f.getBoundingClientRect(); if (r.bottom > 0 && r.top < innerHeight && !doc.hidden) f._go(1); }, Math.max(aa, 2) * 1000);
+    var sx = null; f.addEventListener('pointerdown', function (e) { sx = e.clientX; });
+    f.addEventListener('pointerup', function (e) { if (sx === null) return; var d = e.clientX - sx; sx = null; if (Math.abs(d) > 40) f._go(d < 0 ? 1 : -1); });
+  });
+
+  // tile galleries: masonry into the shortest column
+  function tile(g) {
+    var cols = +(mq.matches ? g.dataset.colsD : g.dataset.colsM) || 2, items = all('.stg-item', g);
+    var cs = getComputedStyle(g), pad = parseFloat(cs.paddingLeft), W = g.clientWidth - 2 * pad, cw = W / cols, hts = [];
+    for (var c = 0; c < cols; c++) hts.push(0);
+    items.forEach(function (it) {
+      var im = one('img', it), k = hts.indexOf(Math.min.apply(null, hts));
+      it.style.width = cw + 'px'; it.style.left = (pad + k * cw) + 'px'; it.style.top = (pad + hts[k]) + 'px';
+      var ip = parseFloat(getComputedStyle(it).paddingLeft);
+      hts[k] += (cw - 2 * ip) * (im.getAttribute('height') / im.getAttribute('width')) + 2 * ip;
+    });
+    g.style.height = (Math.max.apply(null, hts) + 2 * pad) + 'px';
+  }
+  all('.stg').forEach(function (g) { tile(g); addEventListener('resize', function () { tile(g); grow(); }); });
+
+  // dynamic-height blocks grow or shrink with their live content (forms, tile galleries)
+  function grow() {
+    Object.keys(B).forEach(function (slug) {
+      if (!B[slug].dh || B[slug].dh.indexOf(lay()) < 0) return;
+      var b = blockEl(slug); if (!b) return; var delta = null;
+      var prev = b.style.getPropertyValue('--dh'); b.style.setProperty('--dh', '0px');   // measure against the designed height
+      all('.stg, .si-embed', b).forEach(function (d) {
+        var se = d.closest('.se'); if (!se) return;
+        // an embed's real height is its content, not the box Showit drew for it
+        var hgt;
+        if (d.classList.contains('stg')) hgt = d.offsetHeight;
+        else { var keep = d.style.height; d.style.height = 'auto'; hgt = d.offsetHeight; d.style.height = keep; }   // natural content height
+        if (!hgt) return;
+        var diff = hgt - se.offsetHeight; delta = delta === null ? diff : Math.max(delta, diff);
+      });
+      b.style.setProperty('--dh', delta === null ? (prev || '0px') : Math.max(0, Math.round(delta)) + 'px');   // blocks grow, never shrink
+    });
+  }
+  grow(); addEventListener('load', grow);
+  if ('ResizeObserver' in window) { var ro = new ResizeObserver(grow); all('.si-embed, .stg').forEach(function (d) { ro.observe(d); }); }
+
+  // scroll triggers. A block can itself be sticky, so its natural position is tracked
+  // with two in-flow sentinels rather than by observing the block.
+  var trig = [];
+  Object.keys(B).forEach(function (slug) {
+    var ps = B[slug].ps, b = blockEl(slug); if (!ps || !b) return;
+    var top = doc.createElement('i'), end = doc.createElement('i');
+    top.style.cssText = end.style.cssText = 'display:block;height:0;pointer-events:none';
+    b.parentNode.insertBefore(top, b); b.parentNode.insertBefore(end, b.nextSibling);
+    trig.push({ b: b, ps: ps, top: top, end: end, seen: false, fired: {}, off: false });
+  });
+  function checkTrig() {
+    trig.forEach(function (t) {
+      if (getComputedStyle(t.b).display === 'none') return;
+      var on = t.top.getBoundingClientRect().top < innerHeight && t.end.getBoundingClientRect().top > 0;
+      var wentOff = !on && t.seen && !t.off, cameOn = on && (!t.seen || t.off);
+      t.ps.forEach(function (a, i) {
+        var hit = (a.trigger === 'offscreen' && wentOff) || (a.trigger === 'onscreen' && cameOn);
+        if (hit && !(a.once && t.fired[i])) { t.fired[i] = 1; run(a, t.b); }
+      });
+      if (on) { t.seen = true; t.off = false; } else if (t.seen) t.off = true;
+    });
+  }
+  if (trig.length) {
+    var tick = false;
+    addEventListener('scroll', function () { if (tick) return; tick = true; requestAnimationFrame(function () { tick = false; checkTrig(); }); }, { passive: true });
+    checkTrig();
+  }
+})();
