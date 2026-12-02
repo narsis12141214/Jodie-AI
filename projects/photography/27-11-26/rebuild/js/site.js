@@ -138,6 +138,42 @@
   grow(); addEventListener('load', grow);
   if ('ResizeObserver' in window) { var ro = new ResizeObserver(grow); all('.si-embed, .stg, .se-wpt').forEach(function (d) { ro.observe(d); }); }
 
+  // drifting backgrounds: half-speed parallax or fixed, as Showit drew them
+  var pars = [], reduce = window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+  function parSetup() {
+    pars.forEach(function (p) { p.img.style.cssText = ''; });
+    pars = []; if (reduce) return;
+    var L = lay(), vh = innerHeight;
+    Object.keys(B).forEach(function (slug) {
+      var cfg = (B[slug].par || {})[L], b = blockEl(slug); if (!cfg || !b) return;
+      Object.keys(cfg).forEach(function (name) {
+        var img = one(name ? '.sis-' + slug + '_' + name + ' > .bgc > .sb-bg.bg-' + L + ', .sis-' + slug + '_' + name + ' > .sb-bg.bg-' + L
+                           : ':scope > .ss-bg > .bgc > .sb-bg.bg-' + L + ', :scope > .ss-bg > .sb-bg.bg-' + L, b);
+        if (!img) return;
+        if (!img.parentNode.classList.contains('bgc')) {   // clip box, so the taller image never spills out of its block
+          var cs = getComputedStyle(img);   // the stylesheet targets the image as a direct child, so carry its look across
+          img._st = 'display:block;object-fit:' + cs.objectFit + ';object-position:' + cs.objectPosition + ';opacity:' + cs.opacity + ';';
+          var w = doc.createElement('div'); w.className = 'bgc'; w.style.cssText = 'position:absolute;inset:0;overflow:hidden;pointer-events:none';
+          img.parentNode.insertBefore(w, img); w.appendChild(img);
+        }
+        var h = b.offsetHeight, P = cfg[name];
+        img.style.cssText = (img._st || '') + 'top:0;bottom:auto;height:' + Math.ceil(h + (vh - h) * P) + 'px;will-change:transform';
+        pars.push({ b: b, img: img, P: P });
+      });
+    });
+    parTick();
+  }
+  function parTick() {
+    for (var i = 0; i < pars.length; i++) {
+      var p = pars[i], r = p.b.getBoundingClientRect();
+      if (r.bottom < -50 || r.top > innerHeight + 50) continue;
+      p.img.style.transform = 'translate3d(0,' + Math.round(-r.top * p.P) + 'px,0)';
+    }
+  }
+  parSetup(); addEventListener('resize', parSetup); addEventListener('load', parSetup);
+  var ptick = false;
+  addEventListener('scroll', function () { if (ptick || !pars.length) return; ptick = true; requestAnimationFrame(function () { ptick = false; parTick(); }); }, { passive: true });
+
   // scroll triggers. A block can itself be sticky, so its natural position is tracked
   // with two in-flow sentinels rather than by observing the block.
   var trig = [];

@@ -329,6 +329,15 @@ for b in model['blockData']:
     dh = [l for l in ('d', 'm') if b.get(l, {}).get('nature') == 'dH']
     if dh: d['dh'] = dh
     if b.get('visible') in ('d', 'm'): d['vis'] = b['visible']
+    par = {}
+    for lay in ('d', 'm'):
+        g = b.get(lay, {})
+        if (g.get('locking') or {}).get('side'): continue
+        for name, cfg in [('', g)] + [(st['slug'], st.get(lay, {}) if isinstance(st.get(lay), dict) else {}) for st in b.get('states', []) or []]:
+            if cfg.get('bgMediaType') != 'image' or cfg.get('bgScale', 'cover') != 'cover': continue
+            sc = cfg.get('bgScroll'); P = 1 if sc == 'f' else (.5 if sc == 'x' and lay == 'd' else 0)   # Showit: fixed, or half-speed parallax on desktop
+            if P: par.setdefault(lay, {})[name] = P
+    if par: d['par'] = par
     if d: bmeta[b['slug']] = d
 
 # ---------------------------------------------------------------- head
