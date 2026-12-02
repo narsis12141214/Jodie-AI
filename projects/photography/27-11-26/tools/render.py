@@ -175,6 +175,12 @@ img{{display:block;border:0}}
 .se-rc a{{text-decoration:underline}}
 .se-img{{width:100%;height:100%;object-fit:cover;object-position:50% 50%}}
 .se-icon,.se-line,.se-simple{{width:100%;height:100%}}
+.se-img > img{{width:100%;height:100%;object-fit:cover;display:block}}
+.se-wpt{{position:absolute;inset:0 0 auto 0;height:auto}}
+.se-wpt img{{max-width:100%;height:auto}}
+.se-wpt p,.se-wpt h2,.se-wpt h3,.se-wpt h4,.se-wpt ul,.se-wpt ol{{margin:0 0 1em}}
+.se-wpt h2,.se-wpt h3{{margin-top:1.4em}}
+.se-wpt ul,.se-wpt ol{{padding-left:1.4em}}
 .se-icon svg{{width:100%;height:100%;display:block}}
 .se-line svg{{width:100%;height:100%;vertical-align:top}}
 .se-pc{{cursor:pointer}}
@@ -293,6 +299,22 @@ def tr_wrap(m):
 body = re.sub(r'<div class="(str-i[md](?: str-i[md])?)" data-tran="([^"]+)">', tr_wrap, body)
 body = body.replace(' style="width:1200px"', '').replace('href="#/"', 'href="/"')
 body = re.sub(r'href="https?://(?:www\.)?hadiphotographylondon\.com(/[^"]*)?"', lambda m: f'href="{m.group(1) or "/"}"', body)
+
+# WordPress content images: serve the rescued originals from the same /wp-content/uploads/ path
+MEDIA = os.environ.get('WP_MEDIA', '')
+have_media = set(os.listdir(MEDIA)) if MEDIA and os.path.isdir(MEDIA) else set()
+def wp_img(m):
+    tag = re.sub(r'\s(?:srcset|sizes)="[^"]*"', '', m.group(0))
+    def fix(mm):
+        rel = mm.group(1)
+        if have_media and rel.replace('/', '__') not in have_media:
+            base = re.sub(r'-\d+x\d+(\.[a-zA-Z]+)$', r'\1', rel)
+            if base.replace('/', '__') in have_media: rel = base
+        return 'src="/wp-content/uploads/' + rel + '"'
+    tag = re.sub(r'src="https?://(?:www\.)?hadiphotographylondon\.com/wp-content/uploads/([^"]+)"', fix, tag)
+    return tag if 'loading=' in tag else tag.replace('<img', '<img loading="lazy" decoding="async"', 1)
+body = re.sub(r'<img\b[^>]*wp-content/uploads[^>]*>', wp_img, body)
+body = re.sub(r'<form\b.*?</form>', '', body, flags=re.S)   # WordPress comment and search forms have no backend here
 
 # block-level data the runtime needs: states auto-advance, scroll triggers
 bmeta = {}

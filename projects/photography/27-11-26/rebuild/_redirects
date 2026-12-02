@@ -1,0 +1,28 @@
+# old addresses, single hop to the final page
+/elopement-wedding-packages /london-elopement-packages 301
+/elopement-packages /london-elopement-packages 301
+/london-elopement-photography /london-elopement-packages 301
+/london-elopement-photographer /blog/london-elopement-photographer-the-complete-guide-to-eloping-in-london-2026/ 301
+/portfolio /gallery 301
+/blog-home /blog/ 301
+/couple-engagement-photo-shoot-prices /london-elopement-packages 301
+/family-photography-packages-prices /london-elopement-packages 301
+/portrait-fashion-photography-prices /london-elopement-packages 301
+/investment /london-elopement-packages 301
+/gallery/london-pre-wedding-and-engagement-photographer /gallery 301
+/category/* /blog/ 301
+/how-to-plan-a-surprise-proposal-london /blog/how-to-plan-a-surprise-proposal-in-london-a-complete-guide-2026/ 301
+/how-to-plan-a-surprise-proposal-in-london-a-complete-guide-2026 /blog/how-to-plan-a-surprise-proposal-in-london-a-complete-guide-2026/ 301
+/best-engagement-photo-locations-london /blog/best-engagement-photo-locations-london/ 301
+# shop is offline until WordPress is restored on its own subdomain: send buyers to contact, temporary
+/shop /contact 302
+/shop/* /contact 302
+/lightroom-presets /contact 302
+/free-lightroom-presets /contact 302
+/dark-moody /contact 302
+/education /contact 302
+/gift-card /contact 302
+/gift-card-balance /contact 302
+/cart /contact 302
+/checkout /contact 302
+/my-account /contact 302

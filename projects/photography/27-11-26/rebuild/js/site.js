@@ -123,7 +123,7 @@
       if (!B[slug].dh || B[slug].dh.indexOf(lay()) < 0) return;
       var b = blockEl(slug); if (!b) return; var delta = null;
       var prev = b.style.getPropertyValue('--dh'); b.style.setProperty('--dh', '0px');   // measure against the designed height
-      all('.stg, .si-embed', b).forEach(function (d) {
+      all('.stg, .si-embed, .se-wpt', b).forEach(function (d) {
         var se = d.closest('.se'); if (!se) return;
         // an embed's real height is its content, not the box Showit drew for it
         var hgt;
@@ -136,7 +136,7 @@
     });
   }
   grow(); addEventListener('load', grow);
-  if ('ResizeObserver' in window) { var ro = new ResizeObserver(grow); all('.si-embed, .stg').forEach(function (d) { ro.observe(d); }); }
+  if ('ResizeObserver' in window) { var ro = new ResizeObserver(grow); all('.si-embed, .stg, .se-wpt').forEach(function (d) { ro.observe(d); }); }
 
   // scroll triggers. A block can itself be sticky, so its natural position is tracked
   // with two in-flow sentinels rather than by observing the block.
