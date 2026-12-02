@@ -297,7 +297,7 @@ def tr_wrap(m):
     cl = t.get('cl', 'fadeIn'); kind = ' tr-l' if cl == 'slideInLeft' else ' tr-r' if cl == 'slideInRight' else ' tr-u' if cl == 'slideInUp' else ' tr-d' if cl == 'slideInDown' else ''
     return f'<div class="{m.group(1)} tr{kind}" data-tran="{sid}">'
 body = re.sub(r'<div class="(str-i[md](?: str-i[md])?)" data-tran="([^"]+)">', tr_wrap, body)
-body = body.replace(' style="width:1200px"', '').replace('href="#/"', 'href="/"')
+body = body.replace(' style="width:1200px"', '').replace('href="#/"', 'href="%s"' % (route.rstrip('/') or '/'))
 body = re.sub(r'href="https?://(?:www\.)?hadiphotographylondon\.com(/[^"]*)?"', lambda m: f'href="{m.group(1) or "/"}"', body)
 
 # WordPress content images: serve the rescued originals from the same /wp-content/uploads/ path
