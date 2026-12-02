@@ -26,7 +26,7 @@
     var ss = all(':scope > .ss', b); if (!ss.length) return;
     idx = ((idx % ss.length) + ss.length) % ss.length;
     ss.forEach(function (s, i) { s.classList.toggle('sactive', i === idx); });
-    b.dataset.state = idx;
+    b.dataset.si = idx;
   }
   Object.keys(B).forEach(function (slug) {
     var aav = B[slug].aav; if (!aav) return;
@@ -34,7 +34,7 @@
     var secs = parseFloat(aav[lay()] || aav.d || aav.m); if (!secs) return;
     setInterval(function () {
       var r = b.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) return;
-      setState(slug, (+b.dataset.state || 0) + 1);
+      setState(slug, (+b.dataset.si || 0) + 1);
     }, Math.max(secs, 1.5) * 1000 + 1000);
   });
 
@@ -62,9 +62,9 @@
     }
   }
   doc.addEventListener('click', function (ev) {
-    var sl = ev.target.closest('[data-state]');
+    var sl = ev.target.closest('[data-state*="|"]');
     if (sl) { ev.preventDefault(); var q = sl.getAttribute('data-state').split('|'), bl = blockEl(q[0]);
-      if (bl) { var cur = +bl.dataset.state || 0; setState(q[0], q[1] === 'next' ? cur + 1 : q[1] === 'prev' ? cur - 1 : +q[1] || 0); } }
+      if (bl) { var cur = +bl.dataset.si || 0; setState(q[0], q[1] === 'next' ? cur + 1 : q[1] === 'prev' ? cur - 1 : +q[1] || 0); } }
     var t = ev.target.closest('[data-pc]'); if (!t) return;
     try { JSON.parse(t.getAttribute('data-pc')).forEach(function (a) { run(a, t); }); } catch (e) {}
   });
