@@ -147,7 +147,7 @@ def lock_rules(layout):
             out_r.append(f'.sib-{s} > .ss > .sc, .sib-{s} > .ss-s > .sc, .sib-{s} > .sc{{height:100%}}')
         side = g.get('locking', {}).get('side')
         if side == 't':  out_r.append(f'.sib-{s}{{position:fixed;top:0;left:0;width:100%}}')
-        if side == 'st': out_r.append(f'.sib-{s}{{position:sticky;top:0}}')
+        if side == 'st': out_r.append(f'.sib-{s}{{position:sticky;top:calc({float(g["locking"].get("offset") or 0):g}*var(--u))}}')
         if b.get('visible') not in ('a', layout): out_r.append(f'.sib-{s}{{display:none}}')
         # background images, block level and per state
         for scope, cfg in [(f'.sib-{s} > .ss-bg', g)] + [(f'.sis-{s}_{st["slug"]}', st.get(layout, {})) for st in b.get('states', [])]:
