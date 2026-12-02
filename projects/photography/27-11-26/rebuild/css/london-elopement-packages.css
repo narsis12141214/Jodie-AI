@@ -2356,8 +2356,8 @@ html{background-color:rgba(213,205,183,1);}
 .sib-large-review > .ss-bg > .sb-bg.bg-d{object-fit:cover;object-position:50% 50%;opacity:1;display:block}
 .sib-our-approach-sticky-1{position:sticky;top:0}
 .sib-service-1{position:sticky;top:0}
-.sib-service-2{position:sticky;top:0}
-.sib-service-3{position:sticky;top:0}
+.sib-service-2{position:sticky;top:calc(95*var(--u))}
+.sib-service-3{position:sticky;top:calc(190*var(--u))}
 .sib-question-3{height:calc(45*var(--u) + var(--dh, 0px))}
 .sib-question-3 > .ss > .sc, .sib-question-3 > .ss-s > .sc, .sib-question-3 > .sc{height:100%}
 .sib-answer-3{height:calc(122*var(--u) + var(--dh, 0px))}

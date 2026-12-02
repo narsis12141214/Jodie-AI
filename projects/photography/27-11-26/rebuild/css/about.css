@@ -595,7 +595,7 @@ html{background-color:rgba(213,205,183,1);}
 .sib-menu-open > .ss > .sc, .sib-menu-open > .ss-s > .sc, .sib-menu-open > .sc{height:calc(619*var(--u));top:var(--p)}
 .sib-menu-open{position:fixed;top:0;left:0;width:100%}
 .sib-top-menu-black{position:sticky;top:0}
-.sib-header-text{position:sticky;top:0}
+.sib-header-text{position:sticky;top:calc(50*var(--u))}
 .sib-inspiration-1{position:sticky;top:0}
 .sib-inspiration-images{position:sticky;top:0}
 .sib-cta > .ss-bg > .sb-bg.bg-m{object-fit:cover;object-position:50% 50%;opacity:0.8;display:block}
