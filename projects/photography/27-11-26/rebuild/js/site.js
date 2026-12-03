@@ -142,7 +142,7 @@
   // drifting backgrounds: half-speed parallax or fixed, as Showit drew them
   var pars = [], reduce = window.matchMedia('(prefers-reduced-motion:reduce)').matches;
   function parSetup() {
-    pars.forEach(function (p) { p.img.style.cssText = ''; });
+    all('.bgc > .sb-bg').forEach(function (im) { im.style.cssText = im._st || ''; });
     pars = []; if (reduce) return;
     var L = lay(), vh = innerHeight;
     Object.keys(B).forEach(function (slug) {
@@ -158,6 +158,12 @@
           img.parentNode.insertBefore(w, img); w.appendChild(img);
         }
         var h = b.offsetHeight, P = cfg[name];
+        if (P === 1) {   // fixed background: pinned by the browser itself and clipped to its block, so nothing is moved by script
+          img.parentNode.style.clipPath = 'inset(0)';
+          img.style.cssText = (img._st || '') + 'position:fixed;top:0;left:0;right:auto;bottom:auto;width:100%;height:100vh;height:100lvh';
+          return;
+        }
+        img.parentNode.style.clipPath = '';
         img.style.cssText = (img._st || '') + 'top:0;bottom:auto;height:' + Math.ceil(h + (vh - h) * P) + 'px;will-change:transform';
         pars.push({ b: b, img: img, P: P });
       });
