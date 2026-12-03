@@ -6,7 +6,8 @@
   var lay = function () { return mq.matches ? 'd' : 'm'; };
   var one = function (s, c) { return (c || doc).querySelector(s); };
   var all = function (s, c) { return Array.prototype.slice.call((c || doc).querySelectorAll(s)); };
-  var blockEl = function (slug) { return doc.getElementById(slug); };
+  // blog posts number repeated blocks ("comments-form(1)"), so fall back to the block's slug
+  var blockEl = function (slug) { return doc.getElementById(slug) || doc.querySelector('[data-bid="' + slug + '"]'); };
 
   // phones: once the page scrolls, the top menu bar becomes a floating frosted bar so the logo
   // and menu icon never sit loose over photos or text; at the very top it stays as designed
@@ -22,7 +23,25 @@
       '.scr .sib-top-menu-white::before,.scr .sib-top-menu-black::before{opacity:1}' +
       '.scr .sib-top-menu-black>.ss-bg{opacity:0}.scr .sib-top-menu-black>.ss{background-color:transparent!important}' +
       '.sie-top-menu-black_view-1_15{transition:transform .25s ease}' +
-      '.scr .sie-top-menu-black_view-1_15{transform:translateX(calc(8*var(--u)))}}';
+      '.scr .sie-top-menu-black_view-1_15{transform:translateX(calc(8*var(--u)))}}' +
+      // desktop: the full menu (logo, links, Contact) stays with the reader in the same frosted bar;
+      // the lone menu icon Showit showed after scrolling is no longer needed
+      '@media (min-width:768px){' +
+      '.sib-top-menu-white,.sib-top-menu-black{position:sticky;top:0;z-index:40}' +
+      '.sib-menu-open,.sib-menu-open-1{z-index:60!important}' +
+      '.sib-sticky-closed-menu,.sib-sticky-closed-menu-1,.sib-sticky-menu{display:none!important}' +
+      '.sib-top-menu-white::before,.sib-top-menu-black::before{content:"";position:absolute;z-index:0;left:16px;right:16px;top:calc(8*var(--u));height:calc(86*var(--u));' +
+      'border-radius:18px;opacity:0;transition:opacity .25s ease;pointer-events:none;box-shadow:0 4px 24px rgba(0,0,0,.10);' +
+      '-webkit-backdrop-filter:blur(18px) saturate(140%);backdrop-filter:blur(18px) saturate(140%)}' +
+      '.sib-top-menu-white::before{background:rgba(28,25,22,.42)}' +
+      '.sib-top-menu-black::before{background:rgba(243,240,234,.82)}' +
+      '.sib-top-menu-black>.ss-bg,.sib-top-menu-black>.ss{transition:opacity .25s ease,background-color .25s ease}' +
+      '.sie-top-menu-white_view-1_2{transition:opacity .25s ease}' +
+      '.scr .sib-top-menu-white::before,.scr .sib-top-menu-black::before{opacity:1}' +
+      '.scr .sib-top-menu-black>.ss-bg{opacity:0}.scr .sib-top-menu-black>.ss{background-color:transparent!important}' +
+      '.scr .sie-top-menu-white_view-1_2{opacity:0}' +
+      '[class*="sie-top-menu-white_view-"][class$="_13"],[class*="sie-top-menu-black_view-"][class$="_13"]{transition:transform .25s ease}' +
+      '.scr [class*="sie-top-menu-white_view-"][class$="_13"],.scr [class*="sie-top-menu-black_view-"][class$="_13"]{transform:translateX(14px)}}';
     doc.head.appendChild(st);
     var on = false;
     var chk = function () { var s = (window.scrollY || 0) > 10; if (s !== on) { on = s; root.classList.toggle('scr', s); } };
@@ -139,6 +158,26 @@
   }
   all('.stg').forEach(function (g) { tile(g); addEventListener('resize', function () { tile(g); grow(); }); });
 
+  // blog posts, "The Latest": each excerpt sits directly under its own title, whatever the title's
+  // length, and the section grows to fit the longest column (Showit pinned two of the three
+  // excerpts to the section bottom, so they drifted away from their titles)
+  function stackLatest(b) {
+    var xs = [];
+    [1, 2, 3].forEach(function (n) { var x = one('.sie-the-latest_view-' + n + '_3', b); if (x) { x.style.top = ''; x.style.left = ''; xs.push(x); } });
+    if (lay() !== 'd') return;
+    b.style.setProperty('--dh', '0px');
+    var base = b.offsetHeight, need = 0;
+    [1, 2, 3].forEach(function (n) {
+      var t = one('.sie-the-latest_view-' + n + '_2', b), x = one('.sie-the-latest_view-' + n + '_3', b);
+      if (!t || !x) return;
+      var tw = one('.se-wpt', t), xw = one('.se-wpt', x);
+      var top = t.offsetTop + (tw ? tw.offsetHeight : t.offsetHeight) + 14;
+      x.style.top = top + 'px'; x.style.left = t.offsetLeft + 'px';
+      need = Math.max(need, top + (xw ? xw.offsetHeight : x.offsetHeight) + 40);
+    });
+    b.style.setProperty('--dh', Math.max(0, Math.round(need - base)) + 'px');
+  }
+
   // dynamic-height blocks grow or shrink with their live content (forms, tile galleries)
   function grow() {
     Object.keys(B).forEach(function (slug) {
@@ -156,6 +195,7 @@
         var diff = hgt - se.offsetHeight; delta = delta === null ? diff : Math.max(delta, diff);
       });
       b.style.setProperty('--dh', delta === null ? (prev || '0px') : Math.max(0, Math.round(delta)) + 'px');   // blocks grow, never shrink
+      if (slug === 'the-latest') stackLatest(b);
       });
     });
   }
