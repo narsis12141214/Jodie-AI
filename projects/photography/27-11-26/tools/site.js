@@ -8,6 +8,27 @@
   var all = function (s, c) { return Array.prototype.slice.call((c || doc).querySelectorAll(s)); };
   var blockEl = function (slug) { return doc.getElementById(slug); };
 
+  // phones: once the page scrolls, the top menu bar becomes a floating frosted bar so the logo
+  // and menu icon never sit loose over photos or text; at the very top it stays as designed
+  (function () {
+    var st = doc.createElement('style');
+    st.textContent = '@media (max-width:767px){' +
+      '.sib-top-menu-white::before,.sib-top-menu-black::before{content:"";position:absolute;z-index:0;left:calc(6*var(--u));right:calc(6*var(--u));top:calc(4*var(--u));bottom:0;' +
+      'border-radius:calc(14*var(--u));opacity:0;transition:opacity .25s ease;pointer-events:none;box-shadow:0 2px 16px rgba(0,0,0,.10);' +
+      '-webkit-backdrop-filter:blur(16px) saturate(140%);backdrop-filter:blur(16px) saturate(140%)}' +
+      '.sib-top-menu-white::before{background:rgba(28,25,22,.40)}' +
+      '.sib-top-menu-black::before{background:rgba(243,240,234,.80)}' +
+      '.sib-top-menu-black>.ss-bg,.sib-top-menu-black>.ss{transition:opacity .25s ease,background-color .25s ease}' +
+      '.scr .sib-top-menu-white::before,.scr .sib-top-menu-black::before{opacity:1}' +
+      '.scr .sib-top-menu-black>.ss-bg{opacity:0}.scr .sib-top-menu-black>.ss{background-color:transparent!important}' +
+      '.sie-top-menu-black_view-1_15{transition:transform .25s ease}' +
+      '.scr .sie-top-menu-black_view-1_15{transform:translateX(calc(8*var(--u)))}}';
+    doc.head.appendChild(st);
+    var on = false;
+    var chk = function () { var s = (window.scrollY || 0) > 10; if (s !== on) { on = s; root.classList.toggle('scr', s); } };
+    addEventListener('scroll', chk, { passive: true }); chk();
+  })();
+
   // true viewport width without the scrollbar, for edge-locked elements
   var setVw = function () { root.style.setProperty('--vw', root.clientWidth + 'px'); };
   setVw(); addEventListener('resize', setVw);
@@ -122,7 +143,8 @@
   function grow() {
     Object.keys(B).forEach(function (slug) {
       if (!B[slug].dh || B[slug].dh.indexOf(lay()) < 0) return;
-      var b = blockEl(slug); if (!b) return; var delta = null;
+      // blog post loops repeat a block several times on one page: size every copy on its own
+      all('[data-bid="' + slug + '"]').forEach(function (b) { var delta = null;
       var prev = b.style.getPropertyValue('--dh'); b.style.setProperty('--dh', '0px');   // measure against the designed height
       all('.stg, .si-embed, .se-wpt', b).forEach(function (d) {
         var se = d.closest('.se'); if (!se) return;
@@ -134,6 +156,7 @@
         var diff = hgt - se.offsetHeight; delta = delta === null ? diff : Math.max(delta, diff);
       });
       b.style.setProperty('--dh', delta === null ? (prev || '0px') : Math.max(0, Math.round(delta)) + 'px');   // blocks grow, never shrink
+      });
     });
   }
   grow(); addEventListener('load', grow);

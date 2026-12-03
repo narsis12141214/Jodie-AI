@@ -25,7 +25,6 @@ img{display:block;border:0}
 .se-wpt{position:absolute;inset:0 0 auto 0;height:auto}
 .se-wpt img{max-width:100%;height:auto}
 .se-wpt p,.se-wpt h2,.se-wpt h3,.se-wpt h4,.se-wpt ul,.se-wpt ol{margin:0 0 1em}
-.se-wpt h2,.se-wpt h3{margin-top:1.4em}
 .se-wpt ul,.se-wpt ol{padding-left:1.4em}
 .se-icon svg{width:100%;height:100%;display:block}
 .se-line svg{width:100%;height:100%;vertical-align:top}
@@ -40,7 +39,6 @@ img{display:block;border:0}
 .sf{position:relative;width:100%;height:100%;overflow:hidden;touch-action:pan-y}
 .sf-track{display:flex;height:100%;gap:calc(16*var(--u));will-change:transform;transition:transform .6s cubic-bezier(.25,.1,.25,1)}
 .sf-cell{height:100%;width:auto;flex:none;object-fit:cover}
-
 .js .tr{opacity:0;transition:opacity var(--td,.5s) ease var(--tdl,0s)}
 .js .tr.in{opacity:1}
 .js .tr-l,.js .tr-r,.js .tr-u,.js .tr-d{opacity:1;transition:transform var(--td,1s) ease var(--tdl,0s)}
@@ -71,9 +69,6 @@ img.wp-smiley, img.emoji{display: inline !important;
 .wp-block-rank-math-related-posts.rank-math-related-posts.is-style-grid-horizontal .rank-math-related-thumb img, .wp-block-rank-math-related-posts.rank-math-related-posts.rank-math-related-grid-horizontal .rank-math-related-thumb img{width:140px;height:140px;-o-object-fit:cover;object-fit:cover}
 .wp-block-rank-math-related-posts.rank-math-related-posts.is-style-grid-horizontal .rank-math-related-content, .wp-block-rank-math-related-posts.rank-math-related-posts.rank-math-related-grid-horizontal .rank-math-related-content{flex:1;min-width:0;display:flex;flex-direction:column}
 .wp-block-rank-math-related-posts.rank-math-related-posts.is-style-grid-horizontal .rank-math-related-title, .wp-block-rank-math-related-posts.rank-math-related-posts.rank-math-related-grid-horizontal .rank-math-related-title{margin-top:0}
-@media (max-width: 640px){.wp-block-rank-math-related-posts.rank-math-related-posts.is-style-grid-horizontal .rank-math-related-wrap,.wp-block-rank-math-related-posts.rank-math-related-posts.rank-math-related-grid-horizontal .rank-math-related-wrap{grid-template-columns:1fr}
-.wp-block-rank-math-related-posts.rank-math-related-posts.is-style-grid-horizontal .rank-math-related-thumb, .wp-block-rank-math-related-posts.rank-math-related-posts.rank-math-related-grid-horizontal .rank-math-related-thumb{flex:0 0 100px}
-.wp-block-rank-math-related-posts.rank-math-related-posts.is-style-grid-horizontal .rank-math-related-thumb img, .wp-block-rank-math-related-posts.rank-math-related-posts.rank-math-related-grid-horizontal .rank-math-related-thumb img{width:100px;height:100px}
 .wp-block-rank-math-related-posts.rank-math-related-posts.is-style-list-vertical .rank-math-related-wrap, .wp-block-rank-math-related-posts.rank-math-related-posts.rank-math-related-list-vertical .rank-math-related-wrap{grid-template-columns:1fr}
 .wp-block-rank-math-related-posts.rank-math-related-posts.is-style-list-horizontal .rank-math-related-wrap, .wp-block-rank-math-related-posts.rank-math-related-posts.rank-math-related-list-horizontal .rank-math-related-wrap{grid-template-columns:1fr}
 .wp-block-rank-math-related-posts.rank-math-related-posts.is-style-list-horizontal .rank-math-related-item, .wp-block-rank-math-related-posts.rank-math-related-posts.rank-math-related-list-horizontal .rank-math-related-item{display:flex;gap:20px;align-items:flex-start}
@@ -81,12 +76,6 @@ img.wp-smiley, img.emoji{display: inline !important;
 .wp-block-rank-math-related-posts.rank-math-related-posts.is-style-list-horizontal .rank-math-related-thumb img, .wp-block-rank-math-related-posts.rank-math-related-posts.rank-math-related-list-horizontal .rank-math-related-thumb img{width:180px;height:180px;-o-object-fit:cover;object-fit:cover}
 .wp-block-rank-math-related-posts.rank-math-related-posts.is-style-list-horizontal .rank-math-related-content, .wp-block-rank-math-related-posts.rank-math-related-posts.rank-math-related-list-horizontal .rank-math-related-content{flex:1;min-width:0;display:flex;flex-direction:column}
 .wp-block-rank-math-related-posts.rank-math-related-posts.is-style-list-horizontal .rank-math-related-title, .wp-block-rank-math-related-posts.rank-math-related-posts.rank-math-related-list-horizontal .rank-math-related-title{margin-top:0}
-@media (max-width: 640px){.wp-block-rank-math-related-posts.rank-math-related-posts.is-style-list-horizontal .rank-math-related-item,.wp-block-rank-math-related-posts.rank-math-related-posts.rank-math-related-list-horizontal .rank-math-related-item{gap:16px}
-.wp-block-rank-math-related-posts.rank-math-related-posts.is-style-list-horizontal .rank-math-related-thumb, .wp-block-rank-math-related-posts.rank-math-related-posts.rank-math-related-list-horizontal .rank-math-related-thumb{flex:0 0 120px}
-.wp-block-rank-math-related-posts.rank-math-related-posts.is-style-list-horizontal .rank-math-related-thumb img, .wp-block-rank-math-related-posts.rank-math-related-posts.rank-math-related-list-horizontal .rank-math-related-thumb img{width:120px;height:120px}
-@media (max-width: 480px){.wp-block-rank-math-related-posts.rank-math-related-posts.is-style-list-horizontal .rank-math-related-item,.wp-block-rank-math-related-posts.rank-math-related-posts.rank-math-related-list-horizontal .rank-math-related-item{flex-direction:column}
-.wp-block-rank-math-related-posts.rank-math-related-posts.is-style-list-horizontal .rank-math-related-thumb, .wp-block-rank-math-related-posts.rank-math-related-posts.rank-math-related-list-horizontal .rank-math-related-thumb{flex:0 0 auto;width:100%}
-.wp-block-rank-math-related-posts.rank-math-related-posts.is-style-list-horizontal .rank-math-related-thumb img, .wp-block-rank-math-related-posts.rank-math-related-posts.rank-math-related-list-horizontal .rank-math-related-thumb img{width:100%;height:auto;max-height:200px}
 .wp-block-rank-math-related-posts.rank-math-related-posts .rank-math-related-item{border-radius:var(--rm-related-border-radius);padding:var(--rm-related-card-padding);background:inherit;transition:transform var(--rm-related-transition),box-shadow var(--rm-related-transition)}
 .wp-block-rank-math-related-posts.rank-math-related-posts .rank-math-related-item:hover{transform:translateY(-2px);box-shadow:var(--rm-related-hover-shadow)}
 .wp-block-rank-math-related-posts.rank-math-related-posts .rank-math-related-title{margin:0.5rem 0;font-size:inherit;line-height:inherit}
@@ -228,7 +217,9 @@ transition: transform 0.6s ease;
 height: 100%;
 object-fit: cover;}
 .zoom-effect-container:hover .image{transform: scale(1.015);}
-
+@media (max-width: 640px){.wp-block-rank-math-related-posts.rank-math-related-posts.is-style-grid-horizontal .rank-math-related-wrap,.wp-block-rank-math-related-posts.rank-math-related-posts.rank-math-related-grid-horizontal .rank-math-related-wrap{grid-template-columns:1fr}.wp-block-rank-math-related-posts.rank-math-related-posts.is-style-grid-horizontal .rank-math-related-thumb,.wp-block-rank-math-related-posts.rank-math-related-posts.rank-math-related-grid-horizontal .rank-math-related-thumb{flex:0 0 100px}.wp-block-rank-math-related-posts.rank-math-related-posts.is-style-grid-horizontal .rank-math-related-thumb img,.wp-block-rank-math-related-posts.rank-math-related-posts.rank-math-related-grid-horizontal .rank-math-related-thumb img{width:100px;height:100px}}
+@media (max-width: 640px){.wp-block-rank-math-related-posts.rank-math-related-posts.is-style-list-horizontal .rank-math-related-item,.wp-block-rank-math-related-posts.rank-math-related-posts.rank-math-related-list-horizontal .rank-math-related-item{gap:16px}.wp-block-rank-math-related-posts.rank-math-related-posts.is-style-list-horizontal .rank-math-related-thumb,.wp-block-rank-math-related-posts.rank-math-related-posts.rank-math-related-list-horizontal .rank-math-related-thumb{flex:0 0 120px}.wp-block-rank-math-related-posts.rank-math-related-posts.is-style-list-horizontal .rank-math-related-thumb img,.wp-block-rank-math-related-posts.rank-math-related-posts.rank-math-related-list-horizontal .rank-math-related-thumb img{width:120px;height:120px}}
+@media (max-width: 480px){.wp-block-rank-math-related-posts.rank-math-related-posts.is-style-list-horizontal .rank-math-related-item,.wp-block-rank-math-related-posts.rank-math-related-posts.rank-math-related-list-horizontal .rank-math-related-item{flex-direction:column}.wp-block-rank-math-related-posts.rank-math-related-posts.is-style-list-horizontal .rank-math-related-thumb,.wp-block-rank-math-related-posts.rank-math-related-posts.rank-math-related-list-horizontal .rank-math-related-thumb{flex:0 0 auto;width:100%}.wp-block-rank-math-related-posts.rank-math-related-posts.is-style-list-horizontal .rank-math-related-thumb img,.wp-block-rank-math-related-posts.rank-math-related-posts.rank-math-related-list-horizontal .rank-math-related-thumb img{width:100%;height:auto;max-height:200px}}
 @media (max-width:767px){
 html{background-color:rgba(255,255,255,1);}
 .se:has(.st-primary){border-radius:calc(10*var(--u));box-shadow:none;opacity:1;overflow:hidden;}
@@ -815,7 +806,7 @@ html{background-color:rgba(255,255,255,1);}
 .sib-menu-open{--p:max(0px, calc((100vh - 619*var(--u))/2));height:max(100vh, calc(619*var(--u)))}
 .sib-menu-open > .ss > .sc, .sib-menu-open > .ss-s > .sc, .sib-menu-open > .sc{height:calc(619*var(--u));top:var(--p)}
 .sib-menu-open{position:fixed;top:0;left:0;width:100%}
-.sib-top-menu-black{position:sticky;top:0}
+.sib-top-menu-black{position:sticky;top:calc(0*var(--u))}
 .sib-post-header{height:calc(212*var(--u) + var(--dh, 0px))}
 .sib-post-header > .ss > .sc, .sib-post-header > .ss-s > .sc, .sib-post-header > .sc{height:100%}
 .sib-post-sidebar{height:calc(240*var(--u) + var(--dh, 0px))}
@@ -1423,7 +1414,7 @@ html{background-color:rgba(249,249,245,1);}
 .sib-menu-open{position:fixed;top:0;left:0;width:100%}
 .sib-post-header{height:calc(330*var(--u) + var(--dh, 0px))}
 .sib-post-header > .ss > .sc, .sib-post-header > .ss-s > .sc, .sib-post-header > .sc{height:100%}
-.sib-post-sidebar{position:sticky;top:0}
+.sib-post-sidebar{position:sticky;top:calc(0*var(--u))}
 .sib-post-content-area{height:calc(1667*var(--u) + var(--dh, 0px))}
 .sib-post-content-area > .ss > .sc, .sib-post-content-area > .ss-s > .sc, .sib-post-content-area > .sc{height:100%}
 .sib-existing-comments{height:calc(100*var(--u) + var(--dh, 0px))}
@@ -1434,3 +1425,5 @@ html{background-color:rgba(249,249,245,1);}
 .sib-the-latest > .ss > .sc, .sib-the-latest > .ss-s > .sc, .sib-the-latest > .sc{height:100%}
 .sib-sticky-menu{position:fixed;top:0;left:0;width:100%}
 }
+
+.sie-post-content-area_2{display:none}

@@ -69,6 +69,19 @@ rest = re.sub(r'@font-face\s*\{[^}]*\}', '', css_all)
 # keyframes and other at-rules pass through untouched
 at_rules = re.findall(r'@(?:-webkit-)?keyframes[^{]*\{(?:[^{}]*\{[^}]*\})*[^}]*\}', rest)
 rest = re.sub(r'@(?:-webkit-)?keyframes[^{]*\{(?:[^{}]*\{[^}]*\})*[^}]*\}', '', rest)
+# @media / @supports blocks (WordPress plugin styles) contain nested rules: pass them through whole
+def _take_nested(t):
+    keep, outp, i = [], [], 0
+    for m in re.finditer(r'@(?:media|supports)[^{]*\{', t):
+        if m.start() < i: continue
+        d, k = 1, m.end()
+        while k < len(t) and d:
+            d += {'{': 1, '}': -1}.get(t[k], 0); k += 1
+        outp.append(t[i:m.start()]); keep.append(t[m.start():k]); i = k
+    outp.append(t[i:])
+    return ''.join(outp), keep
+rest, nested = _take_nested(rest)
+at_rules += nested
 for sel_raw, body in re.findall(r'([^{}]+)\{([^}]*)\}', rest):
     buckets = {'d': [], 'm': [], 'b': []}
     for sel in sel_raw.split(','):
@@ -179,7 +192,6 @@ img{{display:block;border:0}}
 .se-wpt{{position:absolute;inset:0 0 auto 0;height:auto}}
 .se-wpt img{{max-width:100%;height:auto}}
 .se-wpt p,.se-wpt h2,.se-wpt h3,.se-wpt h4,.se-wpt ul,.se-wpt ol{{margin:0 0 1em}}
-.se-wpt h2,.se-wpt h3{{margin-top:1.4em}}
 .se-wpt ul,.se-wpt ol{{padding-left:1.4em}}
 .se-icon svg{{width:100%;height:100%;display:block}}
 .se-line svg{{width:100%;height:100%;vertical-align:top}}
@@ -370,11 +382,13 @@ head = f"""<!doctype html>
 </head>
 <body>
 """
+# phones get the widget's compact size: the full card covered most of the bottom of the screen
+MOBILE_CHAT = '<script>if(matchMedia("(max-width:767px)").matches)document.querySelector("elevenlabs-convai").setAttribute("variant","compact")</script>'
 foot = f"""
 <script>window.__blocks={json.dumps(bmeta)}</script>
 <script src="/js/site.js" defer></script>
 {'<script src="https://cdnjs.cloudflare.com/ajax/libs/iframe-resizer/3.5.14/iframeResizer.min.js" defer></script><script>addEventListener("load",function(){if(window.iFrameResize)iFrameResize({checkOrigin:false,heightCalculationMethod:"taggedElement"},"iframe[src*=dubsado]")})</script>' if dubsado else ''}
-{(eleven.group(0) + '<script src="https://unpkg.com/@elevenlabs/convai-widget-embed" async></script>') if eleven else ''}
+{(eleven.group(0) + MOBILE_CHAT + '<script src="https://unpkg.com/@elevenlabs/convai-widget-embed" async></script>') if eleven else ''}
 </body>
 </html>
 """
