@@ -367,6 +367,7 @@ head = f"""<!doctype html>
 <link rel="stylesheet" href="/css/{slug}.css">
 <script>document.documentElement.classList.add('js')</script>
 {ld}
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-7NB9D2XR7N"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag("js",new Date());gtag("config","G-7NB9D2XR7N");</script>
 </head>
 <body>
 """
