@@ -1,9 +1,36 @@
 # Current Priorities
 
-Last updated: 2026-11-08 (Sunday close-out)
+Last updated: 2026-12-03 (Thursday, 02:45 close-out)
 Note: Window 3 targets still not formally set. Window 2 never got a final read.
 
-## FRIDAY 27 NOVEMBER
+## THURSDAY 3 DECEMBER (later today)
+
+**THE NEW SITE IS LIVE.** hadiphotographylondon.com left Showit at about 01:35 on 3 Dec and is served from Cloudflare (Worker `hadi-photography`, static files from `projects/photography/27-11-26/rebuild/`). Deploy: `cd rebuild && CI=true npx wrangler deploy`. Preview address still works: hadi-photography.hadiphotography.workers.dev.
+
+**Open with: Hadi's list of small adjustments.** He said "there are other small adjustments that are needed", not yet named. Ask for the list.
+
+**Known open on the site (Jodie):**
+1. Homepage "Explore our elopement weddings work" collage rows differ in size from the old site.
+2. Menu icon missing top-right after scrolling (seen on Pricing in a test, not rechecked).
+3. Chat bubble covers two links at the bottom of the homepage first screen on desktop.
+4. Not tested: contact form enquiry end to end (it is the Dubsado form), Portfolio dropdown, the three other fixed-background sections (Pricing large review, Proposal reviews, Engagement "what makes our work different"), FAQ on mobile.
+5. Desktop slow-drift backgrounds still move by script. Fine so far; watch for stutter reports.
+6. render.py is behind the live files (flat page files, embed style scoping, WebP rewrite, self-links were patched in place). Do not re-render a page without carrying those across.
+
+**Time-limited: the old Showit host (38.58.225.33) still answered on 3 Dec.** Twelve missing blog image sizes were pulled from it tonight. Anything else found missing must be fetched before Showit switches it off. Hadi still has no answer on whether the plan was extended.
+
+**Shop is offline** (shop, cart and preset links go to /contact). Restore WordPress + WooCommerce from Hadi's 1.3 GB All-in-One WP Migration backup on a `shop.` subdomain, then wire purchase buttons to checkout. Not urgent, the shop was inactive. The backup file is the only copy.
+
+**Hadi:** send a test enquiry through the contact form. Cancel Hotjar if it is still a paid plan. Back up `projects/photography/` (site assets are not in git). Font licences still open.
+
+**Done 2-3 Dec, for the record:** Cloudflare login and deploy, menu navigation, sticky pin offsets, drifting and fixed backgrounds, covered sticky sections switched off (Safari show-through), entrance fades on far-placed content (My Approach), More to Explore pictures, Pricing FAQ synced with Hadi's live fix, Google Analytics tag added (GTM and Hotjar dropped on Hadi's say), domain cutover, http to https, button colours, blog pictures to WebP. Search Console sitemap resubmitted by Hadi (26 pages), Analytics realtime confirmed by Hadi.
+
+**Unchanged and open (business):** spam filter (113 days), follow-up system never deployed, Monsieur contract, Chic contract unsent, Selina review ask never sent, Elan waiting on the owner. All UNVERIFIED since 27 Nov.
+
+---
+
+## FRIDAY 27 NOVEMBER (SUPERSEDED)
+
 
 **SHOWIT EXPIRES 3 DECEMBER (corrected by Hadi; not 26 Nov). Migration is live work and the top priority.**
 Decision 27 Nov: exact copy of the current site, redesign later. Nine pages rebuilt and verified against live. Report: `projects/photography/27-11-26/site-scan-report.html`.

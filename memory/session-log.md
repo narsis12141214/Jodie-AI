@@ -1,5 +1,10 @@
 # Session Log
 
+## 2026-11-27 into 12-03 (Showit migration, site live 3 Dec ~01:35)
+Done: hadiphotographylondon.com rebuilt as an exact copy and moved off Showit onto Cloudflare the day the plan expired. Nine pages plus blog, redirects, sitemap, Analytics. Scroll-up show-through, My Approach fade-ins, fixed backgrounds, button colours and Pricing FAQ fixed on Hadi's reports; blog pictures to WebP; twelve missing blog image sizes rescued from the old host.
+Next: Hadi's list of small adjustments, homepage collage size, menu icon, chat bubble, contact form test. Shop restore on a `shop.` subdomain later. Bring render.py level with the live files.
+Pipeline: no changes recorded this stretch. Everything business-side is as of 27 Nov and unverified.
+
 ## 2026-10-16 into 11-08 (stretch: Steva delivered, Chic reworked, Nicole negotiated down to four hours)
 Done: (1) **Steva wedding delivered**, proofs loved, additional-edit pricing built after I flagged that her
 "200 instead of 100" meant TOTAL and Hadi's draft Option 3 would have overcharged her £150. Two tiers sent,
