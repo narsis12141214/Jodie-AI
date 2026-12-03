@@ -30,7 +30,7 @@
       '.sib-top-menu-white,.sib-top-menu-black{position:sticky;top:calc(-1*var(--mh,200px));z-index:40;transition:transform .3s ease}' +
       '.mnt .sib-top-menu-white,.mnt .sib-top-menu-black{transition:none}' +
       '.sib-menu-open,.sib-menu-open-1{z-index:60!important}' +
-      '.mup .sib-sticky-closed-menu,.mup .sib-sticky-closed-menu-1,.mup .sib-sticky-menu{display:none!important}' +
+      '.sib-sticky-closed-menu,.sib-sticky-closed-menu-1,.sib-sticky-menu{display:none!important}' +
       '.sib-top-menu-white::before,.sib-top-menu-black::before{content:"";position:absolute;z-index:0;left:16px;right:16px;top:calc(8*var(--u));height:calc(86*var(--u));' +
       'border-radius:18px;opacity:0;transition:opacity .25s ease;pointer-events:none;box-shadow:0 4px 24px rgba(0,0,0,.10);' +
       '-webkit-backdrop-filter:blur(18px) saturate(140%);backdrop-filter:blur(18px) saturate(140%)}' +

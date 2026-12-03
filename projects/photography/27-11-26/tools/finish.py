@@ -9,7 +9,7 @@ Usage: finish.py <capture_dir> <page.html> [...]"""
 import re, sys, json, os
 cap = sys.argv[1]
 manifest = json.load(open(f'{cap}/assets/manifest.json'))
-CSS_V, JS_V = '11', '12'
+CSS_V, JS_V = '11', '13'
 SITE = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'rebuild')
 
 def scope_css(css, pre):
