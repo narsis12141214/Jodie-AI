@@ -1,8 +1,15 @@
 {
   "name": "hadi-photography",
+  "main": "../worker/index.js",
   "compatibility_date": "2026-11-29",
+  "routes": [
+    { "pattern": "www.hadiphotographylondon.com", "custom_domain": true },
+    { "pattern": "hadiphotographylondon.com", "custom_domain": true }
+  ],
   "assets": {
     "directory": ".",
+    "binding": "ASSETS",
+    "run_worker_first": true,
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page"
   }
