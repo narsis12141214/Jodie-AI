@@ -71,17 +71,17 @@ img{display:block;border:0}
 .sie-details_5 svg{vertical-align:top;overflow:visible;pointer-events:none;box-sizing:content-box;}
 .sie-details_8 svg{vertical-align:top;overflow:visible;pointer-events:none;box-sizing:content-box;}
 .sib-other-a-la-carte{z-index:3;}
-.sib-faq-1{z-index:1;}
-.sib-question-1{z-index:1;}
-.sib-answer-1{z-index:1;}
-.sib-question-2{z-index:1;}
-.sib-answer-2{z-index:1;}
-.sib-question-3{z-index:1;}
-.sib-answer-3{z-index:1;}
-.sib-question-5{z-index:1;}
-.sib-answer-5{z-index:1;}
-.sib-question-6{z-index:1;}
-.sib-answer-6{z-index:1;}
+.sib-faq-1{z-index:3;}
+.sib-question-1{z-index:3;}
+.sib-answer-1{z-index:3;}
+.sib-question-2{z-index:3;}
+.sib-answer-2{z-index:3;}
+.sib-question-3{z-index:3;}
+.sib-answer-3{z-index:3;}
+.sib-question-5{z-index:3;}
+.sib-answer-5{z-index:3;}
+.sib-question-6{z-index:3;}
+.sib-answer-6{z-index:3;}
 .sib-reviews{z-index:3;}
 .sie-reviews_2 svg{vertical-align:top;overflow:visible;pointer-events:none;box-sizing:content-box;}
 .sib-brand-manifesto{z-index:3;}
@@ -2376,3 +2376,7 @@ html{background-color:rgba(213,205,183,1);}
 .sib-get-in-touch > .ss > .sc, .sib-get-in-touch > .ss-s > .sc, .sib-get-in-touch > .sc{height:100%}
 .sib-sticky-closed-menu{position:fixed;top:0;left:0;width:100%}
 }
+
+.sib-new-canvas-2{z-index:3;}
+@media (max-width:767px){.sib-new-canvas-2{height:calc(200*var(--u));}.sib-new-canvas-2 .ss-bg{background-color:rgba(249,249,245,1);}}
+@media (min-width:768px){.sib-new-canvas-2{height:calc(127*var(--u));}.sib-new-canvas-2 .ss-bg{background-color:rgba(249,249,245,1);}}
