@@ -2,6 +2,7 @@
   "name": "hadi-photography",
   "main": "../worker/index.js",
   "compatibility_date": "2026-11-29",
+  "workers_dev": true,
   "routes": [
     { "pattern": "www.hadiphotographylondon.com", "custom_domain": true },
     { "pattern": "hadiphotographylondon.com", "custom_domain": true }
