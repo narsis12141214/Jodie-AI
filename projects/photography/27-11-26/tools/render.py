@@ -193,8 +193,7 @@ img{{display:block;border:0}}
 .sb-bg{{position:absolute;inset:0;width:100%;height:100%;display:none;pointer-events:none}}
 .sf{{position:relative;width:100%;height:100%;overflow:hidden;touch-action:pan-y}}
 .sf-track{{display:flex;height:100%;gap:calc(16*var(--u));will-change:transform;transition:transform .6s cubic-bezier(.25,.1,.25,1)}}
-.sf-cell{{height:100%;width:auto;flex:none;transform:scale(.85);opacity:.8;transition:opacity .3s,transform .3s;object-fit:cover}}
-.sf-cell.on{{transform:none;opacity:1}}
+.sf-cell{{height:100%;width:auto;flex:none;object-fit:cover}}
 .js .tr{{opacity:0;transition:opacity var(--td,.5s) ease var(--tdl,0s)}}
 .js .tr.in{{opacity:1}}
 .js .tr-l,.js .tr-r,.js .tr-u,.js .tr-d{{opacity:1;transition:transform var(--td,1s) ease var(--tdl,0s)}}
