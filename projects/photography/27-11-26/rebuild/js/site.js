@@ -15,9 +15,10 @@
   // entrance fades
   if ('IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (es) {
-      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+      es.forEach(function (e) { if (e.isIntersecting) { (e.target._tr || e.target).classList.add('in'); io.unobserve(e.target); } });
     }, { rootMargin: '0px 0px -8% 0px' });
-    all('.tr').forEach(function (el) { io.observe(el); });
+    // the wrapper has no box of its own; watch the element it wraps, which can sit far from its block
+    all('.tr').forEach(function (el) { var t = one('.se', el) || el; t._tr = el; io.observe(t); });
   } else { all('.tr').forEach(function (el) { el.classList.add('in'); }); }
 
   // block states
