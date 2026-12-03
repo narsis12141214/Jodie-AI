@@ -24,12 +24,13 @@
       '.scr .sib-top-menu-black>.ss-bg{opacity:0}.scr .sib-top-menu-black>.ss{background-color:transparent!important}' +
       '.sie-top-menu-black_view-1_15{transition:transform .25s ease}' +
       '.scr .sie-top-menu-black_view-1_15{transform:translateX(calc(8*var(--u)))}}' +
-      // desktop: the full menu (logo, links, Contact) stays with the reader in the same frosted bar;
-      // the lone menu icon Showit showed after scrolling is no longer needed
+      // desktop: the menu scrolls away as designed; when the reader scrolls back UP it slides in
+      // as a floating frosted bar, and slides out again as soon as they scroll down
       '@media (min-width:768px){' +
-      '.sib-top-menu-white,.sib-top-menu-black{position:sticky;top:0;z-index:40}' +
+      '.sib-top-menu-white,.sib-top-menu-black{position:sticky;top:calc(-1*var(--mh,200px));z-index:40;transition:transform .3s ease}' +
+      '.mnt .sib-top-menu-white,.mnt .sib-top-menu-black{transition:none}' +
       '.sib-menu-open,.sib-menu-open-1{z-index:60!important}' +
-      '.sib-sticky-closed-menu,.sib-sticky-closed-menu-1,.sib-sticky-menu{display:none!important}' +
+      '.mup .sib-sticky-closed-menu,.mup .sib-sticky-closed-menu-1,.mup .sib-sticky-menu{display:none!important}' +
       '.sib-top-menu-white::before,.sib-top-menu-black::before{content:"";position:absolute;z-index:0;left:16px;right:16px;top:calc(8*var(--u));height:calc(86*var(--u));' +
       'border-radius:18px;opacity:0;transition:opacity .25s ease;pointer-events:none;box-shadow:0 4px 24px rgba(0,0,0,.10);' +
       '-webkit-backdrop-filter:blur(18px) saturate(140%);backdrop-filter:blur(18px) saturate(140%)}' +
@@ -37,15 +38,35 @@
       '.sib-top-menu-black::before{background:rgba(243,240,234,.82)}' +
       '.sib-top-menu-black>.ss-bg,.sib-top-menu-black>.ss{transition:opacity .25s ease,background-color .25s ease}' +
       '.sie-top-menu-white_view-1_2{transition:opacity .25s ease}' +
-      '.scr .sib-top-menu-white::before,.scr .sib-top-menu-black::before{opacity:1}' +
-      '.scr .sib-top-menu-black>.ss-bg{opacity:0}.scr .sib-top-menu-black>.ss{background-color:transparent!important}' +
-      '.scr .sie-top-menu-white_view-1_2{opacity:0}' +
+      '.mup .sib-top-menu-white::before,.mup .sib-top-menu-black::before{opacity:1}' +
+      '.mup .sib-top-menu-black>.ss-bg{opacity:0}.mup .sib-top-menu-black>.ss{background-color:transparent!important}' +
+      '.mup .sie-top-menu-white_view-1_2{opacity:0}' +
       '[class*="sie-top-menu-white_view-"][class$="_13"],[class*="sie-top-menu-black_view-"][class$="_13"]{transition:transform .25s ease}' +
-      '.scr [class*="sie-top-menu-white_view-"][class$="_13"],.scr [class*="sie-top-menu-black_view-"][class$="_13"]{transform:translateX(14px)}}';
+      '.mup [class*="sie-top-menu-white_view-"][class$="_13"],.mup [class*="sie-top-menu-black_view-"][class$="_13"]{transform:translateX(14px)}}';
     doc.head.appendChild(st);
-    var on = false;
-    var chk = function () { var s = (window.scrollY || 0) > 10; if (s !== on) { on = s; root.classList.toggle('scr', s); } };
-    addEventListener('scroll', chk, { passive: true }); chk();
+    var on = false, up = false, lastY = window.scrollY || 0;
+    var bar = function () { return one('.sib-top-menu-white') || one('.sib-top-menu-black'); };
+    var chk = function () {
+      var y = window.scrollY || 0, s = y > 10;
+      if (s !== on) { on = s; root.classList.toggle('scr', s); }
+      if (!mq.matches) { if (up) { up = false; root.classList.remove('mup'); } lastY = y; return; }
+      var b = bar(); if (!b) return;
+      // the block itself can be 1px tall with the menu overflowing it, so measure what it shows
+      var bt = b.getBoundingClientRect().top, h = b.offsetHeight;
+      all('[class*="sie-"]', b).forEach(function (e) { var r = e.getBoundingClientRect(); if (r.height && r.bottom - bt > h) h = r.bottom - bt; });
+      h = Math.ceil(Math.max(h, 120 * parseFloat(getComputedStyle(root).getPropertyValue('--u') || 1) || 0)) + 4;
+      root.style.setProperty('--mh', h + 'px');
+      var d = y - lastY;
+      if (y <= 10) up = false;
+      else if (d < -4 && y > h) up = true;     // scrolling back up, past the menu: bring the bar in
+      else if (d > 4) up = false;              // scrolling down: let it go
+      if (Math.abs(d) > 4 || y <= 10) lastY = y;
+      root.classList.toggle('mup', up);
+      // while the bar is in and the page is near the top, pin it exactly to the top edge
+      root.classList.toggle('mnt', up && y < h);
+      b.style.transform = up ? 'translateY(' + Math.min(y, h) + 'px)' : '';
+    };
+    addEventListener('scroll', chk, { passive: true }); addEventListener('resize', chk); chk();
   })();
 
   // true viewport width without the scrollbar, for edge-locked elements
