@@ -166,6 +166,8 @@
   function parTick() {
     for (var i = 0; i < pars.length; i++) {
       var p = pars[i], r = p.b.getBoundingClientRect();
+      var near = r.bottom > -innerHeight && r.top < 2 * innerHeight;
+      if (near !== p.near) { p.near = near; p.img.style.willChange = near ? 'transform' : 'auto'; }   // only hold a layer while it is close
       if (r.bottom < -50 || r.top > innerHeight + 50) continue;
       p.img.style.transform = 'translate3d(0,' + Math.round(-r.top * p.P) + 'px,0)';
     }
@@ -173,6 +175,42 @@
   parSetup(); addEventListener('resize', parSetup); addEventListener('load', parSetup);
   var ptick = false;
   addEventListener('scroll', function () { if (ptick || !pars.length) return; ptick = true; requestAnimationFrame(function () { ptick = false; parTick(); }); }, { passive: true });
+
+  // stuck blocks that later sections have completely covered are switched off, so a browser that is
+  // slow to repaint on a fast scroll has nothing underneath to show through
+  var stick = [], flow = [];
+  var cst = doc.createElement('style'); cst.textContent = '.sb.cov,.sb.cov *{visibility:hidden!important}'; doc.head.appendChild(cst);
+  function covSetup() {
+    stick.forEach(function (s) { s.b.classList.remove('cov'); });
+    stick = []; flow = [];
+    all('.sb').forEach(function (b, i) {
+      var cs = getComputedStyle(b), z = +cs.zIndex || 0;
+      if (cs.display === 'none') return;
+      if (cs.position === 'sticky') return stick.push({ b: b, i: i, z: z, off: false });
+      var bg = one(':scope > .ss-bg', b);
+      if (cs.position === 'relative' && bg && /^rgb\(/.test(getComputedStyle(bg).backgroundColor)) flow.push({ b: b, i: i, z: z });
+    });
+    covTick();
+  }
+  function covTick() {
+    var vh = innerHeight;
+    stick.forEach(function (s) {
+      var r = s.b.getBoundingClientRect(), top = Math.max(r.top, 0), bot = Math.min(r.bottom, vh), on = false;
+      if (bot > top) {
+        var c = top - 400;   // margin, so the block is back well before any of it can be seen
+        for (var k = 0; k < flow.length; k++) {
+          var f = flow[k]; if (f.i < s.i || f.z < s.z) continue;
+          var q = f.b.getBoundingClientRect(); if (!q.height || q.bottom <= c) continue;
+          if (q.top > c + 1) break;
+          c = q.bottom; if (c >= bot) { on = true; break; }
+        }
+      }
+      if (on !== s.off) { s.off = on; s.b.classList.toggle('cov', on); }
+    });
+  }
+  covSetup(); addEventListener('resize', covSetup); addEventListener('load', covSetup);
+  var ctick = false;
+  addEventListener('scroll', function () { if (ctick || !stick.length) return; ctick = true; requestAnimationFrame(function () { ctick = false; covTick(); }); }, { passive: true });
 
   // scroll triggers. A block can itself be sticky, so its natural position is tracked
   // with two in-flow sentinels rather than by observing the block.
