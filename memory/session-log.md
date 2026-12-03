@@ -1,5 +1,10 @@
 # Session Log
 
+## 2026-12-03 into 12-04 (site polish + SEO/LLM audit)
+Done: Desktop menu reworked to hide on scroll down and appear on scroll up (approved); lone menu icon removed; blog comments live by email to hello@ (test received). SEO/LLM audit of the live site: all AI crawlers allowed, 26-page sitemap, invalid structured data on Elopement and Proposal fixed. Plan agreed: GA4 + GSC access first, then GBP.
+Next: Saturday morning, service account for GA4 + Search Console, then GBP screenshots and checklist. Address may change at year end; schema and GBP move together if it does.
+Pipeline: no business changes recorded. Everything business-side still as of 27 Nov and unverified.
+
 ## 2026-11-27 into 12-03 (Showit migration, site live 3 Dec ~01:35)
 Done: hadiphotographylondon.com rebuilt as an exact copy and moved off Showit onto Cloudflare the day the plan expired. Nine pages plus blog, redirects, sitemap, Analytics. Scroll-up show-through, My Approach fade-ins, fixed backgrounds, button colours and Pricing FAQ fixed on Hadi's reports; blog pictures to WebP; twelve missing blog image sizes rescued from the old host.
 Next: Hadi's list of small adjustments, homepage collage size, menu icon, chat bubble, contact form test. Shop restore on a `shop.` subdomain later. Bring render.py level with the live files.

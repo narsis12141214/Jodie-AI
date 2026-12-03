@@ -1,9 +1,30 @@
 # Current Priorities
 
-Last updated: 2026-12-03 (Thursday, 02:45 close-out)
+Last updated: 2026-12-04 (Friday close-out)
 Note: Window 3 targets still not formally set. Window 2 never got a final read.
 
-## THURSDAY 3 DECEMBER (later today)
+## SATURDAY 5 DECEMBER (morning)
+
+**Open with: Google Analytics + Search Console access (agreed 4 Dec).** Set up a Google Cloud service account, read-only. Hadi adds its email as Viewer in GA4 and as a user in Search Console. JSON key goes in local .env only, never the repo. Walk him through it click by click (~15 min). Bonus: this replaces the n8n Google login that keeps expiring on the weekly SEO pipeline.
+
+**Then: Google Business Profile.** No API route. Hadi sends screenshots (info, services, photo count, reviews tab); Jodie writes an exact edit checklist from what is actually there. The business description and any service wording go through the Customer-Facing Copy Protocol (prep doc first).
+
+**Confirmed by Hadi 4 Dec:** Cloudflare "Block AI bots" is OFF. Address 9 Hammersmith Road, W14 8XJ is correct, BUT MAY CHANGE AT THE END OF THE YEAR; if it does, the site schema (homepage + every page with LocalBusiness), GBP and citations all change the same day. Price range £680 to £4,200 is correct as it stands.
+
+**SEO/LLM plan, queued behind access (from the 4 Dec audit):**
+1. GBP completeness + review velocity restart (last new Google review May; send the review paragraph on every delivery).
+2. Bing Webmaster Tools + sitemap, and Cloudflare Crawler Hints / IndexNow on (Bing feeds ChatGPT search).
+3. Venue pages + venue supplier-list asks (needs Hadi's venue brain-dump).
+4. Site fixes: business schema on About, Contact, Portrait; H1 on Contact and blog index; unify blog post schema (one business name, +44 phone, BlogPosting, Person author); add GBP URL and the WSJ article to sameAs.
+llms.txt deliberately skipped (no major provider says it uses it).
+
+**Done 3-4 Dec:** desktop menu now hides on scroll down and slides in on scroll up (Hadi: "looks great"); lone menu icon removed; blog comments send to hello@ via Cloudflare Email Sending (verified, test received); invalid structured data on Elopement and Proposal pages fixed (inherited from Showit).
+
+**Still open on the site:** Hadi to test the contact form (Dubsado). render.py behind the live files (now also missing the two schema fixes). Shop restore on `shop.`. Font licences. Back up projects/photography/ (site assets not in git).
+
+---
+
+## THURSDAY 3 DECEMBER (SUPERSEDED)
 
 **THE NEW SITE IS LIVE.** hadiphotographylondon.com left Showit at about 01:35 on 3 Dec and is served from Cloudflare (Worker `hadi-photography`, static files from `projects/photography/27-11-26/rebuild/`). Deploy: `cd rebuild && CI=true npx wrangler deploy`. Preview address still works: hadi-photography.hadiphotography.workers.dev.
 
