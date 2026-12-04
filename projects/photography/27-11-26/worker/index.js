@@ -40,6 +40,23 @@ async function comment(req, env) {
   return back(path, 'sent');
 }
 
+// Old WordPress addresses: posts lived at /slug/ as well as /blog/slug/, and every rule in _redirects
+// has to work with the trailing slash WordPress always used. One hop, permanent where the rule is.
+async function oldAddress(u, env) {
+  const p = u.pathname, slug = p.replace(/^\/+|\/+$/g, '');
+  if (slug && !slug.includes('/') && !slug.includes('.')) {
+    const t = new URL('/blog/' + slug + '/', u.origin);
+    if ((await env.ASSETS.fetch(new Request(t))).status === 200) return Response.redirect(t.toString(), 301);
+  }
+  if (p.length > 1 && p.endsWith('/')) {
+    const t = new URL(p.replace(/\/+$/, '') + u.search, u.origin);
+    const r = await env.ASSETS.fetch(new Request(t, { redirect: 'manual' }));
+    const loc = r.headers.get('location');
+    if (r.status >= 301 && r.status <= 308 && loc) return Response.redirect(new URL(loc, u.origin).toString(), r.status);
+  }
+  return null;
+}
+
 export default {
   async fetch(req, env) {
     const u = new URL(req.url);
@@ -49,6 +66,8 @@ export default {
     }
     if (u.protocol === 'http:') { u.protocol = 'https:'; return Response.redirect(u.toString(), 301); }
     if (u.pathname === '/api/comment') return req.method === 'POST' ? comment(req, env) : new Response('Method not allowed', { status: 405 });
-    return env.ASSETS.fetch(req);
+    const res = await env.ASSETS.fetch(req);
+    if (res.status !== 404 || (req.method !== 'GET' && req.method !== 'HEAD')) return res;
+    return (await oldAddress(u, env)) || res;
   }
 };
