@@ -24,10 +24,10 @@ Cold. The reader is a stranger on Google Maps or Search, comparing three to five
 | Elopement photography | £1,400 | live pricing page |
 | Couples photography | £680 | engagement page + 3 Oct pricing |
 | Engagement and pre-wedding shoots | £680 | engagement page |
-| Proposal photography | £650 | proposal page FAQ |
+| Proposal photography | £680 | Hadi, 5 Dec (site FAQ still says £650, to fix) |
 | Portrait photography | £350 | portrait page |
-| Fashion photography | **? Hadi to give** | not priced anywhere on the site |
-| Personal branding photography | **? Hadi to give** | not priced anywhere on the site |
+| Fashion photography | £350 | Hadi, 5 Dec (same as portraits) |
+| Personal branding photography | £350 | Hadi, 5 Dec (same as portraits) |
 
 ## Source quotes (Google reviews, verbatim; `projects/photography/story-bank.md` lines 267-324)
 - "I felt as if we were simply being ourselves in front of his lens." (#8)
@@ -53,7 +53,7 @@ The description and services carry the words people actually search, used natura
 ## What good looks like
 A London couple scanning five photographers on Google Maps reads the description and feels that this photographer understands why they chose London and will photograph them as they actually are. Then they tap "Website".
 
-## Hadi: three answers needed before drafting
-1. Starting prices for **fashion** and for **personal branding**.
-2. Confirm **proposal from £650**, and **weddings and elopements both from £1,400**.
-3. In a sentence or two, in your own words: when someone finds you on Google Maps, what's the one thing you want them to know about you?
+## Answers (5 Dec)
+1. Fashion and personal branding: from £350, same as portraits.
+2. Proposals from £680 (same as couples, engagement, pre-wedding). Weddings and elopements from £1,400.
+3. The one thing: Hadi asked for a recommendation. Proposed, pending his pick: **"I know London, and with me you get to be yourselves."** Evidence: reviews #8, #13, #16 above; UVP; ten years working London. The description leads with London and ends on ease, shown, not explained.
