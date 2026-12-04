@@ -12,6 +12,8 @@ var t={sent:"Thank you. Your comment has been sent to Hadi.",missing:"Please add
 var m=document.querySelector(".cform-msg");m.textContent=t;m.hidden=false;
 addEventListener("load",function(){var l=document.querySelector(".sie-post-content-area_2");if(l)l.click();setTimeout(function(){var r=document.getElementById("respond");if(r)r.scrollIntoView({block:"center"});},400);});})()</script>"""
 
+COMMENT_JS = '<script>(function(){var f=document.getElementById("commentform");if(!f)return;var s=function(){if(!f.ck.value)f.ck.value="h"+Date.now().toString(36);};f.addEventListener("focusin",s);f.addEventListener("keydown",s);})()</script>'
+
 def add_comment_form(page, src, route):
     """The original WordPress comment form, posting to the site's own /api/comment, which emails Hadi."""
     m = re.search(r'<form action="[^"]*wp-comments-post\.php".*?</form>', src, re.S)
@@ -23,10 +25,10 @@ def add_comment_form(page, src, route):
     title = re.search(r'<title>(.*?)</title>', src, re.S)
     title = re.sub(r'\s*\|.*$', '', title.group(1)).strip() if title else ''
     extra = (f'<input type="hidden" name="page" value="{route}"><input type="hidden" name="title" value="{H.escape(H.unescape(title), quote=True)}">'
-             '<p class="cform-hp" aria-hidden="true"><label>Leave this empty <input type="text" name="website_url" tabindex="-1" autocomplete="off"></label></p>')
+             '<p class="cform-hp" aria-hidden="true"><label>Leave this empty <input type="text" name="website_url" tabindex="-1" autocomplete="off"></label></p><input type="hidden" name="ck" value="">')
     f = f.replace('</form>', extra + '</form>')
     h = open(page).read()
-    h, n = re.subn(r'(<h3 id="reply-title" class="comment-reply-title">.*?</h3>)', lambda mm: mm.group(1) + f + COMMENT_MSG, h, count=1, flags=re.S)
+    h, n = re.subn(r'(<h3 id="reply-title" class="comment-reply-title">.*?</h3>)', lambda mm: mm.group(1) + f + COMMENT_JS + COMMENT_MSG, h, count=1, flags=re.S)
     if n: open(page, 'w').write(h)
 
 jobs = [('blog', '/blog/'), ('blog-page-2', '/blog/page/2/')]
