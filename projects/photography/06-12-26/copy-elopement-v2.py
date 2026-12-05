@@ -130,7 +130,7 @@ NEW = [
 ("Bring your dream elopement to life", "Plan it together"),
 ("This next step is all about designing", "After booking, I send a short questionnaire: how you met, and the day you picture. From your answers I plan the places, the timings and the vendors, and we refine it together."),
 ("You’ll have the best day ever", "Arrive and enjoy it"),
-("Our top priority is making sure you have the time", "On the day, the plan is in hand, so you can spend it with each other. I photograph what happens, from the ceremony to the walk through the city afterwards. Your proofs follow within 2 to 3 days, and your final gallery within two weeks of your selection."),
+("Our top priority is making sure you have the time", "On the day, the plan is in hand, so you can spend it with each other. I'm with you through the day, from the ceremony to the walk through the city afterwards. Your proofs follow within 2 to 3 days, and your final gallery within two weeks of your selection."),
 
 # Block 18: large quote
 ("“Your love deserves to be captured not just as a memory", "“Most people notice the kiss, the hug, the laugh. I notice the half-second before that.”"),

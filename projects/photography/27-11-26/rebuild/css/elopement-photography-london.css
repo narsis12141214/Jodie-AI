@@ -435,7 +435,7 @@ html{background-color:rgba(229,227,220,1);}
 .sie-hero_1{left:calc(-80*var(--u));top:0;width:calc(240*var(--u));height:calc(435*var(--u));opacity:0.88;}
 .sie-hero_1 .se-img{object-fit:cover;object-position:50% 50%;border-radius:inherit;}
 .sie-hero_2{left:calc(6*var(--u));top:calc(66*var(--u));width:calc(309*var(--u));height:calc(152*var(--u));}
-.sie-hero_2-text{color:rgba(229,227,220,1);text-transform:uppercase;font-size:calc(44*var(--u));text-align:center;font-family:'Times Now Extra Light Italic';font-weight:400;font-style:normal;}
+.sie-hero_2-text{color:rgba(229,227,220,1);text-transform:uppercase;font-size:calc(33*var(--u));text-align:center;font-family:'Times Now Extra Light Italic';font-weight:400;font-style:normal;}
 .sie-hero_4{left:calc(31*var(--u));top:calc(221*var(--u));width:calc(258*var(--u));height:calc(46*var(--u));}
 .sie-hero_4-text{color:rgba(229,227,220,1);font-size:calc(14*var(--u));text-align:center;font-family:'Inter';font-weight:400;font-style:normal;}
 .sie-hero_5{left:calc(130*var(--u));top:calc(295*var(--u));width:calc(59*var(--u));height:calc(107*var(--u));}
@@ -1678,7 +1678,7 @@ html{background-color:rgba(213,205,183,1);}
 .sie-hero_1{left:0;top:0;width:calc(597*var(--u));height:calc(804*var(--u));opacity:0.88;}
 .sie-hero_1 .se-img{object-fit:cover;object-position:50% 50%;border-radius:inherit;}
 .sie-hero_2{left:calc(190*var(--u));top:calc(143*var(--u));width:calc(820*var(--u));height:calc(328*var(--u));}
-.sie-hero_2-text{color:rgba(229,227,220,1);text-transform:uppercase;font-size:calc(102*var(--u));text-align:center;font-family:'Times Now Extra Light Italic';font-weight:400;font-style:normal;}
+.sie-hero_2-text{color:rgba(229,227,220,1);text-transform:uppercase;font-size:calc(76*var(--u));text-align:center;font-family:'Times Now Extra Light Italic';font-weight:400;font-style:normal;}
 .sie-hero_4{left:calc(366*var(--u));top:calc(512*var(--u));width:calc(469*var(--u));height:calc(48*var(--u));}
 .sie-hero_4-text{color:rgba(229,227,220,1);font-size:calc(17*var(--u));text-align:center;font-family:'Inter';font-weight:400;font-style:normal;}
 .sie-hero_5{left:calc(553*var(--u));top:calc(625*var(--u));width:calc(88*var(--u));height:calc(111*var(--u));}

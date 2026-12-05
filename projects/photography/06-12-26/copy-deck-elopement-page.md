@@ -72,7 +72,7 @@ Fit note, block 3: H2 4 words (old 10, R2 5). Paragraph 93 words against 102 in 
 
 Words not used, on purpose: "poses" and "awkward" (Hadi's own words, but `copy_check` reads them as method-teaching; "staged and faked for the camera" carries the same meaning); "true selves" / "who you really are" (flagged as an abstraction by `copy_check`, and close to the "be yourselves" line Hadi rejected on 5 Dec; "show what matters to you, in your own way" keeps his "express your life in the way that means something to you").
 
-For Hadi (not changed, outside this dispatch): block 17 step 4 still reads "I photograph what happens, from the ceremony to the walk through the city afterwards." Under the 2026-12-06 ledger line it may want the help named too, for example "I'm with you through the day, from the ceremony to the walk through the city afterwards." Say the word and it goes in R4.
+For Hadi (not changed, outside this dispatch): block 17 step 4 still reads "I'm with you through the day, from the ceremony to the walk through the city afterwards." Under the 2026-12-06 ledger line it may want the help named too, for example "I'm with you through the day, from the ceremony to the walk through the city afterwards." Say the word and it goes in R4.
 
 ## READ RECEIPT
 | File | Lines read | One line quoted |
@@ -230,7 +230,7 @@ Each row is one swapped element (prefix order of the module). Old and new word c
 | elopement-booking-process-03_2 | h3 | 6 | Plan it together | 3 |
 | elopement-booking-process-03_3 | p | 34 | After booking, I send a short questionnaire: how you met, and the day you picture. From your answers I plan the places, the timings and the vendors, and we refine it together. | 32 |
 | elopement-booking-process-04_2 | h3 | 6 | Arrive and enjoy it | 4 |
-| elopement-booking-process-04_3 | p | 62 | On the day, the plan is in hand, so you can spend it with each other. I photograph what happens, from the ceremony to the walk through the city afterwards. Your proofs follow within 2 to 3 days, and your final gallery within two weeks of your selection. | 48 |
+| elopement-booking-process-04_3 | p | 62 | On the day, the plan is in hand, so you can spend it with each other. I'm with you through the day, from the ceremony to the walk through the city afterwards. Your proofs follow within 2 to 3 days, and your final gallery within two weeks of your selection. | 48 |
 | large-quote_0 | p | 25 | “Most people notice the kiss, the hug, the laugh. I notice the half-second before that.” | 15 |
 | large-quote_1 | p | 2 | Hadi | 1 |
 | what-make-our-work-different_0 | h2 | 10 | What you receive, and how it reaches you | 8 |
@@ -370,7 +370,7 @@ Note: "Just a couple more questions, answered." exists twice (jump list _34 and 
 | UK elopements start at £3,200 / destination £4,200 | decisions 2026-12-05 |
 | What I take care of: labels | Hadi 5 Dec facts |
 | Booking steps | current step 02 (online booking proposal + deposit); 25 Aug decision (questionnaire first); 21 Sept |
-| I photograph what happens, from the ceremony to the walk through the city afterwards. | prep L35 |
+| I'm with you through the day, from the ceremony to the walk through the city afterwards. | prep L35 |
 | Proofs within 2 to 3 days; final gallery within two weeks of your selection (step 04, block 19, FAQ 06) | decisions 2026-08-23 |
 | 100 edited, full-resolution photographs with printing rights, or all of them on a destination elopement | pricing service-1_3, service-2 (100), service-3 ("all") |
 | Reels and highlights are an add-on, priced once your hours are set / once we know your hours | Hadi 6 Dec |
@@ -498,3 +498,7 @@ The only warning is the word BLOCKED in the three remaining placeholders. No ban
 - Layout: the four-line H1 overlapped the subhead at desktop and phone widths. Preview carries an override (`#hero-fit`): hero_2 at 76u desktop (was 102u) and 33u on phone (was 44u). When this ships, the same two values go into `css/elopement-photography-london.css` for `.sie-hero_2-text`.
 - The marquee heading (you-re-in-the-right-place_4) now reads "Thinking of eloping in London?"; the original was a long scrolling line. Short text in a scrolling element may look sparse; check on the preview.
 - Block 15 (Josh and Catherine) shows the BLOCKED venue/year marker mid-paragraph and a trailing "is on the blog" fragment; both resolve when the facts land. **R1: fixed, sentence now reads whole with or without the venue; link removed from this block.**
+
+## REVISION 4 (6 Dec, approved by Hadi)
+- Block 17 step 4: "I photograph what happens" replaced with "I'm with you through the day" (the copywriter's suggested line, approved by Hadi: "yes, happy with that"). Source: Hadi's 6 Dec correction on what documentary means.
+- Shipped 6 Dec 2026 via projects/photography/06-12-26/ship_elopement.py --apply, then deploy and IndexNow.
