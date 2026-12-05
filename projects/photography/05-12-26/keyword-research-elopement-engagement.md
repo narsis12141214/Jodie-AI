@@ -30,21 +30,22 @@ Limits: no paid keyword tool, so volumes are from public sources and vary by too
 The elopement service page (`/elopement-photography-london`) received about 20 impressions on this whole cluster. The homepage received 5,405.
 
 ### Style words attached to "wedding photographer london"
-| Query | Impressions | Our position | Note |
+**Corrected 5 Dec after Hadi checked live results.** Every position below carries its impression count, period and country. Under about 10 impressions a week (~130 in 90 days) a position is not a ranking; those rows say "low sample".
+
+| Query | UK, last 90 days | All countries, 16 months | Reading |
 |---|---|---|---|
-| creative wedding photographer london | 278 | 11 | bigger than expected |
-| alternative wedding photographer london | 221 | 4 | already page 1 |
-| alternative wedding photography london | 170 | 60 | |
-| luxury wedding photographer london | 127 | 6 | |
-| editorial wedding photography london | 52 | 16 | |
-| fun wedding photographer london | 51 | 12 | |
-| documentary wedding photographer london | 48 | 3 | already page 1 |
-| modern wedding photography london | 45 | 6 | |
-| natural wedding photography london | 30 | 87 | |
-| candid wedding photographer london | 26 | 11 | |
-| film wedding photographer london | 15 | 11 | |
-| relaxed wedding photographer london | 9 | 11 | |
-| storytelling / photojournalist / authentic / artistic | under 10 each | | nobody searches these words |
+| creative wedding photographer london | 63 impressions, position 12.9 | 278, 10.8 | Real but still a low sample. Page 2 is the honest read. |
+| alternative wedding photographer london | 30 impressions, position 3.8 | 221, 3.8 | Low sample. Monthly data: positions 1 to 4 every month Dec 2025 to Nov 2026 on ~20 impressions a month, then 17.8 in the last 28 days (5 impressions). Something was there for a year; it is not visible today. |
+| natural wedding photography london | 29 impressions, position 89 | 30, 87 | Not ranking. |
+| alternative wedding photography london | 16 impressions, position 68 | 170, 60 | Not ranking. |
+| fun wedding photographer london | 10 impressions, low sample | 51, 12.3 | None in the last 28 days. |
+| documentary wedding photographer london | 7 impressions, low sample | 48, 3.3 | Seven searches in 90 days. Not a ranking. Possibly our own checks. |
+| luxury wedding photographer london | 6 UK impressions, low sample | 127, 6.3 | 46 of the 52 impressions in 90 days came from Italy, Portugal, Germany and other EU countries, where UK competitors are not shown. UK searchers do not see us. |
+| candid wedding photographer london | 2 impressions | 26, 10.8 | Nothing. |
+| modern / editorial / film / relaxed + london | 0 to 1 impressions each | 9 to 52 | Nothing. |
+| storytelling / photojournalist / authentic / artistic | under 10 each in 16 months | | Nobody searches these words. |
+
+What this table is good for: it shows which style words exist as searches and which the homepage is already loosely associated with. It is not evidence of any page-1 ranking today. Hadi's live check (5 Dec): not on pages 1 to 8 for any of them.
 
 ### Engagement and couples cluster
 | Query | Impressions | Clicks | Our position | Page Google shows |
