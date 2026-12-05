@@ -12,11 +12,12 @@ LOGO = B + '/img/logo-500-alwyjy.webp'
 WSJ = {"@type": "NewsArticle", "headline": "A Hilariously Awkward Way to See London: Pose for a Personal Photo Shoot",
        "publisher": {"@type": "Organization", "name": "The Wall Street Journal"}, "datePublished": "2023-01-26",
        "url": "https://www.wsj.com/articles/a-hilariously-awkward-way-to-see-london-pose-for-a-personal-photo-shoot-11674753301"}
+GBP = "https://www.google.com/search?kgmid=/g/11jfqvx4sb"  # Business Profile (Knowledge Graph id), from Hadi 5 Dec
 SOCIAL = ["https://www.instagram.com/hadyyazdani", "https://www.facebook.com/hadiyazdaniphotography", "https://www.pinterest.com/hadiyazdaniphotography"]
 BIZ_STUB = {"@type": ["LocalBusiness", "PhotographyBusiness"], "@id": BIZ, "name": "Hadi Photography London", "url": B + "/",
             "logo": LOGO, "image": LOGO, "telephone": "+447444946465", "email": "hello@hadiphotographylondon.com",
             "address": {"@type": "PostalAddress", "streetAddress": "9 Hammersmith Road", "addressLocality": "London",
-                        "postalCode": "W14 8XJ", "addressCountry": "GB"}, "priceRange": "£680–£4200", "sameAs": SOCIAL}
+                        "postalCode": "W14 8XJ", "addressCountry": "GB"}, "priceRange": "£680–£4200", "sameAs": SOCIAL + [GBP], "hasMap": GBP}
 PER_FULL = {"@type": "Person", "@id": PER, "name": "Hadi Yazdani", "jobTitle": "Photographer", "url": B + "/about",
             "worksFor": {"@id": BIZ}, "sameAs": SOCIAL[:2], "subjectOf": WSJ,
             "knowsAbout": ["Wedding photography", "Elopement photography", "Documentary photography", "Photojournalism", "Portrait photography"]}
@@ -79,7 +80,7 @@ changed = []
 s = open('index.html').read(); it = items_of(s); g = []
 for i in it:
     if BIZ == i.get('@id'):
-        i.pop('aggregateRating', None); i['email'] = "hello@hadiphotographylondon.com"
+        i.pop('aggregateRating', None); i['email'] = "hello@hadiphotographylondon.com"; i['sameAs'] = SOCIAL + [GBP]; i['hasMap'] = GBP
         i['description'] = "London wedding and elopement photographer working in a documentary style. Weddings, elopements, proposals, engagement, pre-wedding and couples photography, plus portraits, fashion and personal branding, across London."
     if types(i) == ['Person']: i = PER_FULL
     g.append(i)
