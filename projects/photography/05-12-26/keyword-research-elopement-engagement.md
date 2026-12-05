@@ -213,3 +213,25 @@ Questions their FAQs answer: how much is an engagement photoshoot in London; who
 - Gap to own: the "awkward couple photoshoot london" fear, answered with how Hadi directs (prompts, not poses), shown not taught.
 
 **Homepage (next round, needs Hadi's decision):** refocus on "London wedding photographer" + documentary, and hand elopement to the elopement page.
+
+---
+
+## 9. Correction and the three structural questions (Hadi, 5 Dec)
+
+### Correction to section 1's style-word positions
+The positions in the style-word table were 16-month averages on very small counts, quoted without the impression-count check the playbook requires. Last 90 days, UK only: "documentary wedding photographer london" 7 impressions at position 1 (not a ranking; possibly our own checks); "alternative wedding photographer london" 30 at 3.8 (the one real signal: positions 1 to 4 every month Dec 2025 to Nov 2026 on ~20 impressions a month, fallen to 18 in the last four weeks); "creative wedding photographer london" 63 at 12.9 (page 2, steady); "luxury wedding photographer london" position 3 only from Italy, Portugal and Germany, 6 UK impressions at 4; "fun" 10 impressions, none in the last four weeks; "candid" 2. These are evidence the words exist and that Google associates the homepage with them, not rankings to bank on.
+
+### Q1. Homepage repurposed to "documentary London wedding photographer", carrying the style cluster?
+Yes. Documentary, photojournalistic, candid, creative, fun, alternative are one search intent and belong on one page: "documentary" in title and H1, the others used naturally once or twice. "Alternative wedding photographer" often means non-traditional weddings rather than a style, so it needs a sentence that fits that meaning. "Photojournalistic" goes in as fact (twenty years as a photojournalist).
+
+### Q2. Will the homepage lose couples / pre-wedding / engagement searches?
+Some, for a while. Last 90 days: homepage 53 clicks, of which 15 from couples/engagement/pre-wedding searches, 14 wedding, 12 brand, 12 other. The engagement page already appears for the same searches (3,061 impressions in 90 days, position 69, 0 clicks). Mitigation: (1) engagement page first, homepage 2 to 4 weeks later; (2) homepage keeps a short couples/engagement block linking to the engagement page with the exact phrases; (3) weekly query-to-page watch; the handover shows in 2 to 4 weeks, before clicks.
+
+### Q3. One combined page for elopement + London wedding photographer?
+No.
+1. Google's results: all 8 top results for "elopement photographer london" are elopement-specific pages; for "documentary wedding photographer london", 5 of 9 are general-wedding homepages of 700 to 2,200 words. Two different page types.
+2. Our own 16-month test: the homepage IS the combined page (H1 "London Elopement & Wedding Photographer"). UK, last 90 days: london wedding photographer 51, wedding photographer london 46, elopement photographer london 16, london elopement photographer 26; 0 clicks on elopement terms, 4 on wedding terms.
+3. Different buyers: elopement (town halls, legal steps, 2-hour base, from £1,400) vs wedding (full day, groups, different price). One title, one H1; Google rewrites 61% of titles.
+4. Winnability: elopement SERP is solo photographers with short pages and at most 2 reviews; the wedding head term is much harder (we are at 46 to 51).
+
+Decision proposed: three pages with one job each, cross-linked with exact phrases. Sequence: elopement page, engagement page, then homepage 2 to 4 weeks later. Request indexing after each. Expect recrawl in days, ranking movement over 4 to 12 weeks, first reliable signal (elopement page replacing homepage on elopement queries) in 2 to 4 weeks.
