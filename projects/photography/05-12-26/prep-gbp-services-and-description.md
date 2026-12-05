@@ -1,9 +1,11 @@
 # Prep doc: Google Business Profile services list + business description
 
-Customer-Facing Copy Protocol, Step 2. Nothing below is final copy. Hadi green-lights or corrects, then drafting starts.
+Customer-Facing Copy Protocol, Step 2. Nothing below is final copy. GREEN-LIT by Hadi 5 Dec. Draft: `draft-gbp-services-and-description.html`.
 
 ## Lead source and relationship temperature
 Cold. The reader is a stranger on Google Maps or Search, comparing three to five London photographers side by side, usually on a phone, deciding in seconds whether to tap through. No relationship and no referral. The profile has to establish who Hadi is and what he does before it can say anything else.
+
+**Audience differs from the website (Hadi, 5 Dec).** The website speaks to couples travelling to London to celebrate their love, for whom London is the reason. Maps searchers are mostly already in London, comparing London photographers who all know the city. On the profile, London is a plain fact (place and search words), not the selling point.
 
 ## Purpose
 1. **Services list:** tell Google and the reader exactly what Hadi sells, so the profile shows for the right searches. Eight services replace about ninety current entries, each with a short description (Google's limit is 300 characters) and a starting price.
@@ -53,7 +55,9 @@ The description and services carry the words people actually search, used natura
 ## What good looks like
 A London couple scanning five photographers on Google Maps reads the description and feels that this photographer understands why they chose London and will photograph them as they actually are. Then they tap "Website".
 
+**Revised 5 Dec:** a couple in London comparing five photographers sees that this one photographs real moments between two people, in a style they recognise, and taps through.
+
 ## Answers (5 Dec)
 1. Fashion and personal branding: from £350, same as portraits.
 2. Proposals from £680 (same as couples, engagement, pre-wedding). Weddings and elopements from £1,400.
-3. The one thing: Hadi asked for a recommendation. Proposed, pending his pick: **"I know London, and with me you get to be yourselves."** Evidence: reviews #8, #13, #16 above; UVP; ten years working London. The description leads with London and ends on ease, shown, not explained.
+3. The one thing, LOCKED 5 Dec: **"Your love, photographed in a documentary style."** Route: "I know London / be yourselves" dropped (couples come for the photographs; London doesn't differentiate on Maps); "photojournalist's eye" dropped (Hadi: couples may not understand it); "documentary" is the style word couples already know, accurate per the 8 June word rule. GSC: position ~3 for "documentary wedding photographer london" (47 impressions, 12 months). Ease stays as one supporting line, not the lead.
