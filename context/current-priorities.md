@@ -3,7 +3,19 @@
 Last updated: 2026-12-05 (Saturday close-out)
 Note: Window 3 targets still not formally set. Window 2 never got a final read.
 
-## SUNDAY 6 DECEMBER (next session)
+## MONDAY 7 DECEMBER
+
+**REMIND HADI FIRST: Old Marylebone Town Hall venue page.** He uploads the photos of one real wedding there; we build and publish a dedicated venue page (one wedding, many photos, properly described: the page type that earns the multi-photo strip in Google results). Copy goes through the protocol: his story of that wedding first.
+
+**URGENT: pages competing for elopement searches.** Search Console, Sep to Dec: homepage ~600 impressions on elopement searches, elopement blog guide ~170, pricing ~110, the elopement service page only 11. Fix = unique text for the elopement and engagement pages (~1,250 shared words) via the copy protocol, then URL Inspection + Request indexing on each fixed page. Waiting on Hadi's Step 1 input.
+
+**Done 6 Dec:** speed round (mobile main-photo time: home 3.0-3.3 s, pricing 2.4-2.5, elopement 2.5, engagement 3.1-3.2 from 5.2; GTmetrix A/99%). Homepage preferred images set to Hadi's five picks, Old Marylebone first (`27-11-26/tools/preferred_image.py`, re-run after `schema_fix.py`). Hadi to Request indexing on the homepage (Google still shows the old "100 reviews" description).
+
+**Parked by Hadi (6 Dec):** GBP Services. Review changes done; leave a few days, then support if still locked.
+
+---
+
+## SUNDAY 6 DECEMBER (SUPERSEDED)
 
 **Open with: page speed.** PageSpeed's free daily quota ran out on 5 Dec, so Core Web Vitals for the four main pages are still unmeasured. Run it first (homepage, pricing, elopement, engagement; mobile).
 
