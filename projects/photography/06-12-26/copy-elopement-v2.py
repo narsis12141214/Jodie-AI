@@ -3,6 +3,7 @@
 # Preview only; nothing here is live.
 # REVISION 1 (6 Dec): Hadi's answers applied (prep-elopement-page-v2.md, "Hadi's answers (6 Dec)").
 # REVISION 2 (6 Dec): Josh and Catherine's vows at the Old Royal Naval College in Greenwich Park (no year); "Josh B., US" kept; review #3 attributed as the review does; values label "Your choice". No placeholders remain.
+# REVISION 3 (6 Dec): "in Greenwich" (not Greenwich Park); values label "With you"; block 3 rewritten from Hadi's documentary correction (prep doc, final bullet): not staged, help throughout, look good; H2 "Documentary style, never staged".
 NEW = [
 # SITEWIDE: menu tagline (both menu views)
 ("Intentional, artful wedding & elopement photography in London, Dubai", "Wedding, elopement and couples photography in London, across the UK and abroad. Your love, photographed in a documentary style."),
@@ -31,8 +32,8 @@ NEW = [
 ("Just a couple more questions, answered.", "Cost, the legal side, guests, rain."),
 
 # Block 3: the style, shown
-("An important story on WHY we do WHAT we do", "Documentary style, as it happens"),
-("Photography is not just about capturing an image", "Documentary means I photograph what happens rather than arranging it. On an elopement there is no crowd to manage, so the day belongs to the two of you, and so do the photographs. The breath in before the vows. The hand reaching for the other. A shoulder dropping once the registrar has finished. A hand squeeze on the steps outside. Twenty years of photojournalism trained me to be ready before those things happen, not after. I don't just see people. I see what is about to happen between them."),
+("An important story on WHY we do WHAT we do", "Documentary style, never staged"),
+("Photography is not just about capturing an image", "Documentary means nothing is staged and nothing is faked for the camera. It doesn't mean you are left alone. I'm with you all day, helping you and making sure you look good in your photographs. There is room for the two of you to show what matters to you, in your own way. The breath in before the vows. A hand squeeze on the steps outside. Twenty years of photojournalism trained me to be ready before those things happen. I don't just see people. I see what is about to happen between them."),
 
 # Block 4: what couples say they want
 ("Your Memories Deserve to be More Than Ordinary", "London in the photographs, the two of you first"),
@@ -42,7 +43,7 @@ NEW = [
 # Block 15: the real wedding (section 3 of the page in DOM order)
 ("In the heart of London’s elegance", "Josh and Catherine came back to London"),
 ("Your love story will be captured and preserved", "“London had a special place in their heart. It was where they met.”"),
-("Your elopement day is more than just an event", "Josh came to London to work and met Catherine here. They moved to the US together, then chose London for their wedding, because it was where they met. The day before, their photographer cancelled. Catherine was on the phone to my assistant in tears while I was photographing a surprise proposal. That evening we met in a café in central London, and the couple I was booked with kindly moved their session. The next day they exchanged vows at the Old Royal Naval College in Greenwich Park, and everything went to plan. They were down-to-earth, and one of the best couples I have photographed. You can read about their wedding on the blog."),
+("Your elopement day is more than just an event", "Josh came to London to work and met Catherine here. They moved to the US together, then chose London for their wedding, because it was where they met. The day before, their photographer cancelled. Catherine was on the phone to my assistant in tears while I was photographing a surprise proposal. That evening we met in a café in central London, and the couple I was booked with kindly moved their session. The next day they exchanged vows at the Old Royal Naval College in Greenwich, and everything went to plan. They were down-to-earth, and one of the best couples I have photographed. You can read about their wedding on the blog."),
 
 # Block 5: is this for you
 ("LOVE in Every Frame, ART in Every Moment", "Thinking of eloping in London?"),
@@ -107,7 +108,7 @@ NEW = [
 
 # Block 16: what Hadi takes care of
 ("WHAT WE STAND FOR", "What I take care of"),
-("True to self", "Your choice"),
+("True to self", "With you"),
 ("Authenticity", "Locations"),
 ("Walk in your shoes", "Requested for you"),
 ("Empathy", "Permits"),

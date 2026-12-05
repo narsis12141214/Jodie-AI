@@ -2,7 +2,7 @@
 
 Copywriter agent, Workflow A + B. 6 Dec 2026. Draft for Hadi's review on the rendered preview. Nothing in `27-11-26/rebuild/` or on the live site was changed.
 Module: `06-12-26/copy-elopement-v2.py`. Preview: http://127.0.0.1:8765/elopement-v2.html (copy at `06-12-26/preview/elopement-v2.html`).
-Every block whose fact is missing carries a visible `[BLOCKED: fact]` placeholder. **Revision 1 (6 Dec) applied: see the REVISION 1 section below. Revision 2 (6 Dec) applied: see REVISION 2; no BLOCKED markers remain.** The withdrawn 5 Dec draft (`05-12-26/copy-elopement.py`) was read only for format; no line of it is reused (checked: "your questions", "In their words", "Ready to plan your London elopement?", "A few lines are plenty" avoided on purpose).
+Every block whose fact is missing carries a visible `[BLOCKED: fact]` placeholder. **Revision 1 (6 Dec) applied: see the REVISION 1 section below. Revision 2 (6 Dec) applied: see REVISION 2; no BLOCKED markers remain. Revision 3 (6 Dec) applied: see REVISION 3.** The withdrawn 5 Dec draft (`05-12-26/copy-elopement.py`) was read only for format; no line of it is reused (checked: "your questions", "In their words", "Ready to plan your London elopement?", "A few lines are plenty" avoided on purpose).
 
 ## Gate status (playbook section 1)
 | Gate | Status |
@@ -55,6 +55,24 @@ Source: Hadi's answers at the end of `05-12-26/prep-elopement-page-v2.md` ("Josh
 Geography note for Hadi (not changed, his words kept): the Old Royal Naval College sits beside Greenwich Park rather than inside it. If he prefers, "at the Old Royal Naval College in Greenwich" is a drop-in.
 
 BLOCKED remaining: 0.
+
+## REVISION 3 (6 Dec)
+Source: Hadi's review of the R2 preview, recorded at the end of `05-12-26/prep-elopement-page-v2.md` ("Confirmed (Hadi, 6 Dec)" and "Correction (Hadi, 6 Dec)"), plus the ledger line of 2026-12-06 in `shared/copywriter.md`. Binding. Nothing else changed.
+
+**Read receipt for this round:** as the main READ RECEIPT, R1 and R2, unchanged, plus `shared/copywriter.md` ledger (last line: "'documentary' never reads as left alone or unguided... Convey the help in every style line; keep the method (prompts) off the page"), prep doc L303-304 (L304: "Documentary means not staged, not fake poses, not awkward poses... I help them throughout the shoot. I help them look good in their photos."), `banned-words.md` (re-read), story bank L289-294 (Pattern 3, guiding) and L599-602 (scenes).
+
+| # | Block (element) | Change | Source |
+|---|---|---|---|
+| 1 | 15, your-love-story-authentically_2 | "at the Old Royal Naval College in Greenwich Park" → "at the Old Royal Naval College in Greenwich" | Hadi 6 Dec, prep doc "Confirmed" bullet |
+| 2 | 16, what-we-stand-for_1 | values label beside LOCATIONS "Your choice" → "With you" (9 characters against 11; fits) | Hadi 6 Dec, prep doc "Confirmed" bullet |
+| 3 | 3, why-we-do-it_0 | H2 "Documentary style, as it happens" → "Documentary style, never staged" ("as it happens" leaned toward the left-alone reading; keeps "documentary style" for the secondary phrase) | Hadi 6 Dec correction: "Documentary means not staged" |
+| 4 | 3, why-we-do-it_1 | Rewritten (full text in the block table). Opening "Documentary means I photograph what happens rather than arranging it" removed (rejected by Hadi). New order: what documentary is (nothing staged or faked), what it is not (you are not left alone), what Hadi does (with you all day, helps, makes sure you look good), the room it leaves the couple, then two sourced scenes and the anticipation line. "On an elopement there is no crowd to manage..." and "The hand reaching... A shoulder dropping..." dropped for length. No "prompt", no "pose", no "I use X not Y", no "nervous" | prep doc L304; story bank L601-602; ledger 2026-12-06; 12 June rule |
+
+Fit note, block 3: H2 4 words (old 10, R2 5). Paragraph 93 words against 102 in the old element and 89 in R2 (+4%); inside the 20% rule. Primary phrase placement unchanged elsewhere (H1, title, first paragraph, block 10, FAQ 01); "documentary style" stays in the block 3 H2.
+
+Words not used, on purpose: "poses" and "awkward" (Hadi's own words, but `copy_check` reads them as method-teaching; "staged and faked for the camera" carries the same meaning); "true selves" / "who you really are" (flagged as an abstraction by `copy_check`, and close to the "be yourselves" line Hadi rejected on 5 Dec; "show what matters to you, in your own way" keeps his "express your life in the way that means something to you").
+
+For Hadi (not changed, outside this dispatch): block 17 step 4 still reads "I photograph what happens, from the ceremony to the walk through the city afterwards." Under the 2026-12-06 ledger line it may want the help named too, for example "I'm with you through the day, from the ceremony to the walk through the city afterwards." Say the word and it goes in R4.
 
 ## READ RECEIPT
 | File | Lines read | One line quoted |
@@ -142,14 +160,14 @@ Each row is one swapped element (prefix order of the module). Old and new word c
 | the-most-important-moments-in-life-are-fleeting_29 | p | 8 | How to hold your date. | 5 |
 | the-most-important-moments-in-life-are-fleeting_33 | h3 | 5 | Questions couples ask | 3 |
 | the-most-important-moments-in-life-are-fleeting_34 x2 | p | 6 | Cost, the legal side, guests, rain. | 6 |
-| why-we-do-it_0 | h2 | 10 | Documentary style, as it happens | 5 |
-| why-we-do-it_1 | p | 102 | Documentary means I photograph what happens rather than arranging it. On an elopement there is no crowd to manage, so the day belongs to the two of you, and so do the photographs. The breath in before the vows. The hand reaching for the other. A shoulder dropping once the registrar has finished. A hand squeeze on the steps outside. Twenty years of photojournalism trained me to be ready before those things happen, not after. I don't just see people. I see what is about to happen between them. | 89 |
+| why-we-do-it_0 | h2 | 10 | Documentary style, never staged | 4 |
+| why-we-do-it_1 | p | 102 | Documentary means nothing is staged and nothing is faked for the camera. It doesn't mean you are left alone. I'm with you all day, helping you and making sure you look good in your photographs. There is room for the two of you to show what matters to you, in your own way. The breath in before the vows. A hand squeeze on the steps outside. Twenty years of photojournalism trained me to be ready before those things happen. I don't just see people. I see what is about to happen between them. | 93 |
 | your-memories-deserve-to-be-more-than-ordinary_1 | h2 | 8 | London in the photographs, the two of you first | 9 |
 | your-memories-deserve-to-be-more-than-ordinary_2 | p | 91 | Most couples who write to me say the same thing: they don't want touristy photographs. They want London in them, because the city is part of why they chose it. But they want to be seen, with the city as the setting rather than the point. So Big Ben can be in the frame. It is simply never the subject. The subject is the two of you, and London is where it happened. | 73 |
 | your-memories-deserve-to-be-more-than-ordinary_3 | h3 | 23 | The location is part of your story. The main focus is on you. | 13 |
 | your-love-story-authentically_0 | h2 | 6 | Josh and Catherine came back to London | 7 |
 | your-love-story-authentically_1 | h3 | 14 | “London had a special place in their heart. It was where they met.” | 13 |
-| your-love-story-authentically_2 | p | 101 | Josh came to London to work and met Catherine here. They moved to the US together, then chose London for their wedding, because it was where they met. The day before, their photographer cancelled. Catherine was on the phone to my assistant in tears while I was photographing a surprise proposal. That evening we met in a café in central London, and the couple I was booked with kindly moved their session. The next day they exchanged vows at the Old Royal Naval College in Greenwich Park, and everything went to plan. They were down-to-earth, and one of the best couples I have photographed. You can read about their wedding on the blog. | 113 |
+| your-love-story-authentically_2 | p | 101 | Josh came to London to work and met Catherine here. They moved to the US together, then chose London for their wedding, because it was where they met. The day before, their photographer cancelled. Catherine was on the phone to my assistant in tears while I was photographing a surprise proposal. That evening we met in a café in central London, and the couple I was booked with kindly moved their session. The next day they exchanged vows at the Old Royal Naval College in Greenwich, and everything went to plan. They were down-to-earth, and one of the best couples I have photographed. You can read about their wedding on the blog. | 112 |
 | you-re-in-the-right-place_4 | h2 | 8 | Thinking of eloping in London? | 5 |
 | you-re-in-the-right-place_5 | h2 | 4 | It could be right if: | 5 |
 | you-re-in-the-right-place_6 | h3 | 10 | You live abroad, and London is the city you love | 10 |
@@ -192,7 +210,7 @@ Each row is one swapped element (prefix order of the module). Old and new word c
 | our-approach (item) | h3 | 6 | Elopements elsewhere in the UK | 5 |
 | our-approach (item) | p | 140 | London is home, and I also work as an elopement photographer across the UK. The South Coast of England and Durdle Door, the Lake District, the Isle of Skye. The planning is the same wherever you go: places researched, vendors suggested, local rules checked. UK elopements start at £3,200. See UK and destination elopement prices . | 56 |
 | what-we-stand-for_0 | h2 | 4 | What I take care of | 5 |
-| what-we-stand-for_1 | p | 3 | Your choice | 2 |
+| what-we-stand-for_1 | p | 3 | With you | 2 |
 | what-we-stand-for_2 | h3 | 1 | Locations | 1 |
 | what-we-stand-for_3 | p | 4 | Requested for you | 3 |
 | what-we-stand-for_4 | h3 | 1 | Permits | 1 |
@@ -283,7 +301,7 @@ Each row is one swapped element (prefix order of the module). Old and new word c
 | Hero H1 + subhead | Keyword + reason; one reader | Desktop fits. **Mobile: "PHOTOGRAPHER" is wider than the box at the current font (401 vs 377px) and wraps to 3 lines. Needs a mobile font-size step down on hero_2 (layout, Jodie); any H1 with "Photographer" in it hits this.** | Maddie L150; locked audience | H1 TEST; SEO brief §6; Hadi 6 Dec |
 | 1 Opening (H2, 50w, 142w → 47w, 96w) | Who elopes, what Hadi does, keyword in first 100 words | Shorter than the boxes; no overflow | Leads with the couple, credentials follow | prep L30-33; Specialty lock (20 yrs, 10 yrs London); price canonical |
 | 2 Jump list | Six labels matching the sections they link to | Fits after shortening 01 to "Not touristy" | Labels follow the actual anchors (01 → block 4, 02 → block 15, 03 → sticky, 04 → reviews, 05 → booking) | page anchors; prep L37 |
-| 3 Style (H2 10w → 5w; p 102w → 87w) | Documentary, shown with scenes | Fits | Explains the style word once, then shows it; no method sentence | story bank L577-602; Specialty lock |
+| 3 Style (H2 10w → 4w; p 102w → 93w, R3) | Documentary, shown with help and scenes | Fits | Says what documentary is and is not, names the help, then shows it; no method sentence | prep doc L304; story bank L599-602; Specialty lock |
 | 4 What couples want (H2, 91w → 73w, H3) | Not touristy; London as setting | Fits | Hadi's own words converted to "you" | prep L37; Hadi 6 Dec |
 | 15 Josh and Catherine (H2, H3, 101w → 107w incl. marker) | One real elopement, trust under pressure | R1: +6% vs old, fits; sentence reads whole with or without the venue | Hadi's quote as the H3; fresh wording vs the blog | story bank L422-445 |
 | 5 Is this for you | Four ICA lines | R1: line 3 now 8w vs 6w old (+33%, FLAG); siblings in the same list hold 8, 10 and 19 words, so expected to fit; check on preview | Situations, not identities | prep L31-33; Hadi 6 Dec (line 3) |
@@ -320,10 +338,13 @@ Note: "Just a couple more questions, answered." exists twice (jump list _34 and 
 | I spent twenty years as a photojournalist and have photographed in London for ten. | Specialty lock 1 June |
 | You arrive. The places, the permits and the timings are already in hand. | Hadi 5 Dec facts (locations, permits, timeline handled by Hadi) |
 | Jump list labels | Section content of each anchor target |
-| Documentary means I photograph what happens rather than arranging it. | Locked Specialty ("follow what actually happened rather than what was arranged for the camera"); playbook method 7 (explain jargon once) |
-| On an elopement there is no crowd to manage, so the day belongs to the two of you, and so do the photographs. | prep L33 ("it's just for them alone") |
-| The breath in before the vows. The hand reaching for the other. A shoulder dropping... A hand squeeze on the steps outside. | story bank L601-602 (placed in an elopement setting) |
-| Twenty years of photojournalism trained me to be ready before those things happen, not after. | story bank L581 ("ready for the real moment before everyone else"); Specialty lock |
+| R3: Documentary style, never staged | Hadi 6 Dec, prep doc L304 ("Documentary means not staged") |
+| R3: Documentary means nothing is staged and nothing is faked for the camera. | prep doc L304 ("not staged, not fake poses, not awkward poses") |
+| R3: It doesn't mean you are left alone. | prep doc L304 ("Documentary doesn't mean you are left alone or you are left helpless") |
+| R3: I'm with you all day, helping you and making sure you look good in your photographs. | prep doc L304 ("I help them throughout the shoot. I help them look good in their photos."); review #3 and #16, story bank L292, L294 |
+| R3: There is room for the two of you to show what matters to you, in your own way. | prep doc L304 ("I provide the space for you to... express your life in the way that means something to you") |
+| The breath in before the vows. A hand squeeze on the steps outside. | story bank L601-602 (placed in an elopement setting) |
+| Twenty years of photojournalism trained me to be ready before those things happen. | story bank L581 ("ready for the real moment before everyone else"); Specialty lock |
 | I don't just see people. I see what is about to happen between them. | story bank L599, L581 (anticipation restated in plain words) |
 | London in the photographs, the two of you first | prep L37 |
 | Most couples who write to me say the same thing: they don't want touristy photographs... want to be seen... | prep L37; Hadi 6 Dec |
@@ -363,7 +384,9 @@ Note: "Just a couple more questions, answered." exists twice (jump list _34 and 
 | R2: The next day they exchanged vows at the Old Royal Naval College in Greenwich Park... | Hadi 6 Dec, prep doc final bullets (no year given) |
 | R2: Josh B., US | Review #12 attribution, proposal page review-on-image_0-3; Hadi 6 Dec keeps it |
 | R2: A client, editor at a major U.S. publication | Review #3 own words, story bank L308; Hadi 6 Dec, no name |
-| R2: Your choice | Block 16 locations label; dispatch 6 Dec (collision fix) |
+| R2: Your choice | Block 16 locations label; dispatch 6 Dec (collision fix). Superseded by R3 |
+| R3: With you | Block 16 locations label; Hadi 6 Dec, prep doc "Confirmed" bullet |
+| R3: ...exchanged vows at the Old Royal Naval College in Greenwich... | Hadi 6 Dec, prep doc "Confirmed" bullet (replaces "in Greenwich Park") |
 | What you receive / care after the day matches the care before it | SEO brief block 19 |
 | A private online gallery with unlimited downloads. | canonical L40 |
 | Make-up and transport: included in the most complete collection, with make-up artists I trust. | Hadi 5 Dec; current FAQ 05 ("make-up artists we trust") |
@@ -406,7 +429,7 @@ Note: "Just a couple more questions, answered." exists twice (jump list _34 and 
 | Crowds and best times at named places | Hadi's own words in the two guides (verbatim checked 6 Dec) |
 | St Dunstan in the East is not a licensed ceremony venue | best-places guide |
 
-| Josh and Catherine exchanged vows at the Old Royal Naval College in Greenwich Park (year not stated) | Hadi 6 Dec, prep doc |
+| Josh and Catherine exchanged vows at the Old Royal Naval College in Greenwich (year not stated; "Greenwich" per Hadi, R3) | Hadi 6 Dec, prep doc |
 | Review #12 stays on this page as "Josh B., US" | Hadi 6 Dec |
 | Review #3 attributed without a name, in its own words | Hadi 6 Dec |
 
@@ -423,6 +446,18 @@ R2: Josh and Catherine, review #12 and review #3 attribution answered 6 Dec and 
 | Footer_13 href to `/elopement-photography-london` before any wording change (Jodie, links) | SITEWIDE footer |
 
 ## SELF-CHECK
+**copy_check, Revision 3** (`python3 tools/copy_check.py projects/photography/06-12-26/copy-elopement-v2.py`, run 6 Dec after the revision):
+```
+# copy_check: projects/photography/06-12-26/copy-elopement-v2.py
+
+Sentences 272, words 2543, average sentence 9 words, longest 25.
+
+## PASS (blocking checks)
+
+## Warnings
+```
+PASS, no warnings (the first R3 draft raised two, "poses/awkward" as method-teaching and "who you really are" as an abstraction; both rewritten, see REVISION 3). copy_swap: 162 elements swapped. Preview rebuilt with the `#hero-fit` override before `</head>` and copied to the scratchpad server. `grep -c BLOCKED` on the preview returns 0; "Greenwich Park, and" returns 0. No em dashes or exclamation marks in new copy; British spelling. No banned word in block 3 ("documentary" is the exempt style word). Ledger items tested this round: 2026-06-12 (no method, no prompt), 2026-06-04 (no "nervous"), 2026-12-05 ("be yourselves" avoided), 2026-12-06 (documentary never reads as left alone; help named). Nothing in `27-11-26/rebuild/` changed; nothing live.
+
 **copy_check, Revision 2** (`python3 tools/copy_check.py projects/photography/06-12-26/copy-elopement-v2.py`, run 6 Dec after the revision):
 ```
 # copy_check: projects/photography/06-12-26/copy-elopement-v2.py
