@@ -68,6 +68,8 @@ Not the dress, not the venue, not the light, not the photographer's portfolio as
 
 ## 4. Specialty (sharpened)
 
+> **SUPERSEDED (note added 6 Dec 2026).** This section is the 28 May draft and keeps the retired "quietly nervous" framing. The LOCKED Specialty (1 June 2026, decisions.md) is: "I specialize in London weddings and elopements, couples photography, pre-wedding shoots, and portraits, for couples who want the day to feel like theirs and the photographs to follow what actually happened rather than what was arranged for the camera, because I bring twenty years of photojournalism, an eye trained for both anticipation and composition, and ten years of working London, knowing its locations, its light, and its rhythms in a way only a photographer with that much time on the ground can." Copy agents use the locked text only.
+
 **Hadi's specialty: a small, deliberate London elopement and pre-wedding shoot for couples who are quietly nervous about being photographed and want a photographer who will lead them through it.**
 
 Not "London elopement photographer." Too broad — every London elopement photographer says that. The sharper specialty narrows on three vectors at once:
@@ -397,6 +399,8 @@ Per Maddie Mae's framework, all customer-facing copy must commit to ONE voice �
 
 ## 9. Brand Story (StoryBrand framework)
 
+> **SUPERSEDED IN PART (note added 6 Dec 2026).** The text below is the pre-lock draft. Locked on 4 June 2026 (decisions.md): Character + Problem = Draft B (London as character); Guide v4 (I-to-you framing, 20 years photojournalism, 10 years London, 100 reviews); Plan = narrative, no "Presence Method" label, and NO pre-booking conversation (the "real conversation before anything is booked" step below breaks the 21 Sept 2026 rule: no call is offered before booking); CTA "Begin with a message"; Avoided Failure Draft C; Achieved Success hybrid A+C. Copy agents use decisions.md 2026-06-04 and 2026-09-21, not this draft.
+
 **Character:**
 A couple in their thirties planning a small London wedding or pre-wedding shoot. Educated, considered, quietly nervous about being photographed. They want the day to feel like them.
 
@@ -438,6 +442,8 @@ Send an enquiry. Have the conversation. See if it fits.
 
 ## 10. Reconciliation with Existing Work
 
+> **SUPERSEDED (note added 6 Dec 2026).** Decided 4 June 2026: the Presence Method name is retired publicly (internal only); the three-layer Elevation/Guidance/Relief model stays as the macro copy sequence; the old tagline is retired (the UVP replaces it); the nervousness-to-ease transformation is retired as customer-facing language (it informs the work, it does not appear in copy). The lines below saying "it stays, it gets reinforced" are wrong and must not be used.
+
 **The Presence Method → "The Guide's Plan" in StoryBrand.**
 The Presence Method is the four-step plan above (conversation → pre-wedding shoot → wedding day → night-before brief). It does not disappear under the new framework. It becomes the named methodology that lives under the UVP. In copy it can be referenced by name once Hadi confirms he wants to keep the proprietary-mechanism language.
 
@@ -464,6 +470,8 @@ This is the strongest social proof in the brand. It belongs above the fold on th
 ---
 
 ## 11. What Hadi Needs to Decide / Validate
+
+> **SUPERSEDED (note added 6 Dec 2026).** All eleven sections were locked by 4 June 2026 (Refined Dreamer voice, not Straight No Chaser). Kill conditions and the Phase 2 handoff are recorded in decisions.md 2026-06-04. Nothing below is open.
 
 1. **Sharpen the specialty or keep it broad?** The draft narrows hard: small London elopements and pre-wedding shoots for nervous couples. This deliberately deprioritises larger weddings (60+ guests), corporate portraiture, and the broader couples market. Is Hadi willing to position-out of that work, knowing the goal is to dominate the narrower segment? If not, the specialty needs widening — but the UVP and ICA will weaken with it.
 

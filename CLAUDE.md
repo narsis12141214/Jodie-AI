@@ -95,7 +95,7 @@ outreach/message-library.md — template bank with structured metadata, sequence
 Hadi Photography London Branch
 Agent | File | Triggers
 Photo Strategist | photography/strategist.md | Brand, voice, ICA, UVP, website strategy, email workflow strategy, content strategy, pricing strategy, pipeline review, "what should we lead with for [photography audience]", "is our brand voice working", "rebuild the [page/email/workflow]". Knowledge base at projects/photography/strategist-knowledge-base/ (Maddie Mae "Thrive" methodology).
-Photo Copywriter | photography/copywriter.md | Blog posts, website copy, Instagram captions, stories, enquiry responses
+Copywriter (all customer-facing copy, both businesses) | shared/copywriter.md | Website pages, meta titles and descriptions, inquiry replies and client emails, proposals, captions, contracts. Built 6 Dec 2026 from the copy-failure audit; refuses to draft without a green-lit prep doc and, for web pages, the SEO Expert's brief; every line traced; machine-checked by tools/copy_check.py against .claude/skills/copy-playbook/banned-words.md. photography/blog-copywriter.md and photography/social-copywriter.md remain for blog posts and social, and follow the same playbook, list and voice file.
 Photo Content Director | photography/content-director.md | Content calendar, Reel briefs, carousel outlines, repurposing plans for @hadyyazdani
 Photo SEO | photography/seo.md | Blog pre-publication SEO checklist, executing content briefs from the SEO Expert, meta data blocks on cleared posts. Analysis and strategy go to shared/seo-expert.md.
 Photo Research | photography/research.md | Competitor photographers, wedding trends, London market data
@@ -119,7 +119,7 @@ Route to Campaign Builder when: "build a campaign", "create a sequence for [indu
 Critical Behavioural Rules
 Closer — forbidden phrases (never use, rewrite before presenting to Hadi): "just checking in", "no rush", "totally understand if you're busy", "whenever you're ready", "happy to jump on a call". Every Closer message must end with a direct yes/no decision question.
 Strategist (shared) — agency positioning is ACTIVE/IN TEST. Every campaign brief must include a kill condition.
-Photo Strategist — photography positioning is currently UNDER REBUILD against the Maddie Mae / Adventure Instead Academy "Thrive" methodology in projects/photography/strategist-knowledge-base/. The previous Presence Method + three-layer model (Elevation / Guidance / Relief) is preserved and reconciled, not discarded. Brand voice must be locked (1 of 4: Straight No Chaser / Refined Dreamer / Client BFF / Hype Human) before new customer-facing copy is written.
+Photo Strategist — photography brand foundation is LOCKED (all 11 sections, 4 June 2026): voice Refined Dreamer, UVP "Your love has a city", three ICAs, Specialty with three differentiators. Presence Method retired publicly; nervousness-to-ease retired as customer language; Elevation / Guidance / Relief kept as the macro sequence. Voice definition: .claude/skills/copy-playbook/voice-refined-dreamer.md. Knowledge base: projects/photography/strategist-knowledge-base/.
 Campaign Builder — maximum 3 touches for cold leads, maximum 2 for re-engagement, never two messages same day, every sequence needs an exit condition. Strategist sign-off required before finalising. Operator sign-off required before execution.
 
 Agents Pending Build

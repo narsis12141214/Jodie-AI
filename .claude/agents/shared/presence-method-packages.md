@@ -1,5 +1,8 @@
 # The Presence Method — Package Structure
 
+> **NOTE (6 Dec 2026):** prices and inclusions in this file are canonical; the COPY instructions in it ("The Presence Method is the named mechanism, use consistently across all copy"; "the nervousness-to-ease transformation must appear in every piece of sales copy") were RETIRED on 4 June 2026 (decisions.md). Customer-facing copy says "collections", never "packages", and does not name the Presence Method.
+
+
 **Business:** Hadi Photography London
 **Brand mechanism:** The Presence Method
 **Base rate:** £700/hr (anchor — set by The Vow)

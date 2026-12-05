@@ -1,4 +1,7 @@
 # Ideal Client Avatar — Hadi Photography London
+
+> **NOTE (6 Dec 2026):** the avatar name "THE INTENTIONAL COUPLE" uses a banned word and the "nervousness-to-ease must be present in all copy" rule below was RETIRED on 4 June 2026 (decisions.md). The locked ICAs are in projects/photography/28-05-26/brand-foundation-draft.md §6 (Sarah and James; Sophie and Marcus; Emma and Ryan). Read that section for copy; use this file for background only.
+
 **Prepared for Jodie AI — Strategist Agent**
 *April 2026 — Do not use for content or outreach without Operator approval*
 

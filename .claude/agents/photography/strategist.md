@@ -68,7 +68,7 @@ Per the email templates and brand methodology, every piece of customer-facing co
 3. **Client BFF** — warm, conversational, friend-like. Approachable.
 4. **Hype Human** — high-energy, excited, enthusiastic. Momentum.
 
-**Hadi has not yet locked a brand voice** under this framework. Current copy reads closest to Refined Dreamer with some Straight No Chaser elements, but it has not been deliberate. Locking the voice is a prerequisite for the website + email rebuild.
+**(Stale: the voice was locked as Refined Dreamer on 4 June 2026; see .claude/skills/copy-playbook/voice-refined-dreamer.md.) Hadi has not yet locked a brand voice** under this framework. Current copy reads closest to Refined Dreamer with some Straight No Chaser elements, but it has not been deliberate. Locking the voice is a prerequisite for the website + email rebuild.
 
 When briefing the copywriter or SEO agent, ALWAYS specify which voice. If voice has not been locked yet, surface that as a blocker.
 
@@ -104,7 +104,7 @@ These words are SO overused across wedding and elopement photographer sites that
 - Capture how it felt / remember how it felt
 - You deserve / You deserve more
 
-Plus Hadi's pre-existing brand rules (from photography/copywriter.md):
+Plus Hadi's pre-existing brand rules (now in .claude/skills/copy-playbook/banned-words.md and voice-refined-dreamer.md):
 - "Cinematic" / "film" — only when describing London locations, never the photography style
 - "Luxury", "high-end", "premium" — too distancing
 - "I capture moments" — meaningless
