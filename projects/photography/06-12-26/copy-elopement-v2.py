@@ -1,6 +1,7 @@
 # Copy module v2 for /elopement-photography-london. Copywriter agent, 6 Dec 2026.
 # Format: (old text prefix, new html). Deck: 06-12-26/copy-deck-elopement-page.md (trace keys there).
 # Lines containing [BLOCKED: ...] wait on a fact from Hadi. Preview only; nothing here is live.
+# REVISION 1 (6 Dec): Hadi's answers applied (prep-elopement-page-v2.md, "Hadi's answers (6 Dec)"). Three BLOCKED markers remain: Josh and Catherine's venue and year, two review names.
 NEW = [
 # SITEWIDE: menu tagline (both menu views)
 ("Intentional, artful wedding & elopement photography in London, Dubai", "Wedding, elopement and couples photography in London, across the UK and abroad. Your love, photographed in a documentary style."),
@@ -40,14 +41,14 @@ NEW = [
 # Block 15: the real wedding (section 3 of the page in DOM order)
 ("In the heart of London’s elegance", "Josh and Catherine came back to London"),
 ("Your love story will be captured and preserved", "“London had a special place in their heart. It was where they met.”"),
-("Your elopement day is more than just an event", "Josh came to London to work and met Catherine here. They moved to the US together, then chose London for their wedding, because it was where they met. The day before, their photographer cancelled. Catherine was on the phone to my assistant in tears while I was photographing a surprise proposal. That evening we met in a café in central London, and the couple I was booked with kindly moved their session. [BLOCKED: venue and year] The day went to plan. They were down-to-earth, and one of the best couples I have photographed. <a href=\"/blog/micro-wedding-photographer-london\">Josh and Catherine's London wedding</a> is on the blog."),
+("Your elopement day is more than just an event", "Josh came to London to work and met Catherine here. They moved to the US together, then chose London for their wedding, because it was where they met. The day before, their photographer cancelled. Catherine was on the phone to my assistant in tears while I was photographing a surprise proposal. That evening we met in a café in central London, and the couple I was booked with kindly moved their session. They married the next day [BLOCKED: venue and year], and everything went to plan. They were down-to-earth, and one of the best couples I have photographed. You can read about their wedding on the blog."),
 
 # Block 5: is this for you
 ("LOVE in Every Frame, ART in Every Moment", "Thinking of eloping in London?"),
 ("IF You'RE LOOKING FOR", "It could be right if:"),
 ("Images that perfectly capture the vibe", "You live abroad, and London is the city you love"),
 ("Emotion-rich photos without", "You would rather not have a big wedding"),
-("Moments that make your heart smile", "Your family lives elsewhere"),
+("Moments that make your heart smile", "You want something true to both of you"),
 ("Capturing your most intimate and beautiful moments", "You are busy, and you want someone who knows London to organise it so you can enjoy the day"),
 ("— You’re in the right place", "Then you are in the right place."),
 
@@ -93,7 +94,7 @@ NEW = [
 
 # Block 12: item 02, where in London
 ("Every Moment Captured, Every Detail", "Where in London you can marry"),
-("Your wedding day is more than a series of moments", "A civil ceremony in London takes place at a register office or an approved venue. Two that couples know by name are Old Marylebone Town Hall and Chelsea Old Town Hall. Afterwards we walk to the places you have picked. Perhaps Westminster and the Southbank, Leadenhall Market, or the ruined church of St Dunstan in the East. [BLOCKED: crowds and best time of day at these places, in Hadi's words] For more ideas, read the <a href=\"/blog/best-places-to-elope-in-london-2026-guide\">best places to elope in London</a>."),
+("Your wedding day is more than a series of moments", "A civil ceremony in London takes place at a register office or an approved venue. Two that couples know by name are Old Marylebone Town Hall and Chelsea Old Town Hall. Afterwards we walk to the places you have picked. Perhaps Westminster and the Southbank, Leadenhall Market, or the ruined church of St Dunstan in the East, a garden rather than a licensed venue. Wherever we go, we come earlier than you think you need to. For more ideas, read the <a href=\"/blog/best-places-to-elope-in-london-2026-guide\">best places to elope in London</a>."),
 
 # Block 13: item 03, marrying from abroad
 ("Your Love Story Deserves to Be Captured the Right Way", "Marrying in London when you live abroad"),
@@ -127,7 +128,7 @@ NEW = [
 ("Bring your dream elopement to life", "Plan it together"),
 ("This next step is all about designing", "After booking, I send a short questionnaire: how you met, and the day you picture. From your answers I plan the places, the timings and the vendors, and we refine it together."),
 ("You’ll have the best day ever", "Arrive and enjoy it"),
-("Our top priority is making sure you have the time", "On the day, the plan is in hand, so you can spend it with each other. I photograph what happens, from the ceremony to the walk through the city afterwards. Your photographs then arrive in a private online gallery. [BLOCKED: delivery timing]"),
+("Our top priority is making sure you have the time", "On the day, the plan is in hand, so you can spend it with each other. I photograph what happens, from the ceremony to the walk through the city afterwards. Your proofs follow within 2 to 3 days, and your final gallery within two weeks of your selection."),
 
 # Block 18: large quote
 ("“Your love deserves to be captured not just as a memory", "“Most people notice the kiss, the hug, the laugh. I notice the half-second before that.”"),
@@ -137,27 +138,27 @@ NEW = [
 ("WHAT MAKES AN ELOPEMENT EXPERIENCE WITH US UNLIKE ANY OTHER", "What you receive, and how it reaches you"),
 ("We take the time to get to know you & your story", "The care after the day matches the care before it. Here is what arrives, when, and what happens if London changes its plans."),
 ("Personally designed timeline for your day", "Your photographs"),
-("Photography is not our job, it's our ART", "[BLOCKED: how many edited photographs an elopement includes]"),
-("Exclusive elopement planning resources", "A first look"),
-("Our clients praise our technical skills", "[BLOCKED: whether a preview is sent, and how soon]"),
+("Photography is not our job, it's our ART", "100 edited, full-resolution photographs with printing rights, or all of them on a destination elopement."),
+("Exclusive elopement planning resources", "Your proofs"),
+("Our clients praise our technical skills", "A proof gallery 2 to 3 days after the day, to choose your favourites from."),
 ("FIND THE MOST breathtaking LOCATIONS", "Your final gallery"),
-("We help you feel comfortable and relaxed, even if", "A private online gallery with unlimited downloads. [BLOCKED: final gallery delivery time]"),
+("We help you feel comfortable and relaxed, even if", "Within two weeks of your selection, in a private online gallery with unlimited downloads."),
 ("Local elopement vendor suggestions", "Make-up and transport"),
 ("We'll create a relaxed, beautiful, and safe space", "Both are included in the most complete collection, with make-up artists I trust."),
 ("ASSISTANCE WITH WEDDING PERMIT", "Video"),
-("We're truly accommodating and flexible", "Videomakers I trust work alongside me on the day. [BLOCKED: which collections include short reels and highlights]"),
+("We're truly accommodating and flexible", "Reels and highlights are an add-on, priced once your hours are set. For full video, videomakers I trust work alongside me."),
 ("FIND AMAZING VENDORS YOU MIGHT NEED", "If it rains"),
 ("Your final gallery will be full of timeless", "Every plan has two backups, from a sheltered spot nearby to a change of place, so the day goes ahead whatever London decides to do."),
 
 # Block 20: cost in London
 ("How Much Does It Cost to Elope in London?", "How Much Does It Cost to Elope in London?"),
-("The cost of eloping in London really depends", "Elopement photography in London starts at £1,400 [BLOCKED: hours included at £1,400; the canonical file and the pricing page FAQ both say 2, confirm]. Beyond photography, budget for the register office fees, what you wear, and anything you add, such as flowers, make-up or a car. Every collection and what it includes is on the <a href=\"/london-elopement-packages\">London elopement prices</a> page."),
+("The cost of eloping in London really depends", "Elopement photography in London starts at £1,400, with coverage from 2 hours. Beyond photography, budget for the register office fees, what you wear, and anything you add, such as flowers, make-up or a car. Every collection and what it includes is on the <a href=\"/london-elopement-packages\">London elopement prices</a> page."),
 
 # Block 21: cost elsewhere
-("Our Anywhere-in-the-UK Elopement Packages begin", "Elopements elsewhere in the UK start at £3,200, and destination elopements outside the UK start at £4,200. [BLOCKED: is travel still included at both prices] The <a href=\"/london-elopement-packages\">pricing page</a> sets out each collection."),
+("Our Anywhere-in-the-UK Elopement Packages begin", "Elopements elsewhere in the UK start at £3,200, and destination elopements outside the UK start at £4,200. Travel is included at both: anywhere in the UK at £3,200, anywhere in the world at £4,200. The <a href=\"/london-elopement-packages\">pricing page</a> sets out each collection."),
 
 # Block 22: hours
-("The number of hours you’ll need for your elopement", "It depends on the shape of your day. A ceremony with a short walk afterwards needs far less time than a full day from getting ready to the city in the evening. [BLOCKED: typical hours for each shape, Hadi's figures; the current '6 to 10 hours average' unconfirmed]"),
+("The number of hours you’ll need for your elopement", "It depends on the shape of your day. Coverage runs from 2 to 10 hours. A half day of 4 to 6 hours suits a short ceremony and portraits. A full day of 10 hours or more takes in sunrise and sunset across several places."),
 
 # Block 23: bridge
 ("For more details, feel free to take a look", "To compare collections, visit the <a href=\"/london-elopement-packages\">pricing page</a>. To plan the legal side, start with <a href=\"/blog/london-elopement-photographer-the-complete-guide-to-eloping-in-london-2026\">how to elope in London</a>. When you know your date, send it to me."),
@@ -176,21 +177,21 @@ NEW = [
 # Block 25: FAQ
 ("frequently asked questions", "Questions about eloping in London"),
 ("01. What is the best time to elope in london", "01. How much does a London elopement photographer cost?"),
-("The beauty of London is that it offers stunning backdrops", "My London elopement photography starts at £1,400. [BLOCKED: hours included] Elsewhere in the UK, elopements start at £3,200, and destination elopements abroad at £4,200. The <a href=\"/london-elopement-packages\">pricing page</a> shows what each collection includes. On top of photography, plan for the register office fees and anything you add on the day."),
+("The beauty of London is that it offers stunning backdrops", "My London elopement photography starts at £1,400, with coverage from 2 hours. Elsewhere in the UK, elopements start at £3,200, and destination elopements abroad at £4,200, with travel included at both. The <a href=\"/london-elopement-packages\">pricing page</a> shows what each collection includes. On top of photography, plan for the register office fees and anything you add on the day."),
 ("02. what do we need to know about marriage licence", "02. We live abroad. How do we get legally married in London?"),
 ("You must give notice of your intention to marry", "You give notice of marriage at a register office at least 29 days before the ceremony. It must be in a district where one of you has lived for the past 7 days. If one of you is from outside the UK, you usually give notice together. The other route is to marry at home and say your vows in London. I guide you through whichever you choose. Full rules: <a href=\"https://www.gov.uk/marriages-civil-partnerships\">gov.uk</a>."),
 ("03. do you help us with logistics like vendors", "03. Do we need witnesses?"),
-("Absolutely! You’ll have access to our curated list", "Yes. A civil ceremony in London needs at least two witnesses. [BLOCKED: whether Hadi or his assistant can act as one]"),
+("Absolutely! You’ll have access to our curated list", "Yes. A civil ceremony in London needs at least two witnesses. If you need one, we can be your witness, with pleasure."),
 ("04. Can we have guests at our elopement", "04. How many guests can we have?"),
 ("Absolutely! Elopements aren’t about keeping things secret", "As many as feels right. Around 30 is typical for the elopements I photograph, and more is fine: the number is a guide, not a rule."),
 ("05. Do you provide transportation or make-up", "05. What if it rains?"),
 ("Yes, we do! Both transportation and make-up services", "Every plan has two backups. Light rain can suit London, with wet streets and umbrellas, so we often carry on. If it turns heavy, we move to a sheltered place chosen in advance, or change location altogether."),
 ("06. Do you assist with obtaining photography permits", "06. How many photographs do we receive, and when?"),
-("Yes, we do! This is one of the areas where we truly shine", "They arrive in a private online gallery with unlimited downloads. [BLOCKED: number of edited photographs, preview timing and final gallery timing for elopements]"),
+("Yes, we do! This is one of the areas where we truly shine", "100 edited, full-resolution photographs with printing rights in London and across the UK, and all of them on a destination elopement. Your proofs arrive 2 to 3 days after the day. Your final gallery follows within two weeks of your selection, in a private online gallery with unlimited downloads."),
 ("07. What happens if the weather is bad", "07. Will it be crowded, and what time of day is best?"),
-("As we all know, British weather is famously", "[BLOCKED: Hadi's words on crowds and the best time of day at the named places]"),
+("As we all know, British weather is famously", "In London the answer is nearly always the same: come earlier than you think you need to. Westminster Bridge, Big Ben and the Houses of Parliament are quiet first thing, and the light is extraordinary. St Dunstan in the East can be genuinely crowded by midday in summer, so I suggest 7:30am. Hampstead Heath is a morning or golden-hour place, best at 6am in autumn. On the Southbank, the stretch from Blackfriars Bridge west toward Waterloo stays quieter, and autumn or winter suits it best. For Shad Thames, I suggest the early morning."),
 ("08. Do you photograph big weddings", "08. Can we have video as well?"),
-("No, we don’t. While we believe every couple", "Yes. Videomakers I trust work alongside me on the day, and we go through the options when we plan. [BLOCKED: which collections include short reels and highlights]"),
+("No, we don’t. While we believe every couple", "Yes. Videomakers I trust work alongside me on the day, and we go through the options when we plan. Short reels and highlights are an add-on, priced once we know your hours."),
 ("09. Do you photograph outside of London", "09. Do you photograph elopements outside London?"),
 ("Yes, we do! While Hadi is based in London", "Yes. Elsewhere in the UK, couples choose places such as the South Coast of England, including Durdle Door, the Lake District and the Isle of Skye. UK elopements start at £3,200; destination elopements abroad start at £4,200."),
 

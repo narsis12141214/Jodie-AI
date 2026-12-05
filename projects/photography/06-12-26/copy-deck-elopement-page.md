@@ -2,7 +2,7 @@
 
 Copywriter agent, Workflow A + B. 6 Dec 2026. Draft for Hadi's review on the rendered preview. Nothing in `27-11-26/rebuild/` or on the live site was changed.
 Module: `06-12-26/copy-elopement-v2.py`. Preview: http://127.0.0.1:8765/elopement-v2.html (copy at `06-12-26/preview/elopement-v2.html`).
-Every block whose fact is missing carries a visible `[BLOCKED: fact]` placeholder. The withdrawn 5 Dec draft (`05-12-26/copy-elopement.py`) was read only for format; no line of it is reused (checked: "your questions", "In their words", "Ready to plan your London elopement?", "A few lines are plenty" avoided on purpose).
+Every block whose fact is missing carries a visible `[BLOCKED: fact]` placeholder. **Revision 1 (6 Dec) applied: see the REVISION 1 section below; three BLOCKED markers remain (Josh and Catherine's venue and year; two review names).** The withdrawn 5 Dec draft (`05-12-26/copy-elopement.py`) was read only for format; no line of it is reused (checked: "your questions", "In their words", "Ready to plan your London elopement?", "A few lines are plenty" avoided on purpose).
 
 ## Gate status (playbook section 1)
 | Gate | Status |
@@ -17,6 +17,28 @@ Every block whose fact is missing carries a visible `[BLOCKED: fact]` placeholde
 | 8 Facts register | Below. |
 | 9 Register | Below. |
 | 10 Hadi overrides Maddie | Applied: no pre-booking call (Maddie's Final CTA suggests "schedule a free consultation call"; overridden, 21 Sept); "collections" not "packages"; "documentary" allowed as the style word (Maddie bans it, Hadi locked it 5 Dec); questionnaire first after booking (25 Aug). |
+
+## REVISION 1 (6 Dec)
+Source: Hadi on the v2 preview, "yes, this is so much better, honestly. I need a few things adjusted." His answers with their canonical sources are the final section of `05-12-26/prep-elopement-page-v2.md` ("Hadi's answers (6 Dec)"), treated as binding. H1, subhead, title and description unchanged.
+
+**Re-read for this round** (rest of the receipt as below, unchanged): `shared/copywriter.md` (all); `banned-words.md` (all); prep doc "Hadi's answers (6 Dec)" (L287-300); `presence-method-packages.md` L29-40; `27-11-26/rebuild/london-elopement-packages.html` (service-1_3, service-2_16, service-3_17, brand-bio_0, checked verbatim); `rebuild/blog/best-places-to-elope-in-london-2026-guide/` (Southbank, St Dunstan, Hampstead Heath, Greenwich, Shad Thames sections, checked verbatim); `rebuild/blog/london-elopement-photographer-the-complete-guide-to-eloping-in-london-2026/` ("We start early..."); decisions.md 2026-08-23.
+
+| # | Block (element) | Change | Source |
+|---|---|---|---|
+| 1 | 5, you-re-in-the-right-place_8 | "Your family lives elsewhere" → "You want something true to both of you" ("unique" dropped, crutch list) | Hadi 6 Dec: "something that's true to both of you" |
+| 2 | 20, cost London; FAQ 01 | Hours unblocked: "with coverage from 2 hours" | packages L34; pricing service-1_3 "Coverage from 2 hours" |
+| 3 | 21, cost UK; FAQ 01 | Travel unblocked: included at £3,200 (anywhere in the UK) and £4,200 (anywhere in the world) | pricing service-2_16, service-3_17 |
+| 4 | 22, hours | "2 to 10 hours; half day 4 to 6 for a short ceremony and portraits; full day 10+ for sunrise and sunset across several places". Live "6 to 10 average" dropped | pricing brand-bio_0 |
+| 5 | 19, Your photographs; FAQ 06 | 100 edited, full-resolution photographs with printing rights; all of them at £4,200 | pricing service-1_3 / -2 (100), -3 ("all") |
+| 6 | 19, A first look → Your proofs; 17 step 04; FAQ 06 | Proof gallery 2 to 3 days after the day; couple chooses from it | decisions 2026-08-23 |
+| 7 | 19, final gallery; 17 step 04; FAQ 06 | Within two weeks of the couple's selection. No partial delivery, expedite not mentioned | decisions 2026-08-23 |
+| 8 | FAQ 03 | "If you need one, we can be your witness, with pleasure." | Hadi 6 Dec: "yes, with pleasure, we can be their witness" |
+| 9 | 19, Video; FAQ 08 | Reels and highlights: an add-on, priced once coverage hours are known | Hadi 6 Dec |
+| 10 | FAQ 07 | Crowds and best times, Hadi's guide words only: the general rule, Westminster at first light, St Dunstan 7:30am, Heath 6am in autumn, Southbank Blackfriars-to-Waterloo stretch and autumn/winter, Shad Thames early morning. Leadenhall Market and Greenwich specifics not stated | best-places guide; how-to guide |
+| 11 | 12, where in London | BLOCKED removed; "a garden rather than a licensed venue" (St Dunstan) and "Wherever we go, we come earlier than you think you need to." Leadenhall stays as a named place with no condition attached | best-places guide (St Dunstan "not a licensed ceremony venue"; Greenwich section "the same as it is everywhere in London: come earlier than you think you need to") |
+| 12 | 15, Josh and Catherine | Venue marker moved into a sentence that reads whole either way: "They married the next day [BLOCKED: venue and year], and everything went to plan." Trailing link fragment replaced with "You can read about their wedding on the blog." (link removed: it rendered dark-on-dark; block 24 carries the micro-wedding link) | story bank L429-445; Jodie review note 6 Dec |
+
+BLOCKED remaining: 3 (block 15 venue and year; block 6 "Josh B., US"; block 9 review #3 name).
 
 ## READ RECEIPT
 | File | Lines read | One line quoted |
@@ -111,12 +133,12 @@ Each row is one swapped element (prefix order of the module). Old and new word c
 | your-memories-deserve-to-be-more-than-ordinary_3 | h3 | 23 | The location is part of your story. The main focus is on you. | 13 |
 | your-love-story-authentically_0 | h2 | 6 | Josh and Catherine came back to London | 7 |
 | your-love-story-authentically_1 | h3 | 14 | “London had a special place in their heart. It was where they met.” | 13 |
-| your-love-story-authentically_2 | p | 101 | Josh came to London to work and met Catherine here. They moved to the US together, then chose London for their wedding, because it was where they met. The day before, their photographer cancelled. Catherine was on the phone to my assistant in tears while I was photographing a surprise proposal. That evening we met in a café in central London, and the couple I was booked with kindly moved their session. [BLOCKED: venue and year] The day went to plan. They were down-to-earth, and one of the best couples I have photographed. Josh and Catherine's London wedding is on the blog. | 102 |
+| your-love-story-authentically_2 | p | 101 | Josh came to London to work and met Catherine here. They moved to the US together, then chose London for their wedding, because it was where they met. The day before, their photographer cancelled. Catherine was on the phone to my assistant in tears while I was photographing a surprise proposal. That evening we met in a café in central London, and the couple I was booked with kindly moved their session. They married the next day [BLOCKED: venue and year], and everything went to plan. They were down-to-earth, and one of the best couples I have photographed. You can read about their wedding on the blog. | 107 |
 | you-re-in-the-right-place_4 | h2 | 8 | Thinking of eloping in London? | 5 |
 | you-re-in-the-right-place_5 | h2 | 4 | It could be right if: | 5 |
 | you-re-in-the-right-place_6 | h3 | 10 | You live abroad, and London is the city you love | 10 |
 | you-re-in-the-right-place_7 | h3 | 5 | You would rather not have a big wedding | 8 |
-| you-re-in-the-right-place_8 | h3 | 6 | Your family lives elsewhere | 4 |
+| you-re-in-the-right-place_8 | h3 | 6 | You want something true to both of you | 8 |
 | you-re-in-the-right-place_9 | h3 | 17 | You are busy, and you want someone who knows London to organise it so you can enjoy the day | 19 |
 | you-re-in-the-right-place_10 | p | 6 | Then you are in the right place. | 7 |
 | elopement-experience-reviews_0 | p | 9 | From a client who booked from the US | 8 |
@@ -148,7 +170,7 @@ Each row is one swapped element (prefix order of the module). Old and new word c
 | our-approach (item) | h3 | 6 | A whole day, or just your vows | 7 |
 | our-approach (item) | p | 76 | Elopement photography in London comes in two shapes. Some couples want the full day: getting ready in the morning, dressing up, the ceremony, then the city's famous places in the afternoon. Others marry at home first and come to London to say their vows in front of a landmark they love. Both are planned the same way, around the two of you. | 62 |
 | our-approach (item) | h3 | 7 | Where in London you can marry | 6 |
-| our-approach (item) | p | 91 | A civil ceremony in London takes place at a register office or an approved venue. Two that couples know by name are Old Marylebone Town Hall and Chelsea Old Town Hall. Afterwards we walk to the places you have picked. Perhaps Westminster and the Southbank, Leadenhall Market, or the ruined church of St Dunstan in the East. [BLOCKED: crowds and best time of day at these places, in Hadi's words] For more ideas, read the best places to elope in London . | 82 |
+| our-approach (item) | p | 91 | A civil ceremony in London takes place at a register office or an approved venue. Two that couples know by name are Old Marylebone Town Hall and Chelsea Old Town Hall. Afterwards we walk to the places you have picked. Perhaps Westminster and the Southbank, Leadenhall Market, or the ruined church of St Dunstan in the East, a garden rather than a licensed venue. Wherever we go, we come earlier than you think you need to. For more ideas, read the best places to elope in London. | 87 |
 | our-approach (item) | h3 | 10 | Marrying in London when you live abroad | 7 |
 | our-approach (item) | p | 147 | There are two routes. The first is to marry legally in London. You give notice of marriage at a register office at least 29 days before the ceremony. It must be in a district where one of you has lived for the past 7 days. So it means time in London before the wedding as well as on the day. Check too whether you need a Marriage Visitor visa. The second route is simpler: marry at home, then say your vows to each other in London. Either way, the notice is yours to give, and I guide you through it. The rules are on gov.uk , and my guide to how to elope in London has more. | 117 |
 | our-approach (item) | h3 | 6 | Elopements elsewhere in the UK | 5 |
@@ -174,27 +196,27 @@ Each row is one swapped element (prefix order of the module). Old and new word c
 | elopement-booking-process-03_2 | h3 | 6 | Plan it together | 3 |
 | elopement-booking-process-03_3 | p | 34 | After booking, I send a short questionnaire: how you met, and the day you picture. From your answers I plan the places, the timings and the vendors, and we refine it together. | 32 |
 | elopement-booking-process-04_2 | h3 | 6 | Arrive and enjoy it | 4 |
-| elopement-booking-process-04_3 | p | 62 | On the day, the plan is in hand, so you can spend it with each other. I photograph what happens, from the ceremony to the walk through the city afterwards. Your photographs then arrive in a private online gallery. [BLOCKED: delivery timing] | 42 |
+| elopement-booking-process-04_3 | p | 62 | On the day, the plan is in hand, so you can spend it with each other. I photograph what happens, from the ceremony to the walk through the city afterwards. Your proofs follow within 2 to 3 days, and your final gallery within two weeks of your selection. | 48 |
 | large-quote_0 | p | 25 | “Most people notice the kiss, the hug, the laugh. I notice the half-second before that.” | 15 |
 | large-quote_1 | p | 2 | Hadi | 1 |
 | what-make-our-work-different_0 | h2 | 10 | What you receive, and how it reaches you | 8 |
 | what-make-our-work-different_1 | p | 32 | The care after the day matches the care before it. Here is what arrives, when, and what happens if London changes its plans. | 23 |
 | what-make-our-work-different_2 | h3 | 6 | Your photographs | 2 |
-| what-make-our-work-different_3 | p | 18 | [BLOCKED: how many edited photographs an elopement includes] | 8 |
-| what-make-our-work-different_4 | h3 | 4 | A first look | 3 |
-| what-make-our-work-different_5 | p | 16 | [BLOCKED: whether a preview is sent, and how soon] | 9 |
+| what-make-our-work-different_3 | p | 18 | 100 edited, full-resolution photographs with printing rights, or all of them on a destination elopement. | 15 |
+| what-make-our-work-different_4 | h3 | 4 | Your proofs | 2 |
+| what-make-our-work-different_5 | p | 16 | A proof gallery 2 to 3 days after the day, to choose your favourites from. | 15 |
 | what-make-our-work-different_6 | h3 | 5 | Your final gallery | 3 |
-| what-make-our-work-different_7 | p | 22 | A private online gallery with unlimited downloads. [BLOCKED: final gallery delivery time] | 12 |
+| what-make-our-work-different_7 | p | 22 | Within two weeks of your selection, in a private online gallery with unlimited downloads. | 14 |
 | what-make-our-work-different_8 | h3 | 8 | Make-up and transport | 3 |
 | what-make-our-work-different_9 | p | 29 | Both are included in the most complete collection, with make-up artists I trust. | 13 |
 | what-make-our-work-different_10 | h3 | 4 | Video | 1 |
-| what-make-our-work-different_11 | p | 18 | Videomakers I trust work alongside me on the day. [BLOCKED: which collections include short reels and highlights] | 17 |
+| what-make-our-work-different_11 | p | 18 | Reels and highlights are an add-on, priced once your hours are set. For full video, videomakers I trust work alongside me. | 21 |
 | what-make-our-work-different_12 | h3 | 6 | If it rains | 3 |
 | what-make-our-work-different_13 | p | 36 | Every plan has two backups, from a sheltered spot nearby to a change of place, so the day goes ahead whatever London decides to do. | 25 |
 | how-much-does-it-cost-to-elope-in-london_1 | h2 | 9 | How Much Does It Cost to Elope in London? | 9 |
-| how-much-does-it-cost-to-elope-in-london_2 | p | 119 | Elopement photography in London starts at £1,400 [BLOCKED: hours included at £1,400; the canonical file and the pricing page FAQ both say 2, confirm]. Beyond photography, budget for the register office fees, what you wear, and anything you add, such as flowers, make-up or a car. Every collection and what it includes is on the London elopement prices page. | 59 |
-| how-much-does-it-cost-to-elope-in-uk_2 | p | 83 | Elopements elsewhere in the UK start at £3,200, and destination elopements outside the UK start at £4,200. [BLOCKED: is travel still included at both prices] The pricing page sets out each collection. | 32 |
-| how-much-does-it-cost-to-elope-in-uk_5 | p | 110 | It depends on the shape of your day. A ceremony with a short walk afterwards needs far less time than a full day from getting ready to the city in the evening. [BLOCKED: typical hours for each shape, Hadi's figures; the current '6 to 10 hours average' unconfirmed] | 48 |
+| how-much-does-it-cost-to-elope-in-london_2 | p | 119 | Elopement photography in London starts at £1,400, with coverage from 2 hours. Beyond photography, budget for the register office fees, what you wear, and anything you add, such as flowers, make-up or a car. Every collection and what it includes is on the London elopement prices page. | 47 |
+| how-much-does-it-cost-to-elope-in-uk_2 | p | 83 | Elopements elsewhere in the UK start at £3,200, and destination elopements outside the UK start at £4,200. Travel is included at both: anywhere in the UK at £3,200, anywhere in the world at £4,200. The pricing page sets out each collection. | 41 |
+| how-much-does-it-cost-to-elope-in-uk_5 | p | 110 | It depends on the shape of your day. Coverage runs from 2 to 10 hours. A half day of 4 to 6 hours suits a short ceremony and portraits. A full day of 10 hours or more takes in sunrise and sunset across several places. | 45 |
 | brand-bio-1_0 | p | 39 | To compare collections, visit the pricing page . To plan the legal side, start with how to elope in London . When you know your date, send it to me. | 30 |
 | brand-bio-1_1 | p | 2 | Send your date | 3 |
 | brand-bio-1_3 | p | 4 | London elopement prices | 3 |
@@ -207,21 +229,21 @@ Each row is one swapped element (prefix order of the module). Old and new word c
 | how-we-can-help_11 | p | 54 | A few more guests than an elopement: how a small London wedding works, with Josh and Catherine's day as the example. Read it . | 24 |
 | faq-1_0 | h2 | 3 | Questions about eloping in London | 5 |
 | question-1_open-answer_1 x2 | h3 | 10 | 01. How much does a London elopement photographer cost? | 9 |
-| answer-1_0 | p | 162 | My London elopement photography starts at £1,400. [BLOCKED: hours included] Elsewhere in the UK, elopements start at £3,200, and destination elopements abroad at £4,200. The pricing page shows what each collection includes. On top of photography, plan for the register office fees and anything you add on the day. | 49 |
+| answer-1_0 | p | 162 | My London elopement photography starts at £1,400, with coverage from 2 hours. Elsewhere in the UK, elopements start at £3,200, and destination elopements abroad at £4,200, with travel included at both. The pricing page shows what each collection includes. On top of photography, plan for the register office fees and anything you add on the day. | 56 |
 | question-2_open-answer_1 x2 | h3 | 15 | 02. We live abroad. How do we get legally married in London? | 12 |
 | answer-2_0 | p | 77 | You give notice of marriage at a register office at least 29 days before the ceremony. It must be in a district where one of you has lived for the past 7 days. If one of you is from outside the UK, you usually give notice together. The other route is to marry at home and say your vows in London. I guide you through whichever you choose. Full rules: gov.uk . | 72 |
 | question-3_open-answer_1 x2 | h3 | 11 | 03. Do we need witnesses? | 5 |
-| answer-3_0 | p | 65 | Yes. A civil ceremony in London needs at least two witnesses. [BLOCKED: whether Hadi or his assistant can act as one] | 21 |
+| answer-3_0 | p | 65 | Yes. A civil ceremony in London needs at least two witnesses. If you need one, we can be your witness, with pleasure. | 22 |
 | question-5_open-answer_1 x2 | h3 | 8 | 04. How many guests can we have? | 7 |
 | answer-5_0 | p | 88 | As many as feels right. Around 30 is typical for the elopements I photograph, and more is fine: the number is a guide, not a rule. | 26 |
 | question-6_open-answer_1 x2 | h3 | 8 | 05. What if it rains? | 5 |
 | answer-6_0 | p | 81 | Every plan has two backups. Light rain can suit London, with wet streets and umbrellas, so we often carry on. If it turns heavy, we move to a sheltered place chosen in advance, or change location altogether. | 37 |
 | question-7_open-answer_1 x2 | h3 | 8 | 06. How many photographs do we receive, and when? | 9 |
-| answer-7_0 | p | 78 | They arrive in a private online gallery with unlimited downloads. [BLOCKED: number of edited photographs, preview timing and final gallery timing for elopements] | 23 |
+| answer-7_0 | p | 78 | 100 edited, full-resolution photographs with printing rights in London and across the UK, and all of them on a destination elopement. Your proofs arrive 2 to 3 days after the day. Your final gallery follows within two weeks of your selection, in a private online gallery with unlimited downloads. | 49 |
 | question-9_open-answer_1 x2 | h3 | 8 | 07. Will it be crowded, and what time of day is best? | 12 |
-| answer-9_0 | p | 107 | [BLOCKED: Hadi's words on crowds and the best time of day at the named places] | 15 |
+| answer-9_0 | p | 107 | In London the answer is nearly always the same: come earlier than you think you need to. Westminster Bridge, Big Ben and the Houses of Parliament are quiet first thing, and the light is extraordinary. St Dunstan in the East can be genuinely crowded by midday in summer, so I suggest 7:30am. Hampstead Heath is a morning or golden-hour place, best at 6am in autumn. On the Southbank, the stretch from Blackfriars Bridge west toward Waterloo stays quieter, and autumn or winter suits it best. For Shad Thames, I suggest the early morning. | 93 |
 | question-10_open-answer_1 x2 | h3 | 6 | 08. Can we have video as well? | 7 |
-| answer-10_0 | p | 60 | Yes. Videomakers I trust work alongside me on the day, and we go through the options when we plan. [BLOCKED: which collections include short reels and highlights] | 27 |
+| answer-10_0 | p | 60 | Yes. Videomakers I trust work alongside me on the day, and we go through the options when we plan. Short reels and highlights are an add-on, priced once we know your hours. | 32 |
 | question-11_open-answer_1 x2 | h3 | 7 | 09. Do you photograph elopements outside London? | 7 |
 | answer-11_0 | p | 112 | Yes. Elsewhere in the UK, couples choose places such as the South Coast of England, including Durdle Door, the Lake District and the Isle of Skye. UK elopements start at £3,200; destination elopements abroad start at £4,200. | 37 |
 | simple-cta_0 | p | 9 | When you know the date, send it. | 7 |
@@ -247,8 +269,8 @@ Each row is one swapped element (prefix order of the module). Old and new word c
 | 2 Jump list | Six labels matching the sections they link to | Fits after shortening 01 to "Not touristy" | Labels follow the actual anchors (01 → block 4, 02 → block 15, 03 → sticky, 04 → reviews, 05 → booking) | page anchors; prep L37 |
 | 3 Style (H2 10w → 5w; p 102w → 87w) | Documentary, shown with scenes | Fits | Explains the style word once, then shows it; no method sentence | story bank L577-602; Specialty lock |
 | 4 What couples want (H2, 91w → 73w, H3) | Not touristy; London as setting | Fits | Hadi's own words converted to "you" | prep L37; Hadi 6 Dec |
-| 15 Josh and Catherine (H2, H3, 101w → 99w) | One real elopement, trust under pressure | Fits | Hadi's quote as the H3; fresh wording vs the blog | story bank L422-445 |
-| 5 Is this for you | Four ICA lines | Fits after "Your family lives elsewhere" | Situations, not identities | prep L31-33 |
+| 15 Josh and Catherine (H2, H3, 101w → 107w incl. marker) | One real elopement, trust under pressure | R1: +6% vs old, fits; sentence reads whole with or without the venue | Hadi's quote as the H3; fresh wording vs the blog | story bank L422-445 |
+| 5 Is this for you | Four ICA lines | R1: line 3 now 8w vs 6w old (+33%, FLAG); siblings in the same list hold 8, 10 and 19 words, so expected to fit; check on preview | Situations, not identities | prep L31-33; Hadi 6 Dec (line 3) |
 | 6 Single review | Trust at a distance | Fits | Review #12 is a proposal client; excerpt kept verbatim | story bank L285; proposal page |
 | 7 Mid-page action | Send your date | Button "Check dates" fits | No call offered | 21 Sept rule |
 | 8 Five facts (ticker) | Replace "Cinematic Moody Style" etc. | Ticker scrolls by design (original also runs off-screen) | Facts only | Specialty lock; decisions 2026-12-05 (550+); press-assets.md |
@@ -257,10 +279,10 @@ Each row is one swapped element (prefix order of the module). Old and new word c
 | 16 What I take care of | Six labels | Fits after "Notice", "From day one", "Planning" | Make-up and transport moved to block 19 where the "most complete collection" condition fits | Hadi 5 Dec facts |
 | 17 Booking steps | Send, secure, plan, the day | Fits | No call; questionnaire first | 21 Sept; 25 Aug; current step 02 (online proposal + deposit) |
 | 18 Large quote | Hadi's line | Fits | His words verbatim | story bank L600 |
-| 19 What you receive | Delivery, gallery, video, make-up, rain | Fits | Three pairs BLOCKED on delivery facts | canonical L40; 21 Sept video; current FAQ 07 |
-| 20-22 Cost and hours | Prices; hours | Fits | Prices from the pricing page; hours BLOCKED | decisions 2026-12-05 |
+| 19 What you receive | Delivery, gallery, video, make-up, rain | R1: all under old lengths except Video (21w vs 18w, +17%) | Delivery facts now stated; no partial delivery or expedite mentioned | pricing service-1/2/3; decisions 2026-08-23; Hadi 6 Dec (reels add-on, witness); canonical L40; current FAQ 07 |
+| 20-22 Cost and hours | Prices; travel; hours | R1: all under old lengths | Prices, travel and hours from the pricing page | decisions 2026-12-05; pricing service-1_3, service-2_16, service-3_17, brand-bio_0 |
 | 23-24 Bridge + guides | Links out | Fits after "Micro weddings in London" | | brief §6 |
-| 25 FAQ (nine) | Brief's list minus "Where can we elope" (block 12 answers it) | Fits | Rain kept; permits and make-up moved into blocks 16 and 19 | as per trace table |
+| 25 FAQ (nine) | Brief's list minus "Where can we elope" (block 12 answers it) | R1: all under old lengths (FAQ 07 93w vs 107w) | Rain kept; permits and make-up moved into blocks 16 and 19 | as per trace table |
 | 26 Close | Send your date | Fits after "Send a date", "Tell me your plans" | | 21 Sept |
 | SITEWIDE footer_9, footer_14, footer_19 | Retire "Packages", banned words, "!" and "colors" | Fits | | GBP lock; Specialty lock; decisions 2026-12-05 |
 
@@ -292,7 +314,7 @@ Note: "Just a couple more questions, answered." exists twice (jump list _34 and 
 | So Big Ben can be in the frame. It is simply never the subject... London is where it happened. | prep L37 ("The location is just part of their story"); Big Ben named in prep L39 |
 | The location is part of your story. The main focus is on you. | prep L37, Hadi verbatim adapted to "you" |
 | Josh and Catherine block | story bank L429-445 (met through his work in London, moved to US, chose London, cancellation, assistant call during a proposal shoot, café in central London, other couple moved their session, "down-to-earth") |
-| Thinking of eloping in London? / It could be right if: / four lines | prep L30-33 |
+| Thinking of eloping in London? / It could be right if: / lines 1, 2, 4 | prep L30-33 |
 | From a client who booked from the US | proposal page review-on-image_3 ("from the u.s.") |
 | Tell me your date and where you would like to marry / I'll reply with what is possible, what it costs, and how to hold the date. | 21 Sept rule (next step is securing the date) |
 | Choosing a photographer you have never met means trusting someone from a distance. | Tertiary ICA L333 ("Trust at distance"); review #12 |
@@ -302,7 +324,9 @@ Note: "Just a couple more questions, answered." exists twice (jump list _34 and 
 | Elopement photography in London comes in two shapes... | prep L35, Hadi verbatim content |
 | A civil ceremony in London takes place at a register office or an approved venue. | gov.uk plan-your-ceremony |
 | Two that couples know by name are Old Marylebone Town Hall and Chelsea Old Town Hall. | keyword research §5 (named on 5 of 6 ranking pages); session log 22 Aug |
-| Afterwards we walk to the places you have picked. Perhaps Westminster and the Southbank, Leadenhall Market, or the ruined church of St Dunstan in the East. | Hadi's places, prep L39 |
+| Afterwards we walk to the places you have picked. Perhaps Westminster and the Southbank, Leadenhall Market, or the ruined church of St Dunstan in the East | Hadi's places, prep L39 |
+| ...a garden rather than a licensed venue. | best-places guide, St Dunstan: "not a licensed ceremony venue" |
+| Wherever we go, we come earlier than you think you need to. | best-places guide, Greenwich: "the same as it is everywhere in London: come earlier than you think you need to" |
 | Marrying from abroad: 29 days, district 7 days, Marriage Visitor visa, two routes, notice is yours with my guidance | gov.uk give-notice (fetched 6 Dec); prep L35; Hadi 5 Dec |
 | London is home, and I also work as an elopement photographer across the UK... | Hadi 5 Dec places; SEO secondary keyword |
 | The planning is the same wherever you go: places researched, vendors suggested, local rules checked. | current FAQ 09 ("online location scouting, vendor recommendations, and researching local laws") |
@@ -310,6 +334,16 @@ Note: "Just a couple more questions, answered." exists twice (jump list _34 and 
 | What I take care of: labels | Hadi 5 Dec facts |
 | Booking steps | current step 02 (online booking proposal + deposit); 25 Aug decision (questionnaire first); 21 Sept |
 | I photograph what happens, from the ceremony to the walk through the city afterwards. | prep L35 |
+| Proofs within 2 to 3 days; final gallery within two weeks of your selection (step 04, block 19, FAQ 06) | decisions 2026-08-23 |
+| 100 edited, full-resolution photographs with printing rights, or all of them on a destination elopement | pricing service-1_3, service-2 (100), service-3 ("all") |
+| Reels and highlights are an add-on, priced once your hours are set / once we know your hours | Hadi 6 Dec |
+| with coverage from 2 hours | packages L34; pricing service-1_3 |
+| Travel is included at both: anywhere in the UK at £3,200, anywhere in the world at £4,200 / with travel included at both | pricing service-2_16, service-3_17 |
+| Coverage runs from 2 to 10 hours. A half day of 4 to 6 hours... A full day of 10 hours or more takes in sunrise and sunset across several places. | pricing brand-bio_0 |
+| If you need one, we can be your witness, with pleasure. | Hadi 6 Dec |
+| FAQ 07: come earlier than you think you need to; Westminster Bridge, Big Ben, Houses of Parliament quiet first thing, light extraordinary; St Dunstan genuinely crowded by midday in summer, 7:30am; Heath morning or golden-hour, 6am in autumn; Southbank Blackfriars west toward Waterloo stays quieter, autumn or winter; Shad Thames early morning | best-places guide (Greenwich, St Dunstan, Hampstead Heath, Southbank, Shad Thames sections); how-to guide ("We start early... At this hour, these iconic locations are quiet, the light is extraordinary") |
+| You want something true to both of you | Hadi 6 Dec |
+| They married the next day... You can read about their wedding on the blog. | story bank L429-445 ("the day before"); micro-wedding post |
 | What you receive / care after the day matches the care before it | SEO brief block 19 |
 | A private online gallery with unlimited downloads. | canonical L40 |
 | Make-up and transport: included in the most complete collection, with make-up artists I trust. | Hadi 5 Dec; current FAQ 05 ("make-up artists we trust") |
@@ -317,7 +351,7 @@ Note: "Just a couple more questions, answered." exists twice (jump list _34 and 
 | Every plan has two backups... | current FAQ 07 ("two solid backup options", sheltered spot, change locations) |
 | Light rain can suit London, with wet streets and umbrellas, so we often carry on. | current FAQ 07 ("a little rain can make for some truly memorable photos") |
 | Budget for the register office fees, what you wear, and anything you add | current block 20 ("wedding attire and a photographer"); gov.uk fees exist (amounts not stated) |
-| It depends on the shape of your day... | prep L35 (two shapes) |
+| It depends on the shape of your day. | prep L35 (two shapes) |
 | Guides | brief block 24; guide titles |
 | 30 guests | Hadi 5 Dec ("a guide not a rule, around 30 typical, more is fine") |
 | Close lines | 21 Sept; contact form fields on the page |
@@ -342,19 +376,23 @@ Note: "Just a couple more questions, answered." exists twice (jump list _34 and 
 | Online booking proposal + deposit | current page step 02 |
 | Questionnaire first after booking | decisions 2026-08-25 |
 | Videomakers alongside Hadi | decisions 2026-09-21 |
+| Coverage from 2 hours at £1,400 | packages L34; pricing service-1_3 (Hadi 6 Dec: "check the packages") |
+| Travel included at £3,200 (UK) and £4,200 (world) | pricing service-2_16, service-3_17; packages L114 |
+| 2 to 10 hours; half day 4 to 6; full day 10+ | pricing brand-bio_0 |
+| 100 edited full-resolution photographs with printing rights (London, UK); all at destination | pricing service-1_3, -2, -3 |
+| Proofs 2 to 3 days; final gallery within two weeks of selection; no partial delivery | decisions 2026-08-23 |
+| Hadi or team can be a witness | Hadi 6 Dec |
+| Reels and highlights an add-on, priced once hours are known | Hadi 6 Dec |
+| Crowds and best times at named places | Hadi's own words in the two guides (verbatim checked 6 Dec) |
+| St Dunstan in the East is not a licensed ceremony venue | best-places guide |
 
 ## FACTS NEEDED FROM HADI
+R1: hours, travel, hours per shape, photographs and delivery, witness, crowds and times, reels all answered 6 Dec and removed. Still open:
 | Fact | Blocks it blocks |
+| Leadenhall Market: crowds or best time, if he wants a line on it (none in his guides, so none on the page) | none (optional, block 12 / FAQ 07) |
 |---|---|
-| Hours included at £1,400 (canonical file L34 and the pricing page FAQ both say 2; confirm) | 20, FAQ 01 |
-| Is travel still included at £3,200 and £4,200 | 21 |
-| Typical hours per shape of day; is "6 to 10 hours average" true | 22 |
-| How many edited photographs; whether a preview is sent and when; final gallery time | 17 step 04, 19 (three pairs), FAQ 06 |
-| Can Hadi or his assistant be a witness | FAQ 03 |
-| Crowds and best time of day at Westminster, Southbank, Leadenhall Market, St Dunstan in the East (his words only) | 12, FAQ 07 |
-| Which collections include short reels and highlights | 19, FAQ 08 |
 | Josh and Catherine: venue and year (permission already given 5 Dec) | 15 |
-| Review #12 (Josh Braditch, a **surprise proposal** client): OK to move it from the proposal page to this page as "Josh B., US"? Two Joshes then appear on one page; if that reads oddly, pick another review | 6 |
+| Review #12 (Josh Braditch, a **surprise proposal** client; still open 6 Dec): OK to move it from the proposal page to this page as "Josh B., US"? Two Joshes then appear on one page; if that reads oddly, pick another review | 6 |
 | Review #3 (editor at a U.S. publication): reviewer's name, and was it an elopement, wedding or session | 9 |
 | Carolos & Athena and Tannaz & Chris also sit on the engagement page; confirm they stay here and the engagement rewrite takes others | 9 |
 | Old Marylebone Town Hall and Chelsea Old Town Hall: fine to name as the two couples know by name (soft check) | 12 |
@@ -363,29 +401,31 @@ Note: "Just a couple more questions, answered." exists twice (jump list _34 and 
 | Footer_13 href to `/elopement-photography-london` before any wording change (Jodie, links) | SITEWIDE footer |
 
 ## SELF-CHECK
-**copy_check** (`python3 tools/copy_check.py projects/photography/06-12-26/copy-elopement-v2.py`):
+**copy_check, Revision 1** (`python3 tools/copy_check.py projects/photography/06-12-26/copy-elopement-v2.py`, run 6 Dec after the revision):
 ```
 # copy_check: projects/photography/06-12-26/copy-elopement-v2.py
 
-Sentences 264, words 2384, average sentence 9 words, longest 25.
+Sentences 271, words 2534, average sentence 9 words, longest 25.
 
 ## PASS (blocking checks)
 
 ## Warnings
 - ALL-CAPS words: BLOCKED
 ```
-The only warning is the word BLOCKED in the placeholders, which goes when the facts land. No banned word kept; nothing to justify. "Documentary" is the exempt style word. "story" appears once ("part of your story", Hadi's own word); it is not on the banned list ("love story" and "telling your story" are).
+The only warning is the word BLOCKED in the three remaining placeholders. No banned word kept. "Documentary" is the exempt style word. "unique" from Hadi's answer was not used. "extraordinary" and "genuinely crowded" are Hadi's own guide words. copy_swap: 162 elements swapped, no unmatched prefix. Preview rebuilt with the `#hero-fit` override before `</head>`.
 
-**Fit check** (Chrome, puppeteer, every `.se-t` element of the original vs the preview, vertical and horizontal overflow, at 1440 and 390 wide): after fixes, desktop clean; mobile has one issue, the H1 (see hero note). The ticker in block 8 and the big H2 in block 5 run off-screen by design in the original too. The "01" step number overflow exists in the original.
+**Fit, Revision 1 (word count against old lengths; 20% flag rule):** one flag, block 5 line 3 "You want something true to both of you", 8w vs 6w old (+33%), in a list whose other lines are 8, 10 and 19 words. Everything else is at or under the old count except block 15 (+6%) and the block 19 Video line (+17%), both inside the rule. No browser overflow pass run this round.
+
+**Fit check, v2** (Chrome, puppeteer, every `.se-t` element of the original vs the preview, vertical and horizontal overflow, at 1440 and 390 wide): after fixes, desktop clean; mobile has one issue, the H1 (see hero note). The ticker in block 8 and the big H2 in block 5 run off-screen by design in the original too. The "01" step number overflow exists in the original.
 
 **Seven sweeps**: clarity (one idea per line, longest sentence 25 words, average 9); voice (first person, Refined Dreamer, short sentences allowed); so what (every block ends on what the couple gets or does); prove it (550+, WSJ, three reviews, a real wedding, gov.uk rules beside each claim); specificity (named town halls, streets, places, prices, days); emotion (Hadi's own lines carry it, no promised feelings); zero risk (date held only with proposal and deposit; nothing about calls).
 **Cross-out test**: H1 passes only partly (another documentary photographer could use it; the reason is the style word Hadi chose, and the sub-line plus blocks 13 and 15 carry what only he can claim: from-abroad planning, Josh and Catherine, the anticipation line). Block H2s with a detail only Hadi can claim: 3, 4, 15, 18.
 **Read aloud**: written to be said across a table. The gov.uk block is the driest; it stays plain on purpose.
-**Ledger items tested**: 2026-04-13 (no em dashes); 2026-04-09 ("no pressure", "free", compliment openers); 2026-05-13 (no inferred terms: every price and inclusion sourced, the rest BLOCKED); 2026-06-02 (emotional lead, credentials follow); 2026-06-04 (Refined Dreamer); 2026-06-08 (banned words as crutches); 2026-06-12 (no method taught: no pose/prompt sentences, scenes instead); 2026-08-08 (no negative clauses); 2026-08-23 (no partial delivery offered); 2026-08-24 (third-party text not used as skeleton: the withdrawn draft and competitor pages not reused); 2026-08-25 (questionnaire first); 2026-09-04 (no ground conditions: crowds and timings BLOCKED); 2026-09-21 (no pre-booking call); 2026-12-05 (H1 names the style; no "about them"); 2026-12-06 (no "magazine-style", no abstract audience line, locked audience line used).
+**Ledger items tested**: 2026-04-13 (no em dashes); 2026-04-09 ("no pressure", "free", compliment openers); 2026-05-13 (no inferred terms: every price, hour, inclusion and delivery time sourced to the pricing page, packages file, decisions or Hadi 6 Dec); 2026-06-02 (emotional lead, credentials follow); 2026-06-04 (Refined Dreamer); 2026-06-08 (banned words as crutches); 2026-06-12 (no method taught: no pose/prompt sentences, scenes instead); 2026-08-08 (no negative clauses); 2026-08-23 (no partial delivery offered; expedite not mentioned; proofs and two-week final stated); 2026-08-24 (third-party text not used as skeleton: the withdrawn draft and competitor pages not reused); 2026-08-25 (questionnaire first); 2026-09-04 (no ground conditions: R1 crowds and timings only in Hadi's own guide words; nothing for Leadenhall Market or Greenwich specifics); 2026-09-21 (no pre-booking call); 2026-12-05 (H1 names the style; no "about them"); 2026-12-06 (no "magazine-style", no abstract audience line, locked audience line used).
 **Not tested**: 2026-07-23 (enterprise register, not applicable); 2026-09-14 (holding a position, not applicable); 2026-10-20 (HTML email, not applicable).
 
 ## JODIE REVIEW NOTES (6 Dec)
 - Machine check re-run by Jodie: PASS (only warning is the word BLOCKED). 151 swap entries, none unmatched.
 - Layout: the four-line H1 overlapped the subhead at desktop and phone widths. Preview carries an override (`#hero-fit`): hero_2 at 76u desktop (was 102u) and 33u on phone (was 44u). When this ships, the same two values go into `css/elopement-photography-london.css` for `.sie-hero_2-text`.
 - The marquee heading (you-re-in-the-right-place_4) now reads "Thinking of eloping in London?"; the original was a long scrolling line. Short text in a scrolling element may look sparse; check on the preview.
-- Block 15 (Josh and Catherine) shows the BLOCKED venue/year marker mid-paragraph and a trailing "is on the blog" fragment; both resolve when the facts land.
+- Block 15 (Josh and Catherine) shows the BLOCKED venue/year marker mid-paragraph and a trailing "is on the blog" fragment; both resolve when the facts land. **R1: fixed, sentence now reads whole with or without the venue; link removed from this block.**
