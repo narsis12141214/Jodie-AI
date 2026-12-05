@@ -3,44 +3,54 @@
   "m": [
    {
     "src": "/img/intimate-image-of-couple-posing-for-london-elopement-photographer-2542-hadi-photography-vxvkmb-960.webp",
+    "cls": "bg-m",
     "area": 339076
    },
    {
     "src": "/img/london-elopement-photographer-image-of-couple-posing-for-hadi-photography-2620-mob-hgo8gt-960.webp",
-    "area": 295456
+    "cls": "",
+    "area": 295449
    },
    {
     "src": "/img/london-elopement-photographer-hadi-photography-0215-mob-vyr7bh-960.webp",
-    "area": 295456
+    "cls": "",
+    "area": 295449
    },
    {
     "src": "/img/london-elopement-photographer-hadi-photography-wuskvt-960.webp",
-    "area": 295456
+    "cls": "",
+    "area": 295449
    },
    {
     "src": "/img/london-elopement-photographer-hadi-photography-bigben-3227-z4axep-960.webp",
-    "area": 295456
+    "cls": "",
+    "area": 295449
    },
    {
     "src": "/img/london-elopement-photographer-image-of-couple-cuddling-hadi-photography-6320-ze5zfr-960.webp",
-    "area": 295456
+    "cls": "",
+    "area": 295449
    },
    {
     "src": "/img/hadi-photography-london-elopement-wedding-photographer-ray0ty.webp",
+    "cls": "",
     "area": 5718
    }
   ],
   "d": [
    {
     "src": "/img/intimate-image-of-couple-posing-for-london-elopement-photographer-2542-hadi-photography-vxvkmb-960.webp",
+    "cls": "bg-d",
     "area": 1296000
    },
    {
     "src": "/img/london-small-wedding-photographer-candid-momemnt-couple-wearing-black-wedding-attire-embra-dbceyf-960.webp",
+    "cls": "",
     "area": 1225440
    },
    {
     "src": "/img/hadi-photography-london-elopement-wedding-photographer-ray0ty.webp",
+    "cls": "",
     "area": 19700
    }
   ]
@@ -48,53 +58,65 @@
  "/about": {
   "m": [
    {
-    "src": "/img/couple-looking-into-their-eyes-kissing-eachother-during-their-wedding-photography-in-pergo-rltni1-960.webp",
-    "area": 103451
-   },
-   {
     "src": "/img/image-of-cute-couple-posing-for-london-wedding-photographer-7024-hadi-photography-xbszlx-960.webp",
+    "cls": "",
     "area": 88739
    },
    {
     "src": "/img/london-pre-wedding-photoshoot-at-horse-guard-westminster-0lqmpk-960.webp",
+    "cls": "",
     "area": 88739
    },
    {
-    "src": "/img/cute-photo-of-couple-wearing-pakestani-traditional-dress-0386-hadi-photography-tsakia-960.webp",
-    "area": 38433
-   },
-   {
-    "src": "/img/cute-photo-of-indian-couple-posing-for-london-wedding-photographer-at-st-dunstan-in-the-ea-tshayq-960.webp",
-    "area": 33650
+    "src": "/img/couple-looking-into-their-eyes-kissing-eachother-during-their-wedding-photography-in-pergo-rltni1-960.webp",
+    "cls": "",
+    "area": 51993
    },
    {
     "src": "/img/intimate-image-of-couple-cuddling-posing-for-london-elopement-photographer-in-westminster--vpyyav-960.webp",
+    "cls": "",
     "area": 28729
    },
    {
     "src": "/img/logo-500-alwyjy.webp",
+    "cls": "",
     "area": 5718
+   },
+   {
+    "src": "/img/cute-photo-of-couple-wearing-pakestani-traditional-dress-0386-hadi-photography-tsakia-960.webp",
+    "cls": "",
+    "area": 5280
+   },
+   {
+    "src": "/img/cute-photo-of-indian-couple-posing-for-london-wedding-photographer-at-st-dunstan-in-the-ea-tshayq-960.webp",
+    "cls": "",
+    "area": 4087
    }
   ],
   "d": [
    {
     "src": "/img/image-of-cute-couple-posing-for-london-wedding-photographer-7024-hadi-photography-xbszlx-960.webp",
-    "area": 627263
+    "cls": "",
+    "area": 296582
    },
    {
     "src": "/img/london-pre-wedding-photoshoot-at-horse-guard-westminster-0lqmpk-960.webp",
-    "area": 627263
+    "cls": "",
+    "area": 296582
    },
    {
     "src": "/img/cute-photo-of-indian-couple-posing-for-london-wedding-photographer-at-st-dunstan-in-the-ea-tshayq-960.webp",
-    "area": 85801
+    "cls": "",
+    "area": 65338
    },
    {
     "src": "/img/cute-photo-of-couple-wearing-pakestani-traditional-dress-0386-hadi-photography-tsakia-960.webp",
-    "area": 85084
+    "cls": "",
+    "area": 41148
    },
    {
     "src": "/img/logo-500-alwyjy.webp",
+    "cls": "",
     "area": 15360
    }
   ]
@@ -103,20 +125,24 @@
   "m": [
    {
     "src": "/img/hire-a-london-elopement-wedding-photographer-8066-hadi-photography-hpdzrq-960.webp",
+    "cls": "",
     "area": 173986
    },
    {
     "src": "/img/logo-500-alwyjy.webp",
+    "cls": "",
     "area": 5718
    }
   ],
   "d": [
    {
     "src": "/img/hire-a-london-elopement-wedding-photographer-8066-hadi-photography-hpdzrq-960.webp",
-    "area": 563532
+    "cls": "",
+    "area": 233590
    },
    {
     "src": "/img/logo-500-alwyjy.webp",
+    "cls": "",
     "area": 15360
    }
   ]
@@ -125,28 +151,34 @@
   "m": [
    {
     "src": "/img/cute-couple-posing-for-london-elopement-photographer-maf31z-960.webp",
+    "cls": "",
     "area": 71194
    },
    {
     "src": "/img/couple-posing-for-london-elopement-photographer-during-their-wedding-photography-in-front--bgdalt-960.webp",
+    "cls": "",
     "area": 71194
    },
    {
     "src": "/img/logo-500-alwyjy.webp",
+    "cls": "",
     "area": 5718
    }
   ],
   "d": [
    {
     "src": "/img/cute-couple-posing-for-london-elopement-photographer-maf31z-960.webp",
-    "area": 307671
+    "cls": "",
+    "area": 267582
    },
    {
     "src": "/img/couple-posing-for-london-elopement-photographer-during-their-wedding-photography-in-front--bgdalt-960.webp",
-    "area": 307671
+    "cls": "",
+    "area": 267582
    },
    {
     "src": "/img/logo-500-alwyjy.webp",
+    "cls": "",
     "area": 15360
    }
   ]
@@ -155,32 +187,39 @@
   "m": [
    {
     "src": "/img/a-bride-and-groom-taking-a-stroll-around-london-historical-site-of-westminster-and-bigben--axtf8k-960.webp",
+    "cls": "bg-m",
     "area": 339076
    },
    {
     "src": "/img/hadi6228-bc68xc-960.webp",
+    "cls": "bg-m",
     "area": 250902
    },
    {
     "src": "/img/logo-500-alwyjy.webp",
+    "cls": "",
     "area": 5718
    }
   ],
   "d": [
    {
     "src": "/img/a-candid-moment-shared-between-a-romantic-couple-during-london-outdoor-couple-photoshoot-zex0pc-960.webp",
-    "area": 1332000
+    "cls": "",
+    "area": 1296000
    },
    {
     "src": "/img/a-bride-and-groom-taking-a-stroll-around-london-historical-site-of-westminster-and-bigben--axtf8k-960.webp",
+    "cls": "bg-d",
     "area": 1296000
    },
    {
     "src": "/img/hadi6228-bc68xc-960.webp",
-    "area": 1185120
+    "cls": "bg-d",
+    "area": 1150560
    },
    {
     "src": "/img/logo-500-alwyjy.webp",
+    "cls": "",
     "area": 15360
    }
   ]
@@ -189,36 +228,44 @@
   "m": [
    {
     "src": "/img/intimate-moment-of-couple-posing-for-london-elopement-photographer-hadi-photography-1grh8k-960.webp",
-    "area": 175444
+    "cls": "",
+    "area": 116963
    },
    {
     "src": "/img/outdoor-urban-engagement-photography-with-view-of-london-iconic-landmarks-and-st-paul-s-in-k83a3s-960.webp",
-    "area": 173059
+    "cls": "",
+    "area": 115373
    },
    {
     "src": "/img/fitzgerald-frame-white-h49rug.svg",
+    "cls": "",
     "area": 10463
    },
    {
     "src": "/img/logo-500-alwyjy.webp",
+    "cls": "",
     "area": 5718
    }
   ],
   "d": [
    {
     "src": "/img/intimate-moment-of-couple-posing-for-london-elopement-photographer-hadi-photography-1grh8k-960.webp",
-    "area": 581292
+    "cls": "",
+    "area": 577677
    },
    {
     "src": "/img/outdoor-urban-engagement-photography-with-view-of-london-iconic-landmarks-and-st-paul-s-in-k83a3s-960.webp",
-    "area": 576468
+    "cls": "",
+    "area": 572883
    },
    {
     "src": "/img/logo-500-alwyjy.webp",
+    "cls": "",
     "area": 15360
    },
    {
     "src": "/img/fitzgerald-frame-white-h49rug.svg",
+    "cls": "",
     "area": 9768
    }
   ]
@@ -227,28 +274,34 @@
   "m": [
    {
     "src": "/img/london-couple-photography-indian-bride-and-groom-wearing-black-attire-posing-in-front-of-s-5o2ktn-960.webp",
+    "cls": "bg-m",
     "area": 339076
    },
    {
     "src": "/img/outdoor-engagement-photography-in-london-hidden-gems-ijlbxt-960.webp",
+    "cls": "",
     "area": 184595
    },
    {
     "src": "/img/logo-500-alwyjy.webp",
+    "cls": "",
     "area": 5718
    }
   ],
   "d": [
    {
     "src": "/img/london-couple-photography-indian-bride-and-groom-wearing-black-attire-posing-in-front-of-s-5o2ktn-960.webp",
+    "cls": "bg-d",
     "area": 1296000
    },
    {
     "src": "/img/outdoor-engagement-photography-in-london-hidden-gems-ijlbxt-960.webp",
-    "area": 588960
+    "cls": "",
+    "area": 575280
    },
    {
     "src": "/img/logo-500-alwyjy.webp",
+    "cls": "",
     "area": 15360
    }
   ]
@@ -257,36 +310,44 @@
   "m": [
    {
     "src": "/img/portrait-fashion-photography-in-london-5083-bydqsi-960.webp",
-    "area": 175444
+    "cls": "",
+    "area": 116963
    },
    {
     "src": "/img/editorial-fashion-photography-london-6-zbmqvr-960.webp",
-    "area": 173059
+    "cls": "",
+    "area": 115373
    },
    {
     "src": "/img/fitzgerald-frame-white-h49rug.svg",
+    "cls": "",
     "area": 10463
    },
    {
     "src": "/img/logo-500-alwyjy.webp",
+    "cls": "",
     "area": 5718
    }
   ],
   "d": [
    {
-    "src": "/img/portrait-fashion-photography-in-london-5083-bydqsi-960.webp",
-    "area": 695526
+    "src": "/img/editorial-fashion-photography-london-6-zbmqvr-960.webp",
+    "cls": "",
+    "area": 621639
    },
    {
-    "src": "/img/editorial-fashion-photography-london-6-zbmqvr-960.webp",
-    "area": 624507
+    "src": "/img/portrait-fashion-photography-in-london-5083-bydqsi-960.webp",
+    "cls": "",
+    "area": 578400
    },
    {
     "src": "/img/logo-500-alwyjy.webp",
+    "cls": "",
     "area": 15360
    },
    {
     "src": "/img/fitzgerald-frame-white-h49rug.svg",
+    "cls": "",
     "area": 9768
    }
   ]
@@ -295,36 +356,44 @@
   "m": [
    {
     "src": "/img/surprise-proposal-at-durdle-door-dorset-3378-kydwnj-960.webp",
+    "cls": "bg-m",
     "area": 339076
    },
    {
     "src": "/img/surprise-proposal-photography-at-pergola-hills-garden-hampstead-heath-0678-ifilf9-960.webp",
+    "cls": "",
     "area": 184595
    },
    {
     "src": "/img/a-beautiful-lady-wearing-traditional-wedding-dress-standing-with-her-partner-on-one-knee-p-svvz32-960.webp",
+    "cls": "",
     "area": 184595
    },
    {
     "src": "/img/logo-500-alwyjy.webp",
+    "cls": "",
     "area": 5718
    }
   ],
   "d": [
    {
-    "src": "/img/surprise-proposal-photography-at-pergola-hills-garden-hampstead-heath-0678-ifilf9-960.webp",
-    "area": 1380960
-   },
-   {
-    "src": "/img/a-beautiful-lady-wearing-traditional-wedding-dress-standing-with-her-partner-on-one-knee-p-svvz32-960.webp",
-    "area": 1380960
-   },
-   {
     "src": "/img/surprise-proposal-at-durdle-door-dorset-3378-kydwnj-960.webp",
+    "cls": "bg-d",
     "area": 1296000
    },
    {
+    "src": "/img/surprise-proposal-photography-at-pergola-hills-garden-hampstead-heath-0678-ifilf9-960.webp",
+    "cls": "",
+    "area": 1152000
+   },
+   {
+    "src": "/img/a-beautiful-lady-wearing-traditional-wedding-dress-standing-with-her-partner-on-one-knee-p-svvz32-960.webp",
+    "cls": "",
+    "area": 1152000
+   },
+   {
     "src": "/img/logo-500-alwyjy.webp",
+    "cls": "",
     "area": 15360
    }
   ]
@@ -333,28 +402,34 @@
   "m": [
    {
     "src": "/wp-content/uploads/2026/03/london-wedding-photographer-st-dunstan-in-the-east-intimate-portrait.webp",
+    "cls": "",
     "area": 177166
    },
    {
     "src": "/img/logo-500-alwyjy.webp",
+    "cls": "",
     "area": 5718
    },
    {
     "src": "/img/fp-mark-frame-rndyil.svg",
+    "cls": "",
     "area": 5409
    }
   ],
   "d": [
    {
     "src": "/wp-content/uploads/2026/03/london-wedding-photographer-st-dunstan-in-the-east-intimate-portrait.webp",
+    "cls": "",
     "area": 471240
    },
    {
     "src": "/img/logo-500-alwyjy.webp",
+    "cls": "",
     "area": 15360
    },
    {
     "src": "/img/fp-mark-frame-rndyil.svg",
+    "cls": "",
     "area": 14062
    }
   ]
