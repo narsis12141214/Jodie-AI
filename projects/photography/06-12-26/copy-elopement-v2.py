@@ -1,7 +1,8 @@
 # Copy module v2 for /elopement-photography-london. Copywriter agent, 6 Dec 2026.
 # Format: (old text prefix, new html). Deck: 06-12-26/copy-deck-elopement-page.md (trace keys there).
-# Lines containing [BLOCKED: ...] wait on a fact from Hadi. Preview only; nothing here is live.
-# REVISION 1 (6 Dec): Hadi's answers applied (prep-elopement-page-v2.md, "Hadi's answers (6 Dec)"). Three BLOCKED markers remain: Josh and Catherine's venue and year, two review names.
+# Preview only; nothing here is live.
+# REVISION 1 (6 Dec): Hadi's answers applied (prep-elopement-page-v2.md, "Hadi's answers (6 Dec)").
+# REVISION 2 (6 Dec): Josh and Catherine's vows at the Old Royal Naval College in Greenwich Park (no year); "Josh B., US" kept; review #3 attributed as the review does; values label "Your choice". No placeholders remain.
 NEW = [
 # SITEWIDE: menu tagline (both menu views)
 ("Intentional, artful wedding & elopement photography in London, Dubai", "Wedding, elopement and couples photography in London, across the UK and abroad. Your love, photographed in a documentary style."),
@@ -41,7 +42,7 @@ NEW = [
 # Block 15: the real wedding (section 3 of the page in DOM order)
 ("In the heart of London’s elegance", "Josh and Catherine came back to London"),
 ("Your love story will be captured and preserved", "“London had a special place in their heart. It was where they met.”"),
-("Your elopement day is more than just an event", "Josh came to London to work and met Catherine here. They moved to the US together, then chose London for their wedding, because it was where they met. The day before, their photographer cancelled. Catherine was on the phone to my assistant in tears while I was photographing a surprise proposal. That evening we met in a café in central London, and the couple I was booked with kindly moved their session. They married the next day [BLOCKED: venue and year], and everything went to plan. They were down-to-earth, and one of the best couples I have photographed. You can read about their wedding on the blog."),
+("Your elopement day is more than just an event", "Josh came to London to work and met Catherine here. They moved to the US together, then chose London for their wedding, because it was where they met. The day before, their photographer cancelled. Catherine was on the phone to my assistant in tears while I was photographing a surprise proposal. That evening we met in a café in central London, and the couple I was booked with kindly moved their session. The next day they exchanged vows at the Old Royal Naval College in Greenwich Park, and everything went to plan. They were down-to-earth, and one of the best couples I have photographed. You can read about their wedding on the blog."),
 
 # Block 5: is this for you
 ("LOVE in Every Frame, ART in Every Moment", "Thinking of eloping in London?"),
@@ -56,7 +57,7 @@ NEW = [
 ("Hadi is not only a great photographer", "From a client who booked from the US"),
 ("he specialises in capturing raw and real moments", "“Guiding and reassuring me every step of the way.”"),
 ("Hadi is known for his storytelling approach", "“Being from the USA, it took faith and trust to hire a random person from another country. Hadi and his entire team made this such a wonderful experience, guiding and reassuring me every step of the way.”"),
-("— DArshan & Akshata", "Josh B., US [BLOCKED]"),
+("— DArshan & Akshata", "Josh B., US"),
 
 # Block 7: mid-page action
 ("Capturing your Timeless Love in the City of Dreams", "Tell me your date and where you would like to marry"),
@@ -77,7 +78,7 @@ NEW = [
 ("“We had a lot of fun on our wedding day", "“Hadi was great in guiding us and helping us relax - we totally forgot that he was taking pictures and enjoyed each other.”"),
 ("— Carolos & Athena", "Carolos & Athena"),
 ("“Hadi made the whole experience incredibly easy and fun", "“I always felt like I was in expert hands, and I'm an editor at a major U.S. publication who's been working with photo editors and photographers for many years.”"),
-("— Klaudia & Ivan", "[BLOCKED: reviewer name, review #3]"),
+("— Klaudia & Ivan", "A client, editor at a major U.S. publication"),
 ("“We truly couldn't have dreamed of a better experience", "“His energy on our wedding day was instrumental in ensuring ourselves and our guests had a wonderful day.”"),
 ("— Tannaz & Chris", "Tannaz & Chris"),
 
@@ -106,7 +107,7 @@ NEW = [
 
 # Block 16: what Hadi takes care of
 ("WHAT WE STAND FOR", "What I take care of"),
-("True to self", "Chosen with you"),
+("True to self", "Your choice"),
 ("Authenticity", "Locations"),
 ("Walk in your shoes", "Requested for you"),
 ("Empathy", "Permits"),

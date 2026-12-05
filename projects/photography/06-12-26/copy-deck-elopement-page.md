@@ -2,7 +2,7 @@
 
 Copywriter agent, Workflow A + B. 6 Dec 2026. Draft for Hadi's review on the rendered preview. Nothing in `27-11-26/rebuild/` or on the live site was changed.
 Module: `06-12-26/copy-elopement-v2.py`. Preview: http://127.0.0.1:8765/elopement-v2.html (copy at `06-12-26/preview/elopement-v2.html`).
-Every block whose fact is missing carries a visible `[BLOCKED: fact]` placeholder. **Revision 1 (6 Dec) applied: see the REVISION 1 section below; three BLOCKED markers remain (Josh and Catherine's venue and year; two review names).** The withdrawn 5 Dec draft (`05-12-26/copy-elopement.py`) was read only for format; no line of it is reused (checked: "your questions", "In their words", "Ready to plan your London elopement?", "A few lines are plenty" avoided on purpose).
+Every block whose fact is missing carries a visible `[BLOCKED: fact]` placeholder. **Revision 1 (6 Dec) applied: see the REVISION 1 section below. Revision 2 (6 Dec) applied: see REVISION 2; no BLOCKED markers remain.** The withdrawn 5 Dec draft (`05-12-26/copy-elopement.py`) was read only for format; no line of it is reused (checked: "your questions", "In their words", "Ready to plan your London elopement?", "A few lines are plenty" avoided on purpose).
 
 ## Gate status (playbook section 1)
 | Gate | Status |
@@ -38,7 +38,23 @@ Source: Hadi on the v2 preview, "yes, this is so much better, honestly. I need a
 | 11 | 12, where in London | BLOCKED removed; "a garden rather than a licensed venue" (St Dunstan) and "Wherever we go, we come earlier than you think you need to." Leadenhall stays as a named place with no condition attached | best-places guide (St Dunstan "not a licensed ceremony venue"; Greenwich section "the same as it is everywhere in London: come earlier than you think you need to") |
 | 12 | 15, Josh and Catherine | Venue marker moved into a sentence that reads whole either way: "They married the next day [BLOCKED: venue and year], and everything went to plan." Trailing link fragment replaced with "You can read about their wedding on the blog." (link removed: it rendered dark-on-dark; block 24 carries the micro-wedding link) | story bank L429-445; Jodie review note 6 Dec |
 
-BLOCKED remaining: 3 (block 15 venue and year; block 6 "Josh B., US"; block 9 review #3 name).
+BLOCKED remaining after R1: 3 (block 15 venue and year; block 6 "Josh B., US"; block 9 review #3 name).
+
+## REVISION 2 (6 Dec)
+Source: Hadi's answers at the end of `05-12-26/prep-elopement-page-v2.md` ("Josh and Catherine (Hadi, 6 Dec)", "Reviews (Hadi, 6 Dec)") plus the dispatch (values label collision). Binding. Nothing else changed.
+
+**Read receipt for this round:** as the main READ RECEIPT and the R1 re-read list, unchanged, plus `shared/copywriter.md` (all, re-read) and prep doc L287-302 (Hadi's answers, final two bullets: "they exchanged vows at the Old Royal Naval College in Greenwich Park. Year not given: write the sentence without a year.").
+
+| # | Block (element) | Change | Source |
+|---|---|---|---|
+| 1 | 15, your-love-story-authentically_2 | "They married the next day [BLOCKED: venue and year]" → "The next day they exchanged vows at the Old Royal Naval College in Greenwich Park, and everything went to plan." No year | Hadi 6 Dec (prep doc, final bullets) |
+| 2 | 6, elopement-experience-reviews_3 | "Josh B., US [BLOCKED]" → "Josh B., US" | Hadi 6 Dec: review #12 stays, two Joshes fine |
+| 3 | 9, elopement-photography-reviews_first-review-2_2 | "[BLOCKED: reviewer name, review #3]" → "A client, editor at a major U.S. publication" (the review's own words; no invented name) | Hadi 6 Dec; review #3, story bank L308 |
+| 4 | 16, what-we-stand-for_1 | "Chosen with you" → "Your choice" (two short words; collided with LOCATIONS at desktop width; meaning kept: the places are the couple's to choose) | dispatch 6 Dec; original label length "True to self" |
+
+Geography note for Hadi (not changed, his words kept): the Old Royal Naval College sits beside Greenwich Park rather than inside it. If he prefers, "at the Old Royal Naval College in Greenwich" is a drop-in.
+
+BLOCKED remaining: 0.
 
 ## READ RECEIPT
 | File | Lines read | One line quoted |
@@ -133,7 +149,7 @@ Each row is one swapped element (prefix order of the module). Old and new word c
 | your-memories-deserve-to-be-more-than-ordinary_3 | h3 | 23 | The location is part of your story. The main focus is on you. | 13 |
 | your-love-story-authentically_0 | h2 | 6 | Josh and Catherine came back to London | 7 |
 | your-love-story-authentically_1 | h3 | 14 | “London had a special place in their heart. It was where they met.” | 13 |
-| your-love-story-authentically_2 | p | 101 | Josh came to London to work and met Catherine here. They moved to the US together, then chose London for their wedding, because it was where they met. The day before, their photographer cancelled. Catherine was on the phone to my assistant in tears while I was photographing a surprise proposal. That evening we met in a café in central London, and the couple I was booked with kindly moved their session. They married the next day [BLOCKED: venue and year], and everything went to plan. They were down-to-earth, and one of the best couples I have photographed. You can read about their wedding on the blog. | 107 |
+| your-love-story-authentically_2 | p | 101 | Josh came to London to work and met Catherine here. They moved to the US together, then chose London for their wedding, because it was where they met. The day before, their photographer cancelled. Catherine was on the phone to my assistant in tears while I was photographing a surprise proposal. That evening we met in a café in central London, and the couple I was booked with kindly moved their session. The next day they exchanged vows at the Old Royal Naval College in Greenwich Park, and everything went to plan. They were down-to-earth, and one of the best couples I have photographed. You can read about their wedding on the blog. | 113 |
 | you-re-in-the-right-place_4 | h2 | 8 | Thinking of eloping in London? | 5 |
 | you-re-in-the-right-place_5 | h2 | 4 | It could be right if: | 5 |
 | you-re-in-the-right-place_6 | h3 | 10 | You live abroad, and London is the city you love | 10 |
@@ -144,7 +160,7 @@ Each row is one swapped element (prefix order of the module). Old and new word c
 | elopement-experience-reviews_0 | p | 9 | From a client who booked from the US | 8 |
 | elopement-experience-reviews_1 | h2 | 8 | “Guiding and reassuring me every step of the way.” | 9 |
 | elopement-experience-reviews_2 | p | 37 | “Being from the USA, it took faith and trust to hire a random person from another country. Hadi and his entire team made this such a wonderful experience, guiding and reassuring me every step of the way.” | 37 |
-| elopement-experience-reviews_3 | p | 4 | Josh B., US [BLOCKED] | 4 |
+| elopement-experience-reviews_3 | p | 4 | Josh B., US | 3 |
 | capturing-your-timeless-love-in-london_0 | h2 | 10 | Tell me your date and where you would like to marry | 11 |
 | capturing-your-timeless-love-in-london_1 | p | 14 | I'll reply with what is possible, what it costs, and how to hold the date. | 15 |
 | capturing-your-timeless-love-in-london_2 | p | 2 | Check dates | 2 |
@@ -159,7 +175,7 @@ Each row is one swapped element (prefix order of the module). Old and new word c
 | elopement-photography-reviews_first-review_0 | h3 | 33 | “Hadi was great in guiding us and helping us relax - we totally forgot that he was taking pictures and enjoyed each other.” | 23 |
 | elopement-photography-reviews_first-review_2 | p | 6 | Carolos & Athena | 3 |
 | elopement-photography-reviews_first-review-2_0 | h3 | 31 | “I always felt like I was in expert hands, and I'm an editor at a major U.S. publication who's been working with photo editors and photographers for many years.” | 29 |
-| elopement-photography-reviews_first-review-2_2 | p | 6 | [BLOCKED: reviewer name, review #3] | 5 |
+| elopement-photography-reviews_first-review-2_2 | p | 6 | A client, editor at a major U.S. publication | 8 |
 | elopement-photography-reviews_first-review-1_0 | h3 | 28 | “His energy on our wedding day was instrumental in ensuring ourselves and our guests had a wonderful day.” | 18 |
 | elopement-photography-reviews_first-review-1_2 | p | 6 | Tannaz & Chris | 3 |
 | hadi-elopement-experience_4 | p | 4 | Step by step | 3 |
@@ -176,7 +192,7 @@ Each row is one swapped element (prefix order of the module). Old and new word c
 | our-approach (item) | h3 | 6 | Elopements elsewhere in the UK | 5 |
 | our-approach (item) | p | 140 | London is home, and I also work as an elopement photographer across the UK. The South Coast of England and Durdle Door, the Lake District, the Isle of Skye. The planning is the same wherever you go: places researched, vendors suggested, local rules checked. UK elopements start at £3,200. See UK and destination elopement prices . | 56 |
 | what-we-stand-for_0 | h2 | 4 | What I take care of | 5 |
-| what-we-stand-for_1 | p | 3 | Chosen with you | 3 |
+| what-we-stand-for_1 | p | 3 | Your choice | 2 |
 | what-we-stand-for_2 | h3 | 1 | Locations | 1 |
 | what-we-stand-for_3 | p | 4 | Requested for you | 3 |
 | what-we-stand-for_4 | h3 | 1 | Permits | 1 |
@@ -344,6 +360,10 @@ Note: "Just a couple more questions, answered." exists twice (jump list _34 and 
 | FAQ 07: come earlier than you think you need to; Westminster Bridge, Big Ben, Houses of Parliament quiet first thing, light extraordinary; St Dunstan genuinely crowded by midday in summer, 7:30am; Heath morning or golden-hour, 6am in autumn; Southbank Blackfriars west toward Waterloo stays quieter, autumn or winter; Shad Thames early morning | best-places guide (Greenwich, St Dunstan, Hampstead Heath, Southbank, Shad Thames sections); how-to guide ("We start early... At this hour, these iconic locations are quiet, the light is extraordinary") |
 | You want something true to both of you | Hadi 6 Dec |
 | They married the next day... You can read about their wedding on the blog. | story bank L429-445 ("the day before"); micro-wedding post |
+| R2: The next day they exchanged vows at the Old Royal Naval College in Greenwich Park... | Hadi 6 Dec, prep doc final bullets (no year given) |
+| R2: Josh B., US | Review #12 attribution, proposal page review-on-image_0-3; Hadi 6 Dec keeps it |
+| R2: A client, editor at a major U.S. publication | Review #3 own words, story bank L308; Hadi 6 Dec, no name |
+| R2: Your choice | Block 16 locations label; dispatch 6 Dec (collision fix) |
 | What you receive / care after the day matches the care before it | SEO brief block 19 |
 | A private online gallery with unlimited downloads. | canonical L40 |
 | Make-up and transport: included in the most complete collection, with make-up artists I trust. | Hadi 5 Dec; current FAQ 05 ("make-up artists we trust") |
@@ -386,14 +406,16 @@ Note: "Just a couple more questions, answered." exists twice (jump list _34 and 
 | Crowds and best times at named places | Hadi's own words in the two guides (verbatim checked 6 Dec) |
 | St Dunstan in the East is not a licensed ceremony venue | best-places guide |
 
+| Josh and Catherine exchanged vows at the Old Royal Naval College in Greenwich Park (year not stated) | Hadi 6 Dec, prep doc |
+| Review #12 stays on this page as "Josh B., US" | Hadi 6 Dec |
+| Review #3 attributed without a name, in its own words | Hadi 6 Dec |
+
 ## FACTS NEEDED FROM HADI
-R1: hours, travel, hours per shape, photographs and delivery, witness, crowds and times, reels all answered 6 Dec and removed. Still open:
+R2: Josh and Catherine, review #12 and review #3 attribution answered 6 Dec and removed. R1: hours, travel, hours per shape, photographs and delivery, witness, crowds and times, reels all answered 6 Dec and removed. Still open:
 | Fact | Blocks it blocks |
 | Leadenhall Market: crowds or best time, if he wants a line on it (none in his guides, so none on the page) | none (optional, block 12 / FAQ 07) |
 |---|---|
-| Josh and Catherine: venue and year (permission already given 5 Dec) | 15 |
-| Review #12 (Josh Braditch, a **surprise proposal** client; still open 6 Dec): OK to move it from the proposal page to this page as "Josh B., US"? Two Joshes then appear on one page; if that reads oddly, pick another review | 6 |
-| Review #3 (editor at a U.S. publication): reviewer's name, and was it an elopement, wedding or session | 9 |
+| Review #3: was it an elopement, wedding or session (optional; name not needed, R2) | none |
 | Carolos & Athena and Tannaz & Chris also sit on the engagement page; confirm they stay here and the engagement rewrite takes others | 9 |
 | Old Marylebone Town Hall and Chelsea Old Town Hall: fine to name as the two couples know by name (soft check) | 12 |
 | The how-to-elope guide covers both routes from abroad (I link it as "has more", not as a promise) | 13 |
@@ -401,6 +423,18 @@ R1: hours, travel, hours per shape, photographs and delivery, witness, crowds an
 | Footer_13 href to `/elopement-photography-london` before any wording change (Jodie, links) | SITEWIDE footer |
 
 ## SELF-CHECK
+**copy_check, Revision 2** (`python3 tools/copy_check.py projects/photography/06-12-26/copy-elopement-v2.py`, run 6 Dec after the revision):
+```
+# copy_check: projects/photography/06-12-26/copy-elopement-v2.py
+
+Sentences 272, words 2541, average sentence 9 words, longest 25.
+
+## PASS (blocking checks)
+
+## Warnings
+```
+PASS, no warnings. `grep -c BLOCKED projects/photography/06-12-26/preview/elopement-v2.html` returns 0. copy_swap: 162 elements swapped. Preview rebuilt with the `#hero-fit` override before `</head>` and copied to the scratchpad server. No em dashes, no exclamation marks, British spelling ("U.S." kept as the review writes it). Fit: "Your choice" is 11 characters against 15; block 15 now 113 words vs old 101 (+12%, inside the rule); review #3 attribution 8 words against 6 old (+33%, a single attribution line; flag for the preview check). Ledger items tested this round: 2026-04-13, 2026-05-13 (no invented name, year or venue), 2026-09-04 (no ground condition added at the Naval College), 2026-12-06. Nothing in `27-11-26/rebuild/` changed.
+
 **copy_check, Revision 1** (`python3 tools/copy_check.py projects/photography/06-12-26/copy-elopement-v2.py`, run 6 Dec after the revision):
 ```
 # copy_check: projects/photography/06-12-26/copy-elopement-v2.py
