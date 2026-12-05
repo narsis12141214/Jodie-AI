@@ -92,3 +92,4 @@ Read receipt; register; VoC file; H1 test; SEO fields; blocks with ids, old and 
 - 2026-10-20: client emails ship as HTML with a copy button, never raw markdown.
 - 2026-12-05: the H1 names the photography style; "documentary" is the style word; "photographs to be about them" means nothing to a couple; no drafting without keyword, cannibalisation, intent and competitor work.
 - 2026-12-06: no "magazine-style"; no "for couples who think differently" or any abstract audience line; audience named plainly (modern couples travelling in from abroad; professional couples); Maddie's samples teach pattern, not words.
+- 2026-12-06: "documentary" never reads as left alone or unguided. It means not staged, not fake or awkward poses; Hadi helps throughout and helps couples look good. Convey the help in every style line; keep the method (prompts) off the page.
