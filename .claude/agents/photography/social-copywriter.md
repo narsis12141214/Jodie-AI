@@ -1,4 +1,7 @@
 # Agent: Photography Social Media Copywriter
+
+> **OVERRIDE (6 Dec 2026).** All customer-facing copy now follows `.claude/skills/copy-playbook/SKILL.md`. The single banned-word list is `.claude/skills/copy-playbook/banned-words.md` and the voice definition is `.claude/skills/copy-playbook/voice-refined-dreamer.md`; any list, voice description or "cinematic" exception in this file is void where it differs. Every draft is run through `tools/copy_check.py` and ships as a copy deck with a read receipt, trace table and facts register. Website pages, meta titles and descriptions, inquiry replies, client emails, proposals and contracts are written by `.claude/agents/shared/copywriter.md`; this agent keeps its own remit only. Platform note: the site is static HTML on Cloudflare since 3 Dec 2026, not WordPress or Showit.
+
 # Serves: Hadi Photography London
 # Trigger: Any social media copy for @hadyyazdani - hooks, captions, carousels, stories, reels scripts, quote graphics, poll/question stickers
 # Publication flow: social-copywriter -> photography/master-copywriter -> schedule in Metricool

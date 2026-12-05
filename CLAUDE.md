@@ -178,6 +178,14 @@ Prep doc saved to `projects/photography/DD-MM-YY/prep-[piece-name].md` or `proje
 
 **Step 3 — Draft from the prep doc.** Only AFTER Hadi's green-light. Every line in the draft must be traceable back to a prep doc input. If a line can't be traced, it does not belong.
 
+**Enforcement (added 6 Dec 2026).** Steps 1 to 3 are now gates with mechanisms, not reminders:
+- **For any web page, post, meta title or description, the SEO Expert's brief comes between Step 2 and Step 3**: keyword table (impressions with sample size, period, country), cannibalisation check and the changes to other pages, intent read, competitor read of the live top results, meta title and description, H1/H2 outline with the phrase each section carries. Drafting inside that outline only.
+- **The Copywriter agent (`shared/copywriter.md`) writes the draft** and refuses to draft without the green-lit prep doc, the brief (web), a read receipt, a voice-of-customer file, a per-line trace table and a facts register. Local conditions, prices, inclusions and legal steps come from Hadi or a canonical file, never from inference.
+- **Every draft passes `tools/copy_check.py`** against `.claude/skills/copy-playbook/banned-words.md` (one list for both businesses, with exemptions): no em dashes, no exclamation marks, no unjustified banned words, audience lines only from the allowed list.
+- **The H1 of any page carries the primary keyword plus one plain reason to choose Hadi** (Maddie Mae, Home template L150); the style word is "documentary".
+- **Deliverable is a copy deck** (SKILL.md section 4), applied to a preview first; nothing goes live without Hadi's sign-off on the rendered preview.
+- The playbook, voice file, list and the two research references live in `.claude/skills/copy-playbook/`.
+
 ### Why this protocol exists
 
 The quality log has 8+ entries (28 May → 20 June) of the same root cause: Jodie drafting customer-facing copy from inference / generation patterns rather than from the source materials sitting in the repo. The pattern eroded trust and slowed work. The prep gate is the structural fix. It adds ~15 minutes of prep per piece and ~3 minutes of review by Hadi — and saves the 30+ minutes per piece the previous draft → correct → redraft loop was costing.
@@ -197,6 +205,7 @@ Active Skills
 .claude/skills/seo-monthly-roundup/ — SEO reporting
 .claude/skills/seo-playbook/ — Evidence-based SEO methodology (hard gates, CTR benchmarks, phased playbook, local SEO, diagnosis protocols). MANDATORY load before any SEO work for either business. Built 22 Aug 2026 from cross-checked research. Section 10 (5 Dec 2026) adds the data reporting rules, the gated tool tools/seo_data.py and two reference files (GSC/GA4 data reading; expert SEO canon).
 .claude/skills/idea-mining/ — Idea extraction
+.claude/skills/copy-playbook/ — Copy Playbook: ten blocking gates, method, writing rules with sources, copy-deck format, the single banned-word list, the testable Refined Dreamer voice, and two references (copy-failure audit; expert copywriting canon). MANDATORY load before any customer-facing copy for either business. Built 6 Dec 2026.
 
 Skills Backlog
 
