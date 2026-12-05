@@ -43,6 +43,7 @@ ANOMALIES = [  # Google Search Console data anomalies page (support.google.com/w
     (dt.date(2025, 5, 13), dt.date(2026, 4, 27), "impressions, CTR and position mis-logged by Google (clicks unaffected)"),
     (dt.date(2025, 9, 10), dt.date(2025, 9, 20), "num=100 removal: deep-page bot impressions vanished, positions 'improved' with no ranking change"),
     (dt.date(2026, 5, 7), dt.date(2026, 5, 7), "FAQ rich results withdrawn, FAQ impressions drop from here"),
+    (dt.date(2026, 11, 9), dt.date(2026, 11, 11), "Generative AI in Search impressions under-logged (Google logging error, listed 6 Dec 2026 check); AI-feature impressions count in web totals, so treat these three days' impressions as possibly low"),
 ]
 
 def anomaly_note(start, end):
