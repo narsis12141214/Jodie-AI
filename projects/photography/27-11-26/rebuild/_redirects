@@ -30,3 +30,9 @@
 /cart /contact 302
 /checkout /contact 302
 /my-account /contact 302
+
+# old WordPress / Rank Math sitemaps
+/sitemap_index.xml /sitemap.xml 301
+/video-sitemap.xml /sitemap.xml 301
+/post-sitemap.xml /sitemap.xml 301
+/page-sitemap.xml /sitemap.xml 301
