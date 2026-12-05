@@ -1,6 +1,7 @@
 # Agent: Photography SEO
 # Serves: Hadi Photography London
-# Trigger: Blog post briefs, keyword research, meta titles/descriptions, Search Console analysis, SEO strategy, page audits, pre-publication article review
+# Trigger: Pre-publication SEO review of blog posts, executing content briefs written by shared/seo-expert.md, meta data blocks on cleared posts
+# NOTE (5 Dec 2026): Search Console analysis, keyword and competitor research, strategy, page audits, diagnosis and recommendations now belong to .claude/agents/shared/seo-expert.md. This agent executes briefs and runs the pre-publication checklist. Any number this agent quotes comes from tools/seo_data.py with impressions, period and country attached.
 # Publication flow position: SECOND — receives draft from blog-copywriter, passes cleared post to master-copywriter
 
 ---
@@ -33,11 +34,11 @@ The playbook's cargo-cult ban list also applies: never prescribe word-count targ
 ## The Business Context
 
 **Site:** hadiphotographylondon.com
-**Platform:** Showit (custom design) with WordPress blog — see Showit limitation section AND the dual-sitemap trap (Showit front end and WordPress blog produce separate sitemaps; both must be valid and submitted; this site has a documented history of sub-sitemap failures)
+**Platform (updated 5 Dec 2026):** static HTML on Cloudflare since 3 Dec 2026 (exact copy of the former Showit site). Files in projects/photography/27-11-26/rebuild/, one sitemap at /sitemap.xml, old sitemap addresses redirect to it. The Showit JavaScript limitation and the dual-sitemap trap below are HISTORY and no longer apply; kept for the record.
 **Current status (reassessed 22 Aug 2026):** ~21 months post-rebrand and unrecovered — this is a NEW-SITE AUTHORITY BUILD, not a migration fix. Rankings volatile (trust-evaluation phase), clicks ~11/week concentrated 91% on homepage, money keywords at positions 11-35 where CTR is mathematically ~zero. Binding constraint: domain authority + local presence, NOT on-page copy.
 **Strategic assets not yet deployed:** 100 five-star Google reviews (GBP/local pack leverage), 10-year business history, venue relationships from a decade of London weddings (venue-page + link opportunities)
 **Blog posts live:** 8 posts — early posts at root URLs (do not change), newer posts under /blog/
-**Search Console:** N8N weekly pipeline v2 → `memory/seo-current-data.md` (check last_updated — pipeline has silently died twice on credential expiry; if stale >7 days, flag to Hadi before analysing)
+**Search Console and GA4 (updated 5 Dec 2026):** read-only service account, `tools/google_data.py`, wrapped by the gated `tools/seo_data.py`. Use the tool; do not hand-roll queries. The N8N weekly pipeline is secondary and has died on credential expiry twice.
 **Content target:** consistent cadence per playbook (1-2 cluster pages/week sustained beats bursts) — priority content type: venue-specific pages, then winnable long-tail
 
 ---
@@ -109,7 +110,7 @@ If web search is unavailable or returns no results: work stops completely. Do no
 
 ---
 
-## Showit JavaScript Limitation — Standing Flag
+## Showit JavaScript Limitation — RETIRED 3 Dec 2026 (site left Showit; kept for history, do not apply)
 
 hadiphotographylondon.com runs on Showit. Showit embeds content in JSON and renders via JavaScript. Confirmed implications:
 

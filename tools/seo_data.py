@@ -39,8 +39,19 @@ def fetch(s, start, end, dims, country=None, extra_filters=None, limit=25000):
 def short(page):
     return page.replace(SITE, '') or '/'
 
+ANOMALIES = [  # Google Search Console data anomalies page (support.google.com/webmasters/answer/6211453) and num=100 removal
+    (dt.date(2025, 5, 13), dt.date(2026, 4, 27), "impressions, CTR and position mis-logged by Google (clicks unaffected)"),
+    (dt.date(2025, 9, 10), dt.date(2025, 9, 20), "num=100 removal: deep-page bot impressions vanished, positions 'improved' with no ranking change"),
+    (dt.date(2026, 5, 7), dt.date(2026, 5, 7), "FAQ rich results withdrawn, FAQ impressions drop from here"),
+]
+
+def anomaly_note(start, end):
+    hits = [f"{a} to {b}: {why}" for a, b, why in ANOMALIES if a <= end and b >= start]
+    return ("\nWARNING, window crosses known Search Console reporting breaks: " + "; ".join(hits) + ". Read impressions, CTR and position across these dates as unreliable") if hits else ""
+
 def label(start, end, country):
-    return f"{start} to {end} ({(end - start).days + 1} days), country={country.upper() if country != 'all' else 'ALL'}"
+    return (f"{start} to {end} ({(end - start).days + 1} days), country={country.upper() if country != 'all' else 'ALL'}, search type=web. "
+            f"'Position' = average topmost position per impression; image packs and AI Overview citations count as position 1" + anomaly_note(start, end) + ".")
 
 def pos_str(imp, pos, threshold):
     if imp < threshold:
@@ -66,7 +77,7 @@ def cmd_queries(a, s):
     if a.match: rows = [r for r in rows if re.search(a.match, r['keys'][0], re.I)]
     rows = [r for r in rows if r['impressions'] >= a.min_imp]
     rows.sort(key=lambda r: -r['impressions'])
-    print(f"### Queries, {label(start, end, a.country)}. Position shown only at >= {thr:.0f} impressions.\n")
+    print(f"### Queries, {label(start, end, a.country)} Position shown only at >= {thr:.0f} impressions (10 a week, playbook gate 2; SE Ranking uses 50 a month).\n")
     print(md([[r['keys'][0], r['impressions'], r['clicks'], f"{r['ctr']*100:.1f}%", pos_str(r['impressions'], r['position'], thr)]
               for r in rows[:a.limit]], ["query", "impressions", "clicks", "CTR", "position"]))
     print(f"\nTotal queries {len(rows)}, impressions {sum(r['impressions'] for r in rows)}, clicks {sum(r['clicks'] for r in rows)}. (Totals only; no average position.)")
@@ -76,7 +87,7 @@ def cmd_pages(a, s):
     rows = fetch(s, start, end, ["page"], a.country)
     if a.match: rows = [r for r in rows if re.search(a.match, r['keys'][0], re.I)]
     rows.sort(key=lambda r: -r['impressions'])
-    print(f"### Pages, {label(start, end, a.country)}. Page-level position is an average over many queries; read query-level before acting.\n")
+    print(f"### Pages, {label(start, end, a.country)} Page-level position is an average over many queries; read query-level before acting.\n")
     print(md([[short(r['keys'][0]), r['impressions'], r['clicks'], f"{r['ctr']*100:.1f}%", pos_str(r['impressions'], r['position'], thr)]
               for r in rows[:a.limit]], ["page", "impressions", "clicks", "CTR", "position (all queries)"]))
 
@@ -86,7 +97,7 @@ def cmd_cannibal(a, s):
     byq = collections.defaultdict(list)
     for r in rows:
         if re.search(a.match, r['keys'][0], re.I): byq[r['keys'][0]].append(r)
-    print(f"### Query to page split for /{a.match}/, {label(start, end, a.country)}. More than one page per query = pages competing.\n")
+    print(f"### Query to page split for /{a.match}/, {label(start, end, a.country)} More than one page per query = pages competing.\n")
     for q, rs in sorted(byq.items(), key=lambda x: -sum(r['impressions'] for r in x[1]))[:a.limit]:
         tot = sum(r['impressions'] for r in rs)
         if tot < a.min_imp: continue
@@ -122,7 +133,7 @@ def cmd_compare(a, s):
     if a.match: keys = {k for k in keys if re.search(a.match, k, re.I)}
     def v(d, k, f): return d[k][f] if k in d else 0
     rows = sorted(keys, key=lambda k: -(v(cur, k, 'impressions') + v(prev, k, 'impressions')))
-    print(f"### Compare: {label(start, end, a.country)} vs {pstart} to {pend}. Position change only shown when both periods clear {thr:.0f} impressions.\n")
+    print(f"### Compare: {label(start, end, a.country)} vs {pstart} to {pend}.{anomaly_note(pstart, pend)}\nPosition change only shown when both periods clear {thr:.0f} impressions. Equal-length periods; for seasonality use --yoy with --days 90.\n")
     out = []
     for k in rows[:a.limit]:
         ci, pi = v(cur, k, 'impressions'), v(prev, k, 'impressions')
@@ -140,7 +151,7 @@ def cmd_striking(a, s):
     rows = fetch(s, start, end, ["query", "page"], a.country)
     rows = [r for r in rows if r['impressions'] >= thr and a.lo <= r['position'] <= a.hi and 'hadi' not in r['keys'][0].lower()]
     rows.sort(key=lambda r: -r['impressions'])
-    print(f"### Striking distance: positions {a.lo} to {a.hi}, >= {thr:.0f} impressions, {label(start, end, a.country)}. Query+page level.\n")
+    print(f"### Striking distance: positions {a.lo} to {a.hi}, >= {thr:.0f} impressions, {label(start, end, a.country)} Query+page level.\n")
     print(md([[r['keys'][0], short(r['keys'][1]), r['impressions'], r['clicks'], f"{r['position']:.1f}"] for r in rows[:a.limit]],
              ["query", "page", "impressions", "clicks", "position"]))
 
@@ -151,7 +162,7 @@ def cmd_trend(a, s):
     for r in rows:
         m = r['keys'][0][:7]; bym[m][0] += r['impressions']; bym[m][1] += r['clicks']; bym[m][2] += r['position'] * r['impressions']
     thr = MIN_IMP_PER_WEEK * 4.3
-    print(f"### Monthly trend for \"{a.query}\", {start} to {end}, country={a.country.upper()}. Note: Google drops rare queries when sliced by date, so months can read zero even when the 16-month total is not.\n")
+    print(f"### Monthly trend for \"{a.query}\", {start} to {end}, country={a.country.upper()}. Note: Google drops rare queries when sliced by date, so months can read zero even when the 16-month total is not.{anomaly_note(start, end)}\n")
     print(md([[m, v[0], v[1], pos_str(v[0], v[2] / v[0] if v[0] else 0, thr)] for m, v in sorted(bym.items())], ["month", "impressions", "clicks", "position"]))
     print(f"\nTotal in window: {sum(v[0] for v in bym.values())} impressions, {sum(v[1] for v in bym.values())} clicks.")
 

@@ -77,6 +77,7 @@ Strategy | shared/strategy.md | 60-day action plans, weekly reviews, assumption 
 Closer | shared/closer.md | Warm lead follow-up, proposal check-in, objection response, gone-quiet re-engagement, photography enquiry nudge
 Strategist | shared/strategist.md | Positioning decisions, messaging angles, campaign planning, pipeline review, "what should we lead with", "is this messaging working", "why are leads going quiet"
 Campaign Builder | shared/campaign-builder.md | "Build a campaign", "create a sequence", "plan outreach for [industry]", any multi-step contact sequence
+SEO Expert | shared/seo-expert.md | ANY Search Console or GA4 analysis, keyword or competitor research, page or content brief (keyword table, cannibalisation, intent, competition, outline), traffic-drop diagnosis, rebuild or refocus sequencing, GBP strategy, SEO recommendations for either business. Dispatch it before Jodie states any SEO number or recommendation. Pulls data only through tools/seo_data.py. Built 5 Dec 2026.
 
 Click AI Agency Branch
 Agent | File | Triggers
@@ -96,7 +97,7 @@ Agent | File | Triggers
 Photo Strategist | photography/strategist.md | Brand, voice, ICA, UVP, website strategy, email workflow strategy, content strategy, pricing strategy, pipeline review, "what should we lead with for [photography audience]", "is our brand voice working", "rebuild the [page/email/workflow]". Knowledge base at projects/photography/strategist-knowledge-base/ (Maddie Mae "Thrive" methodology).
 Photo Copywriter | photography/copywriter.md | Blog posts, website copy, Instagram captions, stories, enquiry responses
 Photo Content Director | photography/content-director.md | Content calendar, Reel briefs, carousel outlines, repurposing plans for @hadyyazdani
-Photo SEO | photography/seo.md | Blog post briefs, keyword targeting, meta titles/descriptions, Search Console analysis
+Photo SEO | photography/seo.md | Blog pre-publication SEO checklist, executing content briefs from the SEO Expert, meta data blocks on cleared posts. Analysis and strategy go to shared/seo-expert.md.
 Photo Research | photography/research.md | Competitor photographers, wedding trends, London market data
 Note: research.md, website-audit.md, youtube-trends.md (existing) → slot under Photography branch.
 
@@ -194,7 +195,7 @@ Active Skills
 .claude/skills/ceo/ — CEO Router (routing logic detail)
 .claude/skills/research/ — Research workflow
 .claude/skills/seo-monthly-roundup/ — SEO reporting
-.claude/skills/seo-playbook/ — Evidence-based SEO methodology (hard gates, CTR benchmarks, phased playbook, local SEO, diagnosis protocols). MANDATORY load before any SEO work for either business. Built 22 Aug 2026 from cross-checked research.
+.claude/skills/seo-playbook/ — Evidence-based SEO methodology (hard gates, CTR benchmarks, phased playbook, local SEO, diagnosis protocols). MANDATORY load before any SEO work for either business. Built 22 Aug 2026 from cross-checked research. Section 10 (5 Dec 2026) adds the data reporting rules, the gated tool tools/seo_data.py and two reference files (GSC/GA4 data reading; expert SEO canon).
 .claude/skills/idea-mining/ — Idea extraction
 
 Skills Backlog

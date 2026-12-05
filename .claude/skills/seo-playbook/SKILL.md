@@ -214,3 +214,21 @@ When loaded for SEO strategy or analysis work:
 ## Sources
 
 Primary: FirstPageSage CTR reports · Ahrefs (ranking-timeline study 2017/2025, search-traffic study, meta-description study, SEO statistics 2026) · Whitespark Local Search Ranking Factors · BrightLocal (LSA click study, local SEO statistics) · SparkToro/Datos zero-click 2026 · Backlinko 11.8M-result analysis · Zyppy 80K-title study · SearchPilot A/B test library · Google Search Central / Mueller / Illyes statements (via Search Engine Roundtable, GSQI) · seoClarity page-2 CTR · Advanced Web Ranking CTR reports · Search Engine Land (topical authority, GSC impressions interpretation) · SEOTesting + Practical Ecommerce (GSC average-position mechanics) · Seobility / SEO Sherpa / Shortlist.io phased roadmaps · SLR Lounge + Proud Marketer + Belman & Co (photographer link building) · Prowly (HARO/Featured.com landscape) · Sara Does SEO + SnapSEO + MoCo Marketing (Showit platform SEO) · GSQI + Krawl + Numen (migration recovery)
+
+---
+
+## 10. Data reporting rules and references (added 5 Dec 2026)
+
+Why: on 5 Dec 2026 Jodie reported 16-month average positions on 7 to 30 impressions as "already page 1". Hadi checked live results and found nothing on pages 1 to 8. The gates in section 1 existed; they were not applied because the data was pulled by hand and read loosely. The fix is a tool and a rulebook.
+
+**Tool:** `tools/seo_data.py` (run with `.venv/bin/python`). It prints no position without its impression count, period and country; rows under 10 impressions a week print "low sample"; it never prints a sitewide average position; it warns when a window crosses a known Search Console reporting break.
+
+**Known reporting breaks (Google's data anomalies page, https://support.google.com/webmasters/answer/6211453):** 13 May 2025 to 27 Apr 2026, impressions, CTR and position mis-logged (clicks unaffected); mid-September 2025, `num=100` removal dropped bot-driven deep-page impressions and "improved" positions with no ranking change; 7 May 2026, FAQ rich results withdrawn. Any comparison crossing these dates is annotated, never averaged across.
+
+**References (read before any analysis or recommendation):**
+- `references/gsc-ga4-data-reading.md`: how Search Console computes impressions, clicks and average position (topmost position per impression; image packs and AI Overview citations count as position 1; local pack mostly unrecorded; anonymised queries; 16-month retention; API limits), the practitioner floors, period comparison rules, GA4 limits on a small site, statistical sanity, how experts present findings, 23 common analyst mistakes, and the 24 rules the SEO expert agent enforces.
+- `references/expert-seo-canon.md`: the body of knowledge (technical, on-page, local, authority, measurement, experimentation, AI search), the photographer-niche playbooks, what Google says on one page per intent, duplication, cannibalisation, titles, doorway pages and service pages vs posts, how to sequence a rebuild, which 2025 to 2026 studies to trust and with what caveat, how consultants structure an engagement, and the 28-document canon.
+
+**Agent:** `.claude/agents/shared/seo-expert.md` owns analysis, briefs, diagnosis, sequencing and recommendations for both businesses. `photography/seo.md` keeps the blog pre-publication checklist and executes briefs.
+
+**Position-1 CTR note for section 2:** SE Ranking's 2026 study puts the median position-1 CTR at 9.0% (May to Aug 2026, down from 15.9% in early 2025) because AI Overview citations report as position 1. Treat the section 2 table as pre-AI-Overview and position 1 as contaminated.
