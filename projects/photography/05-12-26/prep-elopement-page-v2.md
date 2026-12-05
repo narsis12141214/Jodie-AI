@@ -283,3 +283,7 @@ JUDGE ON: day 90.
 7. Reviews: move #12 ("Being from the USA...") from the proposal page to this page? Is Klaudia & Ivan an elopement or an engagement?
 8. Decision: homepage title stays as it is until the homepage step (my recommendation), or change only the title now.
 9. Replacement lines for the sitewide menu tagline (Dubai out) and footer description (banned words), via the copywriter.
+
+## Hadi's answers (6 Dec)
+- **Audience wording for the elopement page, LOCKED: "modern couples travelling in from abroad."** Follows Maddie's specialty-statement pattern ([adjective] couples + concrete situation). Rejected: "couples who think differently", "photographs of the two of them", "magazine-style photographs". Style stated plainly as documentary.
+- Meta description options in section 5 are withdrawn. The copywriter agent (being built 6 Dec) writes the description and all copy from this brief once it exists.
