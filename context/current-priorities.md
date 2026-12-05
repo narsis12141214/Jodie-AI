@@ -5,6 +5,15 @@ Note: Window 3 targets still not formally set. Window 2 never got a final read.
 
 ## MONDAY 7 DECEMBER
 
+**State at Saturday close (5 Dec, evening):** Hadi was right to push back twice today. (1) The elopement page draft was written without reading Maddie's templates or doing keyword research: withdrawn, protocol violation logged. (2) "Already page 1" claims came from 16-month averages on 7 to 30 impressions: corrected, logged. Both have structural fixes now:
+- **SEO expert agent built:** `.claude/agents/shared/seo-expert.md` (dispatchable as `seo-expert`). Grounded in two research passes saved at `.claude/skills/seo-playbook/references/` (GSC/GA4 data reading with 24 enforced rules; expert SEO canon with 28 grounding documents). Playbook section 10 added. CLAUDE.md registry updated. photography/seo.md now executes briefs and runs the pre-publish checklist only.
+- **Gated data tool:** `tools/seo_data.py` (queries, pages, cannibal, page-groups, compare, striking, trend, ga-landing). No position without impressions, period, country; "low sample" under 10 impressions a week; warns on Google's known reporting breaks (13 May 2025 to 27 Apr 2026 impressions mis-logged; mid-Sept 2025 num=100; 7 May 2026 FAQ). Use it for every number.
+- **Decision (Hadi, 5 Dec):** three pages, one intent each; sequence elopement page, engagement page, then homepage (documentary London wedding photographer, carrying the style cluster) two to four weeks later with a couples block kept. Logged in decisions.md.
+- **In flight:** the SEO expert agent is writing the elopement page brief v2 (`projects/photography/05-12-26/prep-elopement-page-v2.md`): keyword table, cannibalisation changes to other pages, intent, competition, meta, outline mapped to the existing blocks, measurement plan. Hadi reviews the outline before any copy. Then the engagement page brief, then the homepage brief.
+- **Research on file:** `projects/photography/05-12-26/keyword-research-elopement-engagement.md` (8 sections plus the corrected style table and section 9 answers).
+- **Early read worth checking by the agent, not by Jodie:** "elopement photographer london", UK: position 5.7 on 46 impressions (8 Oct to 4 Nov) to 37.9 on 105 (5 Nov to 2 Dec), before the migration; 90-day YoY site clicks 42 to 31 while impressions rose 14.5k to 19.7k (both windows cross the reporting break).
+
+
 **REMIND HADI FIRST: Old Marylebone Town Hall venue page.** He uploads the photos of one real wedding there; we build and publish a dedicated venue page (one wedding, many photos, properly described: the page type that earns the multi-photo strip in Google results). Copy goes through the protocol: his story of that wedding first.
 
 **URGENT: pages competing for elopement searches.** Search Console, Sep to Dec: homepage ~600 impressions on elopement searches, elopement blog guide ~170, pricing ~110, the elopement service page only 11. Fix = unique text for the elopement and engagement pages (~1,250 shared words) via the copy protocol, then URL Inspection + Request indexing on each fixed page. Waiting on Hadi's Step 1 input.
