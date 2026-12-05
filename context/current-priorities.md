@@ -1,9 +1,36 @@
 # Current Priorities
 
-Last updated: 2026-12-04 (Friday close-out)
+Last updated: 2026-12-05 (Saturday close-out)
 Note: Window 3 targets still not formally set. Window 2 never got a final read.
 
-## SATURDAY 5 DECEMBER (morning)
+## SUNDAY 6 DECEMBER (next session)
+
+**Open with: page speed.** PageSpeed's free daily quota ran out on 5 Dec, so Core Web Vitals for the four main pages are still unmeasured. Run it first (homepage, pricing, elopement, engagement; mobile).
+
+**Then Hadi's pick: venue list OR review requests.**
+- Venue list: 10-min voice note, every venue shot (name, how often, standout weddings). Unblocks venue pages and venue link asks.
+- Review requests: GBP's last new review was May. Selina first, then every delivery email carries the review paragraph (`.claude/templates/delivery-email-standard-paragraphs.md`).
+
+**GBP, still open:**
+- Services: Edit services was read-only on 5 Dec (a rejected category edit was pending). Hadi then removed only "Photography service". Check whether Edit services now opens, then paste the eight from `projects/photography/05-12-26/draft-gbp-services-and-description.html`. Four marked CHECK need Hadi's input (proposal process, portrait, fashion, personal branding).
+- Photos: about 28 on the profile, aim 100+, a few a week.
+- Description is LIVE (line: "Your love, photographed in a documentary style.").
+
+**From the 5 Dec SEO audit (`projects/photography/05-12-26/seo-audit-4-pages.html`), waiting on the copy protocol:**
+1. Homepage refocus: most impressions are wedding searches (~2,900 at positions 28 to 50), the page is about elopements. Also the long-paused Phase 2 homepage.
+2. Elopement and engagement pages share ~1,250 identical words; each needs its own text.
+3. Retired words still on pages: "Cinematic Moody Style", "TIMELESS ART", "nervous" (engagement visible copy).
+Done 5 Dec: prices aligned to the pricing page, descriptions, alt text, typos, FAQ numbering, share tags, pricing-page link line.
+
+**Done 5 Dec, for the record:** GA4 + Search Console read access (`tools/google_data.py`, key in `secrets/`); Bing Webmaster Tools imported + API key (`secrets/bing-api-key.txt`); IndexNow live (`tools/indexnow.py`, run after content deploys); Cloudflare Crawler Hints on; old sitemap addresses redirect; structured data unified site-wide (`27-11-26/tools/schema_fix.py`, re-run after schema edits); self-awarded 100-review rating removed; GBP address hidden; proposal price £680 on site.
+
+**Rule for the builders:** render.py and blog_build.py are further behind the live files (schema, alt text, share tags, pricing band). Never re-render a page without carrying these across. Re-running `schema_fix.py` and `alt_fix.py` is safe.
+
+**Unchanged and open (business):** spam filter, follow-up system never deployed, Monsieur contract, Chic contract unsent, Selina review ask, Elan. All UNVERIFIED since 27 Nov. Search Console shows four stale sitemaps it won't let Hadi remove; harmless, leave.
+
+---
+
+## SATURDAY 5 DECEMBER (SUPERSEDED)
 
 **Open with: Google Analytics + Search Console access (agreed 4 Dec).** Set up a Google Cloud service account, read-only. Hadi adds its email as Viewer in GA4 and as a user in Search Console. JSON key goes in local .env only, never the repo. Walk him through it click by click (~15 min). Bonus: this replaces the n8n Google login that keeps expiring on the weekly SEO pipeline.
 

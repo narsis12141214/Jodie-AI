@@ -1,5 +1,10 @@
 # Session Log
 
+## 2026-12-05 (Google/Bing access, GBP rebuild, schema, four-page SEO audit)
+Done: GA4/GSC read access; GBP description live, address hidden, one-thing line locked ("Your love, photographed in a documentary style.", Maps audience = locals, not the website's travellers); Bing Webmaster + IndexNow + Crawler Hints; structured data unified across 25 pages (self-awarded 100-review rating removed); four-page SEO audit with fixes shipped (elopement prices aligned to £1,400/£3,200/£4,200, 550+ reviews, alt text, share tags, pricing-page link line).
+Next: page speed check, then venue list or review requests (Hadi's pick); GBP services paste once Edit services unlocks; copy-protocol work on homepage refocus and unique elopement/engagement text.
+Pipeline: no business changes recorded. Business side still as of 27 Nov and unverified.
+
 ## 2026-12-03 into 12-04 (site polish + SEO/LLM audit)
 Done: Desktop menu reworked to hide on scroll down and appear on scroll up (approved); lone menu icon removed; blog comments live by email to hello@ (test received). SEO/LLM audit of the live site: all AI crawlers allowed, 26-page sitemap, invalid structured data on Elopement and Proposal fixed. Plan agreed: GA4 + GSC access first, then GBP.
 Next: Saturday morning, service account for GA4 + Search Console, then GBP screenshots and checklist. Address may change at year end; schema and GBP move together if it does.
