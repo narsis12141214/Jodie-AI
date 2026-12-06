@@ -5,6 +5,109 @@ Module: `06-12-26/copy-homepage.py` (NEW = 80 element swaps; RAW = meta, embed b
 **Coordinator update applied (6 Dec):** credential settled at twenty years; audience rewritten from Hadi's fuller words; "wedding day with you" block cut to two sentences with no group-photo or timing placeholder (FAQ group-photo question dropped); real-wedding block BLOCKED pending Hadi's story.
 **Ship condition is the SEO brief's (section 8), restated by Hadi's sequence decision: prepared now, shipped when ready; Jodie restates clicks at risk (couples 9 of 28 UK clicks in 90 days) at ship time.**
 
+
+## REVISION 1 (6 Dec)
+Supersedes the blocks, facts registers and self-check below wherever they differ. Nothing live; nothing in `27-11-26/rebuild/` changed. Press strip: Jodie had already reverted the preview trim; "as seen in" and every logo stay (Hadi: "I've been featured in all of them"), so brands_7 is no longer swapped.
+
+**Read receipt (revision).** Previous deck and module read in full. Prep brief, last bullets re-read (binding): "FOUND (6 Dec, later): the Old Marylebone wedding is Tannaz & Chris"; "Press strip... keep every logo"; "Layout... text overlapping on the preview from the 'Just the two of you?' section onwards". Source re-read: `seo-recovery/drafts/best-places-to-elope-in-london-DRAFT.md` L17 ("...now covers Old Marylebone Town Hall ceremony + Regent's Park/Queen Mary's Rose Garden portraits") and L22 ("The confetti was still in the air when Tannas looked at Chris..."). Live review checked: index.html carousel, "His energy on our wedding day was instrumental in ensuring ourselves and our guests had a wonderful day."
+
+### 1. Layout: labels
+The why-elope labels sit in one-line boxes sized for one uppercase word (desktop box 320u at 44u type, about 11 capitals). Rewritten to one or two short words, each 11 characters or fewer.
+| Element | Live | v2 | Revision 1 | Trace |
+|---|---|---|---|---|
+| why-elope_1 | Intimate (1) | From 2 hours (3) | 2+ hours (2) | pricing page, from 2 hours |
+| why-elope_2 | meaningful (1) | From £1,400 (2) | From £1,400 (2) | Hadi 6 Dec |
+| why-elope_3 | intentional (1) | Your witness, if needed (4) | Planned (1) | why-elope_6 "I plan that day with you"; the witness point stays in _6 ("the witnesses the law asks for") |
+| why-elope_4 | stress-free (1) | UK and abroad (3) | Worldwide (1) | live hero_10 "Based in London, Available Worldwide" |
+
+Other labels tightened to old + 1 at most: newsletter-opt-in-2_4 "Send your date and venue" (5) to **"Date and venue" (3)**; featured-projects-1_4 "How to choose a wedding photographer in London" (8) to **"Choosing a London wedding photographer" (5)**; about_7 (8) to **"Those years come to every wedding." (6)**; highlights-gallery_4 (18, old 16) to **"Favourites from London weddings and elopements, from the ceremony to creative portraits around the city." (15)**. brands_7 no longer swapped ("as seen in", 3).
+
+All labels in the deck (old 8 words or fewer), old versus new, from `tools/els.py` on the live file:
+| Element | Old | New | Text |
+|---|---|---|---|
+| london-elopement-photographer-hadi-photography_7 | 5 | 4 | Documentary London Wedding Photographer |
+| brand-bio_5 | 3 | 4 | Wedding collections and prices |
+| traditional-wedding-problems-0_3 | 5 | 5 | Your wedding day in London |
+| traditional-wedding-problems-0_4 | 7 | 7 | Experience over tradition, on your own terms |
+| highlights-gallery_1 | 4 | 3 | London wedding photographs |
+| 4-bold-statement_2 | 5 | 5 | five-star reviews across all platforms |
+| 4-bold-statement_5 | 5 | 4 | years as a photojournalist |
+| 4-bold-statement_8 | 7 | 5 | years photographing weddings and elopements |
+| 4-bold-statement_11 | 5 | 4 | years photographing surprise proposals |
+| about_2 | 4 | 5 | From the news to weddings |
+| about_5 | 5 | 3 | I said yes. |
+| about_7 | 6 | 6 | Those years come to every wedding. |
+| solution-step-0_view-1_0 | 3 | 2 | Wedding gallery |
+| solution-step-0_view-1_8 | 5 | 4 | Your London wedding photographer |
+| images-hide-top-image-to-edit_2 | 2 | 1 | Elopements |
+| why-elope_1 | 1 | 2 | 2+ hours |
+| why-elope_2 | 1 | 2 | From £1,400 |
+| why-elope_3 | 1 | 1 | Planned |
+| why-elope_4 | 1 | 1 | Worldwide |
+| so-what-does-it-mean-to-elope_0 | 7 | 6 | Engagement and couples photography in London |
+| our-mission-sticky_0 | 7 | 6 | London wedding venues I have photographed |
+| review_1 | 8 | 9 | Tannaz & Chris, wedding at Old Marylebone Town Hall |
+| images-hide-top-image-to-edit_5 | 2 | 2 | Wedding prices |
+| offerings_0 | 6 | 4 | Wedding collections from £1,400 |
+| offerings_1 | 5 | 6 | Does that sound like your wedding? |
+| offerings_3 | 2 | 3 | Check your date |
+| offerings_5 | 2 | 2 | London elopements |
+| how-we-can-help_4 | 4 | 3 | Places and suppliers |
+| how-we-can-help_7 | 4 | 5 | A questionnaire, then a plan |
+| how-we-can-help_10 | 6 | 3 | On the day |
+| the-process-step-1_0 | 3 | 3 | How to book |
+| the-process-step-1_4 | 5 | 3 | Send your date |
+| the-process-step-2_3 | 5 | 3 | Hold the date |
+| the-process-step-3_3 | 5 | 4 | Plan, then the day |
+| elopement-wedding-reviews_3 | 6 | 7 | What couples say: over 550 five-star reviews |
+| elopement-wedding-reviews_view-1_4 | 3 | 3 | Mekha & Kiran |
+| elopement-wedding-reviews_view-1_5 | 3 | 3 | Aleesa & Alex |
+| portfolio_2 | 5 | 5 | Explore my London wedding photography |
+| featured-projects-1_4 | 5 | 5 | Choosing a London wedding photographer |
+| newsletter-opt-in-2_3 | 5 | 5 | Tell me about your wedding |
+| newsletter-opt-in-2_4 | 3 | 3 | Date and venue |
+| newsletter-opt-in-2_6 | 6 | 5 | London wedding photography, from £1,400 |
+Every row is within old + 1. Paragraph boxes still over the old count: brand-bio_4 (34 to 56) and about_6 (56 to 63), both above the overlap zone; Jodie to check them on the preview at phone width.
+
+### 2. Real wedding (our-mission-sticky_2, 133 old, 130 new)
+> One wedding stays with me. Tannaz found me on Google, and she didn't know I was Iranian when she first wrote. She married Chris at Old Marylebone Town Hall, with her family flown in from Iran. With the confetti still in the air, she looked at Chris, then across at her family, and laughed. Not a laugh for the camera, the real kind. It was two families meeting, Iranian and British. The portraits afterwards were in Queen Mary's Rose Garden in Regent's Park. See more London wedding photographs (link `/gallery`). I have also photographed weddings at Chelsea Old Town Hall, Islington Town Hall, Wembley Town Hall and Asylum Chapel. If I haven't worked in a venue before, I visit a few days ahead to see the room and how the light behaves.
+
+Trace: L22 (found on Google; did not know he was Iranian; family flown from Iran; confetti; looked at Chris, then her family, laughed; "Not a composed, camera-ready laugh. The real kind"; "Iranian and British, two families"); L17 (Old Marylebone Town Hall ceremony; Queen Mary's Rose Garden, Regent's Park portraits); venues Hadi 6 Dec; venue visit story bank L456. No ground conditions asserted (no crowds, light or route).
+Link decision: `/old-marylebone-town-hall-wedding-photographer` does not exist in rebuild/. Linked to `/gallery`, not the elopement page: this was a wedding with family, and "London elopement photographer" is already linked in block 9. Re-point to the venue page when it ships.
+
+### 3. Review box (review_0 16 to 18 words, review_1 8 to 9)
+"His energy on our wedding day was instrumental in ensuring ourselves and our guests had a wonderful day." / Tannaz & Chris, wedding at Old Marylebone Town Hall. Verbatim from the live carousel. BLOCKED marker removed. Note: the same sentence also appears inside their longer review in the carousel further down; Hadi may prefer a different carousel review there, or accept the echo.
+
+### 4. FAQ, held for a later slot
+The RAW entry inserting `<section id="faq-preview">` is removed (it landed under the pinned "How to book" cards and was covered); the FAQ list and builder are removed from the module. The seven questions stay in this deck (section "FAQ (new block 21)" below) for a later, properly laid-out slot.
+
+### 5. Stats strip
+552 / 20+ / 10+ / 7 live and unchanged.
+
+### Facts register (revision)
+| Fact | Status |
+|---|---|
+| Tannaz and Chris (spelling "Tannaz"; draft has "Tannas"), Iranian and British, family from Iran, Old Marylebone Town Hall, Queen Mary's Rose Garden portraits, she found Hadi on Google | used; **pending Hadi's confirmation** (names, the Iranian angle, venue) |
+| Review attribution venue "Old Marylebone Town Hall" | used; pending Hadi's confirmation (fallback: "Tannaz & Chris, wedding") |
+| Photographs included per wedding collection | needed (FAQ, held) |
+| Typical booking lead time | needed (FAQ, held) |
+| "7 years photographing surprise proposals" still right | needed (strip, live) |
+| Carousel slide 4 name | needed |
+| Reviewer names for review #16 | no longer needed (review replaced) |
+| Press strip | settled: all logos stay |
+
+### Self-check (revision)
+```
+# copy_check: projects/photography/06-12-26/copy-homepage.py
+
+Sentences 121, words 1174, average sentence 10 words, longest 24.
+
+## PASS (blocking checks)
+
+## Warnings
+```
+`grep -c BLOCKED projects/photography/06-12-26/preview/homepage-v2.html` = 0; `faq-preview` = 0. Preview rebuilt (79 element swaps). Em dashes 0, exclamation marks 0, British spelling. Ledger tested: 09-04 (no ground conditions in the real-wedding block), 08-24 (review used verbatim), 12-06 (no abstract audience line).
+
 ## Gate status
 | Gate | Status |
 |---|---|
