@@ -131,6 +131,26 @@
     try { JSON.parse(t.getAttribute('data-pc')).forEach(function (a) { run(a, t); }); } catch (e) {}
   });
 
+  // hover menus (6 Dec 2026): on devices with a real pointer, the Portfolio item opens its submenu on hover and closes on leaving the menu bar
+  if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    all('.sb[id^="top-menu-"]').forEach(function (bar) {
+      if (all(':scope > .ss', bar).length < 2) return;
+      var slug = bar.id, timer;
+      function openMenu() { clearTimeout(timer); setState(slug, 1); }
+      function closeMenu() { clearTimeout(timer); timer = setTimeout(function () { setState(slug, 0); }, 180); }
+      all('[data-state^="' + slug + '|"]', bar).forEach(function (a) {
+        if (!/portfolio/i.test(a.textContent)) return;
+        a.addEventListener('mouseenter', openMenu);
+        a.addEventListener('click', function (ev) { ev.preventDefault(); ev.stopPropagation(); setState(slug, (+bar.dataset.si || 0) ? 0 : 1); }, true);
+      });
+      bar.addEventListener('mouseleave', closeMenu);
+      all('a', bar).forEach(function (a) {
+        if (/portfolio/i.test(a.textContent)) return;
+        a.addEventListener('mouseenter', function () { if (a.closest('.ss') && /elopement|couples|portrait/i.test(a.textContent)) return; closeMenu(); });
+      });
+    });
+  }
+
   // simple galleries
   all('.sg').forEach(function (g) {
     var aa = parseFloat(g.dataset.aa);
