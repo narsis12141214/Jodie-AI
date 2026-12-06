@@ -113,7 +113,7 @@ NEW = [
 ("Ready to see what your story could look like", "More weddings and elopements, in London and beyond. None of it staged."),
 
 # Block 19: resources (card 1 re-pointed to the wedding guide in RAW)
-("Eloping in london/intimate wedding experience", "Choosing a London wedding photographer"),
+("Eloping in london/intimate wedding experience", "How to choose your wedding photographer"),  # link package 6 Dec: card anchor no longer carries the primary phrase
 
 # Block 22: final call to action
 ("Your LOVE as TIMELESS ART", "Tell me about your wedding"),
