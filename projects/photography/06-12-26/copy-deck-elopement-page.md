@@ -502,3 +502,28 @@ The only warning is the word BLOCKED in the three remaining placeholders. No ban
 ## REVISION 4 (6 Dec, approved by Hadi)
 - Block 17 step 4: "I photograph what happens" replaced with "I'm with you through the day" (the copywriter's suggested line, approved by Hadi: "yes, happy with that"). Source: Hadi's 6 Dec correction on what documentary means.
 - Shipped 6 Dec 2026 via projects/photography/06-12-26/ship_elopement.py --apply, then deploy and IndexNow.
+
+## REVISION 5 (6 Dec, headings)
+Source: SEO Expert heading-phrase pass, `06-12-26/heading-phrase-pass.md`, elopement table rows 34, 36, 73 and the "Brief for the copywriter: NO PHRASE headings" items E1, E2, E3. Workflow A2: each heading carries the phrase the brief gives it. Module: `06-12-26/copy-headings-elopement.py` (RAW = exact old element, new element; each old string matched once in `27-11-26/rebuild/elopement-photography-london.html`). Nothing live.
+
+**Read receipt for this round:** `shared/copywriter.md` (all, incl. A2 and ledger); `banned-words.md` (all); `voice-refined-dreamer.md`; heading-phrase pass (elopement table, body-only phrase list, E1 to E5 brief); this deck R1 to R4; live HTML of the three elements and their paragraphs (`our-approach-sticky_3`, `our-approach` item 02, `answer-10_0`). Main READ RECEIPT otherwise unchanged.
+
+| # | Element | Old (words) | New (words) | Phrase | Trace |
+|---|---|---|---|---|---|
+| E1 | H2 `our-approach-sticky_2` | Everything is organised before you land (6) | London elopement wedding photography, organised before you land (7) | "elopement wedding photography london" | "organised before you land" kept from the live heading; promise backed by `our-approach-sticky_3` (places, permits, vendors, timeline) |
+| E2 | FAQ 08, h3 `question-10_open-answer_1` and p `question-10_close-answer_1` | 08. Can we have video as well? (7) | 08. Can we have elopement photography and videography? (8) | "elopement photography and videography" | Question form kept; does not claim Hadi films; answer `answer-10_0` unchanged (videomakers he trusts; reels and highlights an add-on, Hadi 21 Sept and 6 Dec) |
+| E3 | H3 `our-approach-text_7` | Where in London you can marry (6) | London elopement venues where you can marry (7) | "london elopement venues" | Same claim as the live heading; item 02 names Old Marylebone and Chelsea Old Town Hall; avoids "best places" (guide owns it) |
+
+Options not picked: E1 "Elopement wedding photography in London, already planned"; E2 "08. Do you offer elopement photography and videography?" (reads closer to Hadi filming); E3 "Choosing your London elopement venue".
+
+**Fit note.** Words within +1 in all three. Characters grow: E1 40 to 64, E2 30 to 54, E3 29 to 43. The fixed boxes are sized by characters, so Jodie checks the preview at desktop and phone: E1 (sticky H2, heading size) is the likeliest to add a line and push `our-approach-sticky_3`; if it overflows, Option 2 (56 characters) is the drop-in, or re-measure the box.
+
+**SEO fields.** E1 carries "elopement wedding photography london" (word order "London elopement wedding photography"; brief allows free order). E2 carries "elopement photography and videography" exactly. E3 carries "london elopement venues". Row 33 H2 ("How a London elopement works...") sits just above E1, so "London elopement" now opens two consecutive headings; one intent, natural wording, no stuffing.
+
+**Self-check.** `python3 tools/copy_check.py projects/photography/06-12-26/copy-headings-elopement.py`:
+```
+Sentences 4, words 23, average sentence 6 words, longest 8.
+## PASS (blocking checks)
+## Warnings
+```
+No em dashes, no exclamation marks, no banned words, British spelling ("organised"). Ledger lines tested: 2026-04-13, 2026-06-12 (no method), 2026-09-04 (no ground conditions), 2026-12-06 (A2 headings).
