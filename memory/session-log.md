@@ -1,5 +1,10 @@
 # Session Log
 
+## 2026-12-06 (Sun, into the night: two agents built, two pages rewritten and shipped)
+Done: Copywriter agent + Copy Playbook (gates, banned list, testable voice, copy_check) built from an internal failure audit and external research; SEO Expert agent (built 5 Dec) ran briefs and audits; elopement page rewritten (four revisions, Hadi's facts sourced) and shipped with the link package; homepage refocused to documentary London wedding photographer and shipped with structured-data cleanup, menu label, link package, wedding guide retitle; post-ship fixes (link colour, two layout faults, venues heading, four elopement headings incl. planner positioning, Portfolio hover); layout and link-contrast check tools added to the playbook; agent handoff rule for headings.
+Next: Old Marylebone venue page (Hadi's photos Monday), engagement page brief, homepage alt contact sheet; weekly Search Console watch on both pages; Hadi's GBP items.
+Pipeline: no business changes; photography pipeline still as of 27 Nov and unverified.
+
 ## 2026-12-05 (Google/Bing access, GBP rebuild, schema, four-page SEO audit)
 Done: GA4/GSC read access; GBP description live, address hidden, one-thing line locked ("Your love, photographed in a documentary style.", Maps audience = locals, not the website's travellers); Bing Webmaster + IndexNow + Crawler Hints; structured data unified across 25 pages (self-awarded 100-review rating removed); four-page SEO audit with fixes shipped (elopement prices aligned to £1,400/£3,200/£4,200, 550+ reviews, alt text, share tags, pricing-page link line).
 Next: page speed check, then venue list or review requests (Hadi's pick); GBP services paste once Edit services unlocks; copy-protocol work on homepage refocus and unique elopement/engagement text.

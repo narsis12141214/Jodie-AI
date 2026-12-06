@@ -527,3 +527,18 @@ Sentences 4, words 23, average sentence 6 words, longest 8.
 ## Warnings
 ```
 No em dashes, no exclamation marks, no banned words, British spelling ("organised"). Ledger lines tested: 2026-04-13, 2026-06-12 (no method), 2026-09-04 (no ground conditions), 2026-12-06 (A2 headings).
+
+## REVISION 6 (6 Dec, planner heading)
+Source: heading-phrase pass row 39 / item E4 ("london elopement planner"), condition met by the 6 Dec decision (Hadi: "a London photographer is also a London elopement planner because the photographer is responsible for the planning side as well"). Workflow A2. Module: `06-12-26/copy-heading-planner.py` (RAW old element matched once). Nothing live.
+
+**Read receipt for this round:** `shared/copywriter.md` (all, incl. A2 and ledger); heading-phrase pass row 39 and E4; this deck R5; decisions.md 6 Dec planner entry; live HTML of `what-we-stand-for_0` and the list labels under it. Main READ RECEIPT otherwise unchanged.
+
+| # | Element | Old (words) | New (words) | Phrase | Trace |
+|---|---|---|---|---|---|
+| E4 | H2 `what-we-stand-for_0` | What I take care of (5) | Also your London elopement planner (5) | "london elopement planner" | Hadi's "also a London elopement planner" (6 Dec); backed by the list labels below (Locations, Permits, Vendors, Timeline, Notice, Planning), unchanged |
+
+Option not picked: "Your photographer and London elopement planner" (6 words, 46 chars), clearer standalone but 12 characters longer.
+
+**Fit note.** Words equal (5). Characters 19 to 34. Subheading size; Jodie checks the preview at desktop and phone; if it wraps badly, no shorter phrase-carrying option exists, so re-measure the box.
+
+**Self-check.** `python3 tools/copy_check.py projects/photography/06-12-26/copy-heading-planner.py`: Sentences 1, words 5; PASS (blocking checks); no warnings. No em dashes, no banned words, British spelling. Ledger lines tested: 2026-04-13, 2026-06-12 (no method), 2026-12-06 (A2 headings).
