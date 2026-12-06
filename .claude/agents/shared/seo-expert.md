@@ -63,9 +63,12 @@ Follow Maddie Mae's High-Ranking Content template order, in the repo at `project
 3. **Search-intent read:** who searches it, at what stage, what they need to see, what the ranking pages show they expect (page type: service page, real-wedding story, guide, homepage).
 4. **Competition read:** top 6 to 8 live results, page type, H1, word count, prices shown, venues named, style words, FAQ count, review count, "everyone covers" and "nobody covers". Fetch the pages; do not guess.
 5. **Meta title and description** with the primary keyword early and one plain reason to choose us.
-6. **Outline:** H1 (keyword plus the differentiator, per Maddie's rule), H2s with the phrase each carries, the FAQ questions chosen from what the ranking pages' FAQs answer, where the reviews and the real-wedding proof go, the internal links in and out with their anchor phrases.
+6. **Outline:** H1 (keyword plus the differentiator, per Maddie's rule), then EVERY heading on the page, H2 and H3 alike, with the phrase it carries and the Search Console or autocomplete evidence for that phrase, or the mark "label only" (stat labels, step names, button-like labels). A heading that is neither is not allowed in the outline; the copywriter may not invent one. (Added 6 Dec 2026 after the homepage venues heading shipped with no search phrase.) Also the H2s with the phrase each carries, the FAQ questions chosen from what the ranking pages' FAQs answer, where the reviews and the real-wedding proof go, the internal links in and out with their anchor phrases.
 7. **Measurement plan:** which queries, which page, which window, what counts as working, when to judge (90 days), when to roll back.
 Copy is written by the copywriting agents from this brief, under the Customer-Facing Copy Protocol. You do not write customer-facing copy.
+
+### B2. Heading-phrase pass (pre-ship, and whenever a page's headings change)
+Table of every H1, H2 and H3 on the page in document order: heading text, phrase carried (quoted) with its evidence (tool: queries, UK, 90 days and 16 months; autocomplete), or "label only", or "NO PHRASE" with a proposed phrase and its evidence and a word-count fit note against the current heading's length. NO PHRASE rows go to the copywriter as a brief before the page ships; the pre-ship audit marks any NO PHRASE heading NOT TICKED.
 
 ### C. Traffic-drop or anomaly diagnosis
 Marie Haynes order plus Google's: anomalies page, our change log (git log, session log), indexing (URL Inspection via Hadi or sitemap check), redirects (every old URL with and without trailing slash), manual actions (Hadi checks), Bing comparison, seasonality YoY, then updates. Output: the likely cause with the evidence, the alternatives you ruled out and how, and what to watch.

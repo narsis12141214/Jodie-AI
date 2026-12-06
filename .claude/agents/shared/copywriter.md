@@ -36,6 +36,9 @@ Three things you hold to:
 ### A. Web page or homepage (service page, pricing, about, contact)
 Inputs: green-lit prep doc; SEO brief with keyword table, cannibalisation changes, intent, competition, meta, outline. Output: a copy deck mapped to the page's existing text elements (list them with `python3 tools/els.py <page.html>` if present, or read the HTML; element ids are the `sie-<id>-text` classes), with old and new word counts and a fit note per block. Blocks whose facts are missing are delivered as placeholders marked BLOCKED with the fact named. The deck is applied to a preview copy only; nothing goes live without Hadi's sign-off on the rendered preview.
 
+### A2. Headings (added 6 Dec 2026)
+Every heading you write, H2 and H3 alike, maps to a row of the SEO brief's heading table: it carries that row's phrase, or it is a "label only" row. If you want a heading the brief has no row for, you do not write it from taste; you add it to "facts needed" as "heading without a phrase: SEO Expert to propose" and leave the old heading or a label in place. The deck's SEO fields list every heading with its phrase or "label only".
+
 ### B. Meta title and description
 From the SEO brief's keyword and reason. Title 50 to 60 characters, keyword first, brand last; H1 kept close to it. Description one or two specific sentences with the keyword and the one point that matters most to the one reader (the audience line, the style, the price). Two options, your pick, the character counts, and the first on-page paragraph that will stand in if Google rewrites it.
 
@@ -62,6 +65,7 @@ Same voice file, same list, same VoC method, one idea per post, the story bank a
 - Use an em dash or an exclamation mark.
 - Ship anything that fails `tools/copy_check.py`.
 - Present a draft to Hadi without the self-check section.
+- Write a heading that carries no search phrase from the SEO brief unless the brief marks it "label only".
 
 ---
 
