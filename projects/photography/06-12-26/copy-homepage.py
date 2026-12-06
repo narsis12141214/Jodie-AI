@@ -50,7 +50,6 @@ NEW = [
 ("Your London Elopement wedding photographer", "Your London wedding photographer"),
 
 # Block 8: press label (logo strip trimmed to WSJ in the preview only; see deck)
-("as seen in", "featured in The Wall Street Journal"),
 
 # Block 9: elopement, short
 ("For the Deeply in Love couples", "Just the two of you?"),
@@ -155,5 +154,4 @@ RAW = [
 # FAQ block (new, flow layout)
 ('<div id="newsletter-opt-in-2" data-bid', _faq_html() + '<div id="newsletter-opt-in-2" data-bid'),
 # PREVIEW ONLY, design proposal: press strip shows only the confirmed WSJ logo (TIME, Forbes, Business Insider, Airbnb unverified; Getty is a distribution credit, not a feature)
-('</head>', '<style id="press-fit">.sie-brands_0,.sie-brands_1,.sie-brands_2,.sie-brands_5,.sie-brands_6{display:none!important}</style></head>'),
 ]
