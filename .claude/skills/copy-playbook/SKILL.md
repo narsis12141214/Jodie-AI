@@ -103,4 +103,5 @@ The site's pages are fixed-position text boxes. New text that is longer or short
 - `node tools/fit_text.js <url> 1440` and `412`: flags OVERFLOW (text taller than its box) and SLACK (box mostly empty). Run the same on the OLD page and diff; fix only what is new.
 - `node tools/fit_blocks.js <url> 1440` and `412`: box-to-box overlaps within a block.
 - `node tools/fit_measure.js <url> sid1,sid2`: exact box and text heights in layout units, for writing CSS corrections (font-size for overflow; `top` for gaps), appended to the page's stylesheet in both media queries, with the stylesheet version bumped in the page.
+- `node tools/fit_links.js <url>`: every link inside page text with its colour and the background behind it; LOW CONTRAST rows are fixed with a CSS rule on that element (`a{color:inherit}`) before shipping. Added after two links on the homepage's dark couples block rendered dark on dark (6 Dec).
 Screenshots of the changed blocks at 1200 and 412 are part of the deck's self-check.

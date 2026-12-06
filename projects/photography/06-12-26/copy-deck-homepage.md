@@ -6,6 +6,12 @@ Module: `06-12-26/copy-homepage.py` (NEW = 80 element swaps; RAW = meta, embed b
 **Ship condition is the SEO brief's (section 8), restated by Hadi's sequence decision: prepared now, shipped when ready; Jodie restates clicks at risk (couples 9 of 28 UK clicks in 90 days) at ship time.**
 
 
+## REVISION 2 (6 Dec)
+our-mission-sticky_1 (venues H3), from Hadi's review: "a chapel" and "the streets around them" mean nothing; he wants Town halls plus a searched phrase for the best wedding places in London. Search Console UK: "wedding photoshoot locations london" 180 impressions/16 months (94 in 90 days), "london wedding photo locations" 53.
+- Option 1 (pick): **Town halls and wedding photoshoot locations in London** (8 words, 52 characters). Exact searched phrase in natural order; traces to the paragraph below (Old Marylebone, Chelsea, Islington, Wembley town halls; Regent's Park portraits).
+- Option 2: Town halls and the best London wedding photo locations (9 words, 54 characters). Matches the secondary phrase and Hadi's "best".
+Old 9 words / 49 characters. Fit: 3 more characters than the line it replaces and "photoshoot" is a long unbreakable word; re-measure the three-line box at 76u before ship. Module updated with Option 1. No banned words, no em dashes.
+
 ## REVISION 1 (6 Dec)
 Supersedes the blocks, facts registers and self-check below wherever they differ. Nothing live; nothing in `27-11-26/rebuild/` changed. Press strip: Jodie had already reverted the preview trim; "as seen in" and every logo stay (Hadi: "I've been featured in all of them"), so brands_7 is no longer swapped.
 

@@ -68,7 +68,7 @@ NEW = [
 
 # Block 11: venues and the real wedding
 ("Eloping in London Where Romance Meets History", "London wedding venues I have photographed"),
-("To elope in London is to let your love unfold", "Town halls, a chapel, and the streets around them"),
+("To elope in London is to let your love unfold", "Town halls and wedding photoshoot locations in London"),
 ("London gives you something most places can", "One wedding stays with me. Tannaz found me on Google, and she didn't know I was Iranian when she first wrote. She married Chris at Old Marylebone Town Hall, with her family flown in from Iran. With the confetti still in the air, she looked at Chris, then across at her family, and laughed. Not a laugh for the camera, the real kind. It was two families meeting, Iranian and British. The portraits afterwards were in Queen Mary's Rose Garden in Regent's Park. <a href=\"/gallery\">See more London wedding photographs</a>. I have also photographed weddings at Chelsea Old Town Hall, Islington Town Hall, Wembley Town Hall and Asylum Chapel. If I haven't worked in a venue before, I visit a few days ahead to see the room and how the light behaves."),
 
 # Block 12: single review, Tannaz & Chris verbatim (REVISION 1)
