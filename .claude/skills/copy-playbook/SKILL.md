@@ -96,3 +96,11 @@ Every correction Hadi gives on copy is added here the same day, with the date, a
 ## 6. Evidence gaps (say so when it matters)
 
 No controlled test isolates "naming the audience in the headline"; it is clarity practice, not a measured lift. No controlled study on pricing visibility versus bookings. Style-word preference data is platform-reported (Pinterest, Zola) with method unstated.
+
+## 7. Layout check before any page ships (added 6 Dec 2026)
+
+The site's pages are fixed-position text boxes. New text that is longer or shorter than the old text breaks the layout in two ways: text taller than its box runs into the next element; text much shorter than its box leaves a gap. Both happened on the homepage on 6 Dec and the box-to-box overlap check missed them. Before any page ships, run from the scratchpad with puppeteer-core installed (node + Chrome):
+- `node tools/fit_text.js <url> 1440` and `412`: flags OVERFLOW (text taller than its box) and SLACK (box mostly empty). Run the same on the OLD page and diff; fix only what is new.
+- `node tools/fit_blocks.js <url> 1440` and `412`: box-to-box overlaps within a block.
+- `node tools/fit_measure.js <url> sid1,sid2`: exact box and text heights in layout units, for writing CSS corrections (font-size for overflow; `top` for gaps), appended to the page's stylesheet in both media queries, with the stylesheet version bumped in the page.
+Screenshots of the changed blocks at 1200 and 412 are part of the deck's self-check.
