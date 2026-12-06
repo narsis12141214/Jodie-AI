@@ -140,3 +140,6 @@ RAW = [
 ('<a href="/elopement-photography-london" target="_self" class="sie-featured-projects-1_5 se"', '<a href="/blog/london-wedding-photographer-how-to-choose-the-right-one-for-your-day-2026-guide/" target="_self" class="sie-featured-projects-1_5 se"'),
 # PREVIEW ONLY, design proposal: press strip shows only the confirmed WSJ logo (TIME, Forbes, Business Insider, Airbnb unverified; Getty is a distribution credit, not a feature)
 ]
+
+# Hadi, 6 Dec: 'almost 8 years' photographing surprise proposals -> 7+
+RAW = RAW + [('<nav class="se-t sie-4-bold-statement_10-text st-m-title st-d-title se-rc">7</nav>', '<nav class="se-t sie-4-bold-statement_10-text st-m-title st-d-title se-rc">7+</nav>')]
