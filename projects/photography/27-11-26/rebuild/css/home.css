@@ -2494,3 +2494,7 @@ html{background-color:rgba(229,227,220,1);}
 .sib-the-process-step-3{position:sticky;top:0}
 .sib-sticky-closed-menu-1{position:fixed;top:0;left:0;width:100%}
 }
+
+/* 6 Dec 2026 fit fixes after the homepage rewrite (Jodie): couples H2 sized to its box; venues paragraph moved up under its shorter heading */
+@media (max-width:767px){.sie-so-what-does-it-mean-to-elope_0-text{font-size:calc(34*var(--u))}.sie-our-mission-sticky_2{top:calc(265*var(--u))}}
+@media (min-width:768px){.sie-so-what-does-it-mean-to-elope_0-text{font-size:calc(56*var(--u))}.sie-our-mission-sticky_2{top:calc(430*var(--u))}}
