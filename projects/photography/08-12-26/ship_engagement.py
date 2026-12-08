@@ -67,8 +67,8 @@ for dp, dn, fn in os.walk(f'{REB}/blog'):
 log.append(f'L7: category tags re-pointed in {len(touched)} files')
 # 5. sitemap
 sp = f'{REB}/sitemap.xml'; sm = open(sp, encoding='utf-8').read()
-for loc in ['https://www.hadiphotographylondon.com/london-engagement-photographer', 'https://www.hadiphotographylondon.com/?']:
-    sm, n = re.subn(r'(<loc>' + loc.replace('.', r'\.').replace('?', '/?') + r'</loc><lastmod>)[^<]*', r'\g<1>2026-12-08', sm); log.append(f'sitemap: {loc} lastmod -> 2026-12-08 ({n})')
+for loc in ['https://www.hadiphotographylondon.com/london-engagement-photographer', 'https://www.hadiphotographylondon.com']:
+    sm, n = re.subn(r'(<loc>' + re.escape(loc) + r'/?</loc><lastmod>)[^<]*', r'\g<1>2026-12-08', sm); log.append(f'sitemap: {loc} lastmod -> 2026-12-08 ({n})')
 for t in touched:
     loc = 'https://www.hadiphotographylondon.com/' + t.replace('index.html', '')
     sm, n = re.subn(r'(<loc>' + re.escape(loc) + r'</loc><lastmod>)[^<]*', r'\g<1>2026-12-08', sm)
