@@ -1,6 +1,6 @@
 # Page brief: engagement page rebuild (`/london-engagement-photographer`)
 
-**GREEN-LIGHT: pending Hadi, 9 Dec**
+**GREEN-LIGHT: pending.** Step 1 answers received from Hadi on 8 Dec 2026 (section 9b, verbatim). Recommendation A approved (Q9). Still awaiting his word: the outline and heading table (section 7), the title pick (section 6), and the four small confirmations listed at the end of 9b.
 
 SEO Expert, Workflow B. Written Tuesday 8 Dec 2026 (late), for Hadi's review on Wednesday 9 Dec. Internal brief, not customer-facing copy: no sentence here is meant for the page. Headings are phrase assignments; the Copywriter writes every word under the Customer-Facing Copy Protocol, after Hadi's Step 1 input (section 9) and his green-light on this outline. Nothing in `27-11-26/rebuild/` was changed and nothing was deployed.
 
@@ -305,7 +305,7 @@ Dropped from the old FAQ: vendors and timeline (a wedding question); guests (old
 
 ## 9. Step 1 input needed from Hadi
 
-Answerable by voice note, in any order. Q1, Q4 and Q5 block the most blocks.
+Answerable by voice note, in any order. Q1, Q4 and Q5 block the most blocks. **Answered 8 Dec 2026: see 9b.** Open after his answers: Q7 (sessions to feature, promised later), Q8 (screenshots, folder not yet in the repo), parts of Q5 (extra time price, more-photograph tiers, permits, printing rights, outfit changes as a page rule).
 
 1. **Who books a couples or engagement session with you?** Where they live, why London, and what the photographs are for (save-the-dates, the wedding website, a trip, an anniversary, just for the two of them). Roughly how the bookings split. Is "save-the-dates and wedding website" a real reason (block 6)?
 2. **What couples say when they enquire, in their words.** Forward three to five recent enquiry emails if you can. The page is written from their phrases, not ours.
@@ -333,6 +333,107 @@ Answerable by voice note, in any order. Q1, Q4 and Q5 block the most blocks.
 
 ---
 
+## 9b. Hadi's Step 1 answers, 8 Dec 2026 (verbatim)
+
+Typed by Hadi from a voice note, pasted into the session at about 14:00 on Tuesday 8 Dec 2026. Reproduced exactly, including the place names that read like transcription errors (resolved below, not here). This is the Step 1 input the Customer-Facing Copy Protocol requires; the Copywriter's VoC file quotes from it and from the enquiry records listed after it.
+
+> **1- Who books a couples or engagement session with you?**
+> Most of my couple photography and engagement photography clients are coming from abroad, and they are people who come to London to celebrate a new chapter in their lives. I've explained it in the London engagement photographer service page: the group of people who basically want to book a couple or engagement session. By the way, I think couples' engagement shoots are literally the same thing. They want the photos for save-the-dates and wedding website. They want the photos just for the two of them. They want the photos as a memory of them travelling to London, as the first place they visited after their engagement. They want the photos to serve as a keepsake for the time they lived in London.
+>
+> For example, there are couples who lived here for a year or two, and now they want to return to their homeland or to their country. They want something beautiful of them together in London for the memory.
+>
+> For those who live here, usually the relationship is important and not the location, because they live here and they visit most of those locations a couple of times a year. For them, it's mainly about them and the engagement ceremony itself. Most of my Londoners, or couples from London, book the engagement shoot for their engagement ceremony. For example, Nikah, which is an Islamic ceremony when they get engaged.
+>
+> To give you an example, Selina, they wanted their engagement photos to be published on their website. If you go back and read her inquiry note, he wanted the photos for their wedding website.
+>
+> **2- What couples say when they enquire, in their words.**
+> You can review the inquiries that I'm sharing with you, but mostly they don't have a clear picture. They know they want beautiful photos. They know they appreciate candid and fun photos. They don't like touristy images. They want the photos to serve as a keepsake of their life in London and to demonstrate their beautiful love story against the London landmarks.
+>
+> **3- The worry about looking awkward:**
+> This is real. Most couples say, "We are awkward in front of the camera. This is our first time we are being pictured, or we are doing a professional photo shoot." In particular, in London, they're worried about the weather as well. What I would always tell them is that even a super professional model feels awkward in front of the camera at the beginning of the shoot, and this is normal. Even I, as a professional photographer, when I'm having my photos taken, I get stressed, and this is absolutely normal.
+>
+> For me, I explain what I do during my sessions. Earlier, I try to make them feel relaxed and break the ice at the beginning of the shoot, and I usually just start with some fun poses and give them a prompt so they feel relaxed.
+>
+> **4- The places you take couples.**
+> Again, I've talked about this in my blog post. London landmarks and locations such as:
+> * Tower Bridge
+> * Westminster
+> * Sandstone District
+> * East Garden
+> * Kew Gardens
+> * Richmond Park
+> * Pergola Gardens
+>
+> In particular, Tower Bridge and Westminster areas around Westminster Bridge are considered the busiest, and St James's Park is considered the busiest as well.
+>
+> When I get an inquiry for those places, I will try to talk to my couple. When we get to crafting or building their timeline for the day, I will walk them through what would be the best places to shoot on that particular day (depending on the time of the year and time of the day that they want to book). Sometimes they're not flexible, and they want to do the shoot during a certain time of day, so this has to be discussed with them.
+>
+> Usually, before or after the shoot, if they have a definitive location, and no matter what, they want to take a picture there. I will try to talk about the time of the shoot in advance because it's very hard and challenging to take photos in the archway that's located right in front of the Big Ben tower, next to Westminster Bridge, during the busy hour or rush hour, or throughout the day. There are usually so many people queuing up there to take a picture. We need to discuss this in advance and make an informed decision to prevent disappointment on the day.
+>
+> **5- What £680 includes. Confirm or correct each line:**
+> Includes up to 90 minutes of photography, and 50 high-quality photos will be delivered (edited photos). Although they get between 300 and 400 photos to choose from, the delivery is going to be 50 images, with the option for them to buy additional photographs. They also get the recommendation, location recommendation, video, consultation calls on what to wear, or any details if they need help with any details regarding their shirt.
+>
+> Shoot is usually covered by 2, 3, 4 nearby locations in one area. They can choose either the Westminster or Tower Bridge area, and we will shoot at as many locations as possible in that area. It's impossible to do a 90-minute shoot in Westminster and Tower Bridge due to the distance between these two places.
+>
+> Yes, after booking, we usually send them a questionnaire form to find out what they want, their hope, and their needs for the session. Then I will provide them with my thoughts and recommendation on what to wear, where to shoot for the session, the locations, and things they need, and if they need any help we will happen on a Zoom call to discuss their need in further detail.
+>
+> To hold the day, they need to pay a 30% margin.
+>
+> And for a couple session, no guest is allowed to join unless they add them in advance. They pay extra for them, but usually engagement sessions are just designed for both of them. If they want to do an engagement session and an engagement ceremony, that's a different matter.
+>
+> **6- Wedding couples:** yes
+>
+> **7-** I've got so many couple sessions to share that I haven't got the chance to prepare their images. I will update you on this later.
+>
+> **8-** I will share screenshots soon.
+>
+> **9-** yes, one page for engagement couples and pre-wedding shoots.
+>
+> **10-** no, it wasn't a couple shoot. It was a portrait shoot, and we can just say "featured in Wall Street Journal."
+>
+> **11-** is the Airbnb still live? That's a portrait session. It's not a couple session.
+>
+> Overall, the planning conversation happens after the booking for engagement and couple shoots. This is because if we want to do the conversation before the booking, so many people want to know about the location, the dress, and everything. They may not even be ready to go ahead to secure the date, so that would be an absolute waste of time. I would always avoid doing that.
+>
+> When the weather is not suitable for photography, we offer an alternative date or a later time on the same day.
+>
+> I've dropped all the screenshots into 'screenshots' folder in the repo.
+
+### What the answers settle (Jodie's read, 8 Dec)
+
+| Answer | Settles | Blocks it unblocks |
+|---|---|---|
+| Q1 | Who books: mostly couples from abroad marking a new chapter; the photographs are for save-the-dates and the wedding website, for the two of them, as the record of London as the first place after the engagement, or as the keepsake of a year or two lived here before going home. Londoners book for the engagement ceremony itself (Nikah given as the example): for them it is the relationship, not the places. Block 6 (save-the-dates and website) is a real reason: keep it. "Engagement shoot" and "couples shoot" are the same session. | 1, 2, 4, 5, 6, 8, 10 |
+| Q2 | Their words: beautiful photos; candid and fun; not touristy; a keepsake of their life in London; their love story against the London landmarks. Enquiry records to quote from are listed below. | 2, 4, 10, 16 |
+| Q3 | The worry, verbatim: "We are awkward in front of the camera. This is our first time being pictured / doing a professional photo shoot." Plus the weather. Hadi's reassurance: a professional model feels the same at the start; he does himself when photographed. First minutes: he breaks the ice and starts with fun poses and a prompt. The Copywriter shows the first minutes as a scene and keeps the word "prompt" off the page (ledger 12 June, 6 Dec). | 16, 17 step 02, FAQ 2 |
+| Q4 | Places on record from Hadi: Tower Bridge, Westminster, Kew Gardens, Richmond Park, and two names to confirm (below). Busiest: Tower Bridge, the Westminster Bridge area, St James's Park. The archway opposite Big Ben by Westminster Bridge has people queuing to take a picture through the day, so the time is agreed in advance. Timing is built with the couple when the day's plan is made, by season and hour, and some couples are not flexible on the hour. | 9, 17 step 03, FAQ 1, FAQ 9 |
+| Q5 | Up to 90 minutes of photography (supersedes "60 to 90" and the 90-minute minimum). 50 edited photographs, chosen from 300 to 400 proofs; more can be bought. Location recommendations and advice on what to wear. Two to four nearby places in one area (Westminster area or Tower Bridge area; the two cannot be done in one 90-minute session). After booking: the questionnaire, then Hadi's recommendations (what to wear, where, which places, details), then a Zoom call if they want more. 30% deposit holds the date. No guests unless added in advance at an extra charge; an engagement ceremony is a different booking. Bad weather: another date, or a later time the same day. Not answered: extra time price, the more-photograph tiers, permits, printing rights, outfit changes as a rule, travel charge beyond central London. | 13, 15, 17, 19, 22, 23, 24, FAQ 4, 7, 8, 9 |
+| Q6 | Yes, wedding couples get a pre-wedding shoot in the top collections (canonical: The Glow and The Odyssey). Which live pricing-page collections carry it is still to confirm (see register). | FAQ 10 |
+| Q7 | Sessions to feature: later. The Copywriter uses the public story-bank reviews and marks featured-session names as needed. | 11, 14 (names) |
+| Q8 | Screenshots: the 'screenshots' folder is not in the repo as of 14:10 (searched the repo, Desktop, Downloads, Documents). Not blocking the Copywriter; it was for the competitor read. | none |
+| Q9 | One page for engagement, couples and pre-wedding. **Recommendation A approved.** | 5, FAQ 6 |
+| Q10 | WSJ was a portrait shoot. The page says only "featured in The Wall Street Journal". | 13, 21 |
+| Q11 | Airbnb listing is live (checked 8 Dec 14:15: title "Photoshoot in London secret corners by Hadi, 5.0", figures of £100 and £500 per guest on the page). A portrait session, not couples, so no price comparison on this page. | none |
+| Closing | Planning conversation only after booking, for the reason given: before booking, people ask about the location and the dress without being ready to secure the date. Confirms the 21 Sept and 25 Aug rules for this page. | 17, 19, FAQ 9 |
+
+### Enquiry records for the VoC file (the couples' own words, on file)
+
+- Selina and Marli, 22 Aug 2026: `22-08-26/email-selina-inquiry-reply.md` header (vision: glamorous black and white for their wedding site, "In the Mood for Love"); questionnaire answers in `08-09-26/email-selina-session-plan.md`; the reschedule note on heat in `02-09-26/email-selina-reschedule.md`.
+- Michael and Carly, 4 Sept 2026: `04-09-26/email-michael-carly-inquiry-reply.md` header (Orlando; "soft launch"; first light for crowd-free streets; landmarks, British streets and a park; candids plus polished portraits; new to couples photography; four questions: availability, pricing, image count, turnaround).
+- Kanaka and Prashant, 12 Aug 2026: `12-08-26/email-kanaka-inquiry-reply.md` ("Greenwich is where we first met... so want to do the photo shoot there"; "casual, relaxed, natural, easygoing"); the price pushback in `email-kanaka-pushback-reply.md`.
+- Arijit and Raima, 21 Sept 2026: `21-09-26/email-arijit-raima-inquiry-reply.md` (Jersey City; pre-wedding shoot while visiting; "the first time you met is still the best memory").
+- Samantha and Tony, 18 and 24 July 2026: `24-07-26/email-samantha-followup.md` (Miami; landmarks; "the day we met").
+- Hedy and Omid, 2 June 2026: session log (San Francisco; Hedy studied in London where they started dating).
+- Reviews from couples sessions: story bank L267-321 catalogue; Klaudia and Ivan ("incredibly easy and fun", on the page now); Darshan and Akshata (on the page now); #8 L278 ("I felt as if we were simply being ourselves in front of his lens").
+
+### Still open before the Copywriter is dispatched
+
+1. **Green-light on the outline** (section 7 heading table and FAQ list): approve as is, or name the rows to change.
+2. **Title:** A `London Engagement Photographer, Couples Photoshoots | Hadi` (the brief's pick) or B `London Engagement Photographer, Documentary in Style | Hadi`.
+3. **Two place names from Q4 to confirm:** "Sandstone District" and "East Garden" read like "St Dunstan in the East" (one place, number 22 in the locations post); "Pergola Gardens" like "Hill Gardens and Pergola" (number 17). The Copywriter names only the places Hadi confirms.
+4. **One word from Q5:** "video, consultation calls on what to wear" is read as "video consultation calls" (the Zoom call after booking). If "video" meant a deliverable, say so.
+5. **More photographs:** keep the 16 Oct card for couples sessions too (100 for £400, 200 for £650) with the smaller tier the 27 Nov decision requires (50 for £250 was the original ladder), or give the couples-session figures. Until then FAQ 8 says more can be bought and names no price.
+
 ## 10. Facts register
 
 Every price, inclusion and condition the page may state. Anything marked **needed from Hadi** blocks the block that uses it (Copy Playbook gate 8).
@@ -340,34 +441,37 @@ Every price, inclusion and condition the page may state. Anything marked **neede
 | Fact | Status | Source |
 |---|---|---|
 | Couples, engagement and pre-wedding sessions from £680 | confirmed | canonical `presence-method-packages.md` L191 ("Pre-wedding shoot (60-90 min) £680 standalone"); decisions.md 5 Dec (prices on own service pages); sent email 4 Sept (`04-09-26/email-michael-carly-inquiry-reply.md`) |
-| 60 to 90 minutes | **needed from Hadi** (conflict) | canonical L191 and 4 Sept email say 60 to 90; session log L138 (12 Aug) records a 90-minute minimum held with Kanaka |
-| Two or three locations | confirmed by a sent email; Hadi to restate | 4 Sept email |
-| 50 edited photographs | confirmed by a sent email; **not in the canonical file** | 4 Sept email; decisions.md 16 Oct ("included image counts (50 for couples...) still need writing into" the canonical file) |
+| Up to 90 minutes of photography | confirmed | Hadi, 8 Dec 2026 (9b, Q5): "Includes up to 90 minutes of photography". Supersedes "60 to 90" (canonical L191, 4 Sept email) and the 90-minute minimum held with Kanaka (12 Aug) |
+| Two to four nearby places in one area; the couple chooses the Westminster area or the Tower Bridge area; the two cannot be done in one 90-minute session | confirmed | Hadi, 8 Dec (9b, Q5) |
+| 50 edited photographs, chosen from 300 to 400 proofs; more can be bought | confirmed | Hadi, 8 Dec (9b, Q5); 4 Sept email. Still not in the canonical file (decisions.md 16 Oct) |
 | Proof gallery in 2 to 3 days; final gallery within two weeks of selection; one proof gallery and one final gallery, no partial delivery | confirmed | decisions.md 23 Aug (atomic delivery); 4 Sept email |
 | Style and outfit guide | confirmed | canonical L193 ("Included all tiers"); 4 Sept email |
 | Planning after booking: the questionnaire first, then the plan | confirmed | decisions.md 25 Aug |
-| A planning conversation as well | **needed from Hadi** | 4 Sept email says "a planning conversation beforehand"; decisions 25 Aug say a planning call is not a default step |
+| After booking: the questionnaire, then Hadi's recommendations (what to wear, where, which places, details), then a Zoom call if the couple wants more. Never before booking | confirmed | Hadi, 8 Dec (9b, Q5 and closing note); decisions 25 Aug, 21 Sept |
 | No call before booking; the next step is the date | confirmed | decisions.md 21 Sept; CLAUDE.md non-negotiables |
 | 48-hour weather check and exact start time | confirmed (process) | decisions.md 25 Aug flow |
-| Bad-weather terms (reschedule, cost) | **needed from Hadi** | old FAQ text only |
-| Deposit or full payment for a couples session | **needed from Hadi** | Selina "signed + paid" (session log 24-25 Aug); weddings 30% (Steva) |
-| One look per 90 minutes; an outfit change costs 15 to 20 minutes | Hadi's counsel to Selina; confirm as page policy | session log L100 (23 Aug) |
-| Extending the session, price | **needed from Hadi** | 4 Sept email: "I will price it for you properly" |
-| More photographs: 100 more £400, 200 more £650, plus a smaller tier | **needed from Hadi** for couples sessions | decisions.md 16 Oct, 27 Nov |
+| Bad weather: an alternative date, or a later time the same day | confirmed | Hadi, 8 Dec (9b, closing note). No charge stated; the Copywriter does not state one |
+| 30% deposit holds the date | confirmed | Hadi, 8 Dec (9b, Q5): "To hold the day, they need to pay a 30% margin" |
+| One look per 90 minutes; an outfit change costs 15 to 20 minutes | Hadi's counsel to Selina; not answered 8 Dec, so not a page rule (FAQ 3 may say one outfit suits 90 minutes only if Hadi confirms) | session log L100 (23 Aug) |
+| Extending the session, price | **needed from Hadi** (not answered 8 Dec); block 24 says extra time can be added and names no price | 4 Sept email: "I will price it for you properly" |
+| More photographs can be bought | option confirmed (Hadi, 8 Dec, Q5); the tiers for couples sessions and the smaller tier **needed from Hadi** (9b open item 5); FAQ 8 names no price until then | decisions.md 16 Oct, 27 Nov |
 | Printing rights | **needed from Hadi** | old page; canonical lists "personal printing rights" on collections; the Selina "Your Photographs" clause (24 Aug) |
-| Guests allowed | **needed from Hadi** | old FAQ ("Nope") |
-| Travel area | **needed from Hadi** | none |
-| Permits help | **needed from Hadi** | old page and FAQ only |
-| Album design, retouching list, drone, sneak peek, make-up and transport | **needed from Hadi; out unless confirmed** | old page only. Canonical: albums are an add-on (L164); the 48-hour sneak peek is an add-on outside Glow and Odyssey (L182); drone only where the law allows, not central London (elopement brief) |
-| Pre-wedding shoot included in the full-day and destination collections | confirmed in canonical; names **needed from Hadi** | canonical L81, L111; customer-facing word is "collections" (banned-words.md) |
+| No guests at a couples session unless added in advance, at an extra charge; an engagement ceremony is a different booking | confirmed | Hadi, 8 Dec (9b, Q5) |
+| Session area: one area per session (Westminster area or Tower Bridge area named; Kew Gardens, Richmond Park and the Hampstead pergola also on his list, Q4). Any travel charge beyond central London | area confirmed; charge **needed from Hadi** (not answered) | Hadi, 8 Dec (9b, Q4, Q5) |
+| Permits help | **needed from Hadi** (not answered 8 Dec); FAQ 5 blocked until answered | old page and FAQ only |
+| Album design, retouching list, drone, sneak peek, make-up and transport | not confirmed on 8 Dec: **OUT** | old page only. Canonical: albums are an add-on (L164); the 48-hour sneak peek is an add-on outside Glow and Odyssey (L182); drone only where the law allows, not central London (elopement brief) |
+| Pre-wedding shoot included for wedding couples in the top collections | confirmed (Hadi, 8 Dec, Q6: "yes"); canonical names The Glow and The Odyssey, but the live pricing page lists London £1,400, UK £3,200, destination £4,200 (decisions 5 Dec), so FAQ 10 says "included in my larger wedding collections" and links to the homepage without naming one until Hadi names which live collections carry it | canonical L81, L111; customer-facing word is "collections" (banned-words.md) |
 | Over 550 five-star reviews across platforms (GBP shows 98) | confirmed | decisions.md 5 Dec |
 | Twenty years as a photojournalist | confirmed | prep-homepage-brief "Settled (Hadi, 6 Dec, later)" |
 | Ten years photographing London | confirmed | brand foundation Specialty, locked 1 June (decisions.md) |
-| Featured in The Wall Street Journal, 26 Jan 2023 | confirmed | `24-08-26/press-assets.md`; Hadi confirmed (prep-homepage-brief, 6 Dec) |
+| Featured in The Wall Street Journal, 26 Jan 2023 | confirmed; it was a portrait shoot, not a couples session, so the page says only "featured in The Wall Street Journal" | `24-08-26/press-assets.md`; Hadi, 6 Dec and 8 Dec (9b, Q10) |
 | Tower Bridge area: rush hour at 6:45; afternoon into golden hour better there | Hadi's words | quality-log.md L48 (4 Sept) |
 | Westminster and South Bank, Saturday early evening: very busy | Hadi's words | current-priorities.md L257 (14 Sept block) |
-| Any other place, crowd level or time of day | **needed from Hadi** | none; never from a competitor page |
-| Video | wording locked | canonical L151-154: "some of my collections include short reels and highlights"; full video via trusted videomakers, details in planning |
+| Places Hadi names: Tower Bridge, Westminster, Kew Gardens, Richmond Park; two more pending confirmation (St Dunstan in the East? Hill Gardens and Pergola?). Busiest: Tower Bridge, the Westminster Bridge area, St James's Park. The archway opposite Big Ben by Westminster Bridge has people queuing through the day, so the time is agreed in advance. Best places chosen with the couple by season and hour | Hadi's words, 8 Dec (9b, Q4); the two unconfirmed names stay off the page | 9b, Q4 |
+| Who books and why: mostly from abroad, marking a new chapter; save-the-dates and the wedding website; just for the two of them; London as the first place after the engagement; a keepsake of a year or two lived here; Londoners for the engagement ceremony itself (Nikah as the example) | confirmed | Hadi, 8 Dec (9b, Q1) |
+| The awkward worry, in couples' words: "We are awkward in front of the camera. This is our first time being pictured / doing a professional photo shoot"; weather worry too | confirmed (verbatim as reported by Hadi) | Hadi, 8 Dec (9b, Q3) |
+| Airbnb Services listing live, a portrait session (not couples), 5.0 | checked 8 Dec | https://www.airbnb.co.uk/services/521391 ; Hadi, 8 Dec (9b, Q11) |
+| Video | wording locked; Q5's "video, consultation calls" is read as video (Zoom) consultation calls after booking, not a video deliverable (9b open item 4) | canonical L151-154: "some of my collections include short reels and highlights"; full video via trusted videomakers, details in planning |
 | Payment plans | not for this page | canonical L221 |
 | £650 | never on the page | a one-off community test (15 June), not a price |
 | "Grace collection" | not on the page until defined | used with Selina; not in the canonical file |
@@ -375,6 +479,8 @@ Every price, inclusion and condition the page may state. Anything marked **neede
 ---
 
 ## Recommendations (the two decisions this brief needs)
+
+**Recommendation A: APPROVED by Hadi, 8 Dec 2026 (9b, Q9: "yes, one page for engagement couples and pre-wedding shoots"). Recommendation B: not yet addressed; stands as the plan.**
 
 ```
 RECOMMENDATION A: Keep engagement, pre-wedding and couples sessions on this one page, with "pre-wedding photoshoot London" carried by its own H2 (block 5) and FAQ 6, and the pre-wedding blog post kept for the informational "why do one" searches.
