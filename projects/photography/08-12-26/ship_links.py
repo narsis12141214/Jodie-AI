@@ -48,7 +48,7 @@ p = f'{REB}/blog/index.html'
 edit(p, [('London Couple Photographer', T, 3)])
 
 # L6 Anne post: opening paragraph, title A everywhere (case and dash variants), description in three places, keywords
-ANNE_TITLE = 'Old Royal Naval College Photoshoot: Anne, from the Netherlands'   # Hadi may switch to B: 'Anne at the Old Royal Naval College, Greenwich'
+ANNE_TITLE = 'Old Royal Naval College Photoshoot: Anne'   # Hadi, 8 Dec evening: A without 'from the Netherlands'
 ANNE_DESC = 'Anne and her partner booked from the Netherlands in 2019. COVID moved the date more than once, then the session went ahead at the Old Royal Naval College.'
 p = f'{REB}/blog/london-couple-engagement-photoshoot-anne/index.html'
 s = open(p, encoding='utf-8').read()
