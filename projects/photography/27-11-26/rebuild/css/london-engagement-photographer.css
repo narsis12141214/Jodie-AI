@@ -3058,3 +3058,6 @@ html{background-color:rgba(213,205,183,1);}
 .sie-couples-celebrating-anniversary-milestone_0{height:calc(295*var(--u))} /* dark panel: the paragraph is 116px shorter at 412 */
 .sib-couples-celebrating-anniversary-milestone{height:calc(611*var(--u))}
 }
+
+/* 8 Dec 2026 desktop (Jodie): the quote attribution sat 59px lower than before the rewrite */
+@media (min-width:768px){.sie-large-quote_1{top:calc(233*var(--u))}}
