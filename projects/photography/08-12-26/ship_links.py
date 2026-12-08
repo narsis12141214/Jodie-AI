@@ -36,7 +36,7 @@ assert s.count(old_desc) == 3, s.count(old_desc)
 s = s.replace(old_desc, D)
 assert s.count('"keywords":"London Couple Photographer"') + s.count('"keywords": "London Couple Photographer"') == 1
 s = s.replace('"keywords":"London Couple Photographer"', '"keywords":"anniversary photoshoot, Hampstead Pergola"').replace('"keywords": "London Couple Photographer"', '"keywords": "anniversary photoshoot, Hampstead Pergola"')
-n_title = s.count('London Couple Photographer'); assert n_title == 9, n_title   # 10 listed in the deck minus the keywords value
+n_title = s.count('London Couple Photographer'); assert n_title == 8, n_title   # title, og:title, breadcrumb, WebPage name, headline, BlogPosting name, H1, comment-form field
 s = s.replace('London Couple Photographer', T)
 old5 = '<p>As a London couple and engagement photographer, I have a huge passion for capturing love stories. With every click of the camera, Roger and Yana&#8217;s love shone brighter than the autumn sun.</p>'
 new5 = '<p>Most couples who book me as a <a href="/london-engagement-photographer">London engagement photographer</a> come to mark a new chapter. For Yana and Roger, the chapter was their seventh year together, and Yana wanted it photographed. With every click of the camera, Roger and Yana&#8217;s love shone brighter than the autumn sun.</p>'
