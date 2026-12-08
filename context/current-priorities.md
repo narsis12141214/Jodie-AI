@@ -1,9 +1,30 @@
 # Current Priorities
 
-Last updated: 2026-12-05 (Saturday close-out)
+Last updated: 2026-12-08 (Tuesday, late)
 Note: Window 3 targets still not formally set. Window 2 never got a final read.
 
-## MONDAY 7 DECEMBER
+## WEDNESDAY 9 DECEMBER
+
+**State at Tuesday close (8 Dec, late):** Google holds the 6 Dec versions of both pages (elopement page crawled 7 Dec 21:18, indexed, canonical itself; homepage proven by the brand-search snippet). Hadi's phone checks and screenshots are on file (`projects/photography/08-12-26/serp-snapshot-8-dec.md`). Two SEO Expert reports: `08-12-26/serp-check-8-dec.md` (snippet correct, "Hadi photography" brand title correct and from the footer link text, image strip was Google's pick) and `08-12-26/cannibalisation-audit-8-dec.md` (9 flags, 4 real; worst is couples/engagement/pre-wedding split across the homepage, the engagement page and three posts; "documentary wedding photographer london" is NOT cannibalisation: 48 impressions in 16 months, 7 in 90 days, UK, all to the homepage; ranking-strength problem; judge 6 Mar 2027). Section 7b reads Hadi's results pages: a Business Profile card sits inside the AI Overview on the documentary query (Kristian Leven, 148 reviews; ours 98, newest May); three venue pages rank for the elopement query, two of them one-wedding posts.
+
+**Shipped 8 Dec:** elopement page preferred images set to Hadi's picks (3at3km lead, 5o2ktn, 9hktga, t7xaxs, 1grh8k; `27-11-26/tools/preferred_image.py` now covers both pages, re-run after schema_fix.py); wedding guide labels synced to its live title (schema headline, schema names, blog-index cards, comment-form title); four proposal links re-pointed (engagement card to the proposal page; proposal page "London proposal photographer" unlinked, "How to plan your London proposal" to the guide; the guide's CTA to the proposal page). IndexNow pinged. `tools/seo_data.py` gained `--fresh` and the 5 Dec anomaly.
+
+**In flight overnight:** the SEO Expert is writing the engagement page brief, `projects/photography/09-12-26/prep-engagement-page.md/.html` (keyword table, R1 link package, intent, competitor read, meta, H1 test, outline mapped to the page's elements, measurement, Step 1 list, facts register). **Open with it: Hadi reviews the outline and green-lights or corrects.**
+
+**Order for the week (SEO Expert 7b, approved by Hadi 8 Dec "ok, let's do it"):**
+1. **GBP, Hadi, this week, ~30 min:** Product or Update linking to the elopement page; "Documentary wedding photography" service when Edit services unlocks; first review ask (Selina), then every delivery email; photos a few a week towards 100+. The only lever that reaches the Business Profile card inside the AI Overview.
+2. **Engagement page:** brief (overnight) → Hadi's Step 1 words (voice note: who books, what they say, the camera-shy worry in his words, the places with crowds and timing, what £680 includes, two or three real sessions, screenshots of "london engagement photographer" and "couples photoshoot london" pages 1 to 2, whether pre-wedding and engagement stay one page) → Copywriter deck + preview → fit checks → sign-off → ship with the link package, 16 to 18 Dec (or 5 Jan if input slips past 14 Dec).
+3. **Old Marylebone, alongside, not after:** a real-wedding POST about Tannaz and Chris (not a service-style venue page; one wedding there; title carries the venue, not a primary phrase). Starts when Hadi's photos land; needs his account of the day. SEO Expert brief first.
+4. **Authority list by 18 Dec** (SEO Expert): Peerspace's "Best Elopement Photographers in London" list first, wedding awards, venues and suppliers Hadi has worked with, publications that take real weddings, journalist platforms; WSJ piece visible on About and GBP. Hadi sends the first five asks before Christmas.
+5. **Copywriter, with the engagement round:** the wedding guide's meta description loses the "London Wedding Photographer" phrase; two anchors on the micro-wedding post; Gallery and About meta descriptions (retired words); elopement FAQ additions once Hadi answers "Do I need a photographer for an elopement?" and "Is eloping legal in the UK?" in his words.
+
+**Watch:** 16 Dec first readable post-ship week (`page-groups --page / --days 28 --fresh`; `cannibal` on the wedding primaries and the two elopement primaries, UK). 6 Jan: elopement handover, locations-post duplicate (C4), venues heading (C7). 6 Mar 2027: judge both pages. Not now: pricing page title decision (C8), homepage couples H2, any meta rewrite below position 10.
+
+**Deferred, unchanged:** homepage alts saying "elopement" (34); homepage FAQ held for a layout slot; About "My Story" old wording (January, with the WSJ line); voice file PROPOSED rows; Notion push unavailable.
+
+---
+
+## MONDAY 7 DECEMBER (SUPERSEDED)
 
 **State at Sunday close (6 Dec, late):** both rewritten pages are LIVE and indexed-requested: the elopement page (6 Dec evening) and the homepage (6 Dec late evening, documentary London wedding photographer). Hadi requested indexing for the elopement page, the homepage and the wedding guide. Later the same night: the couples-block links fixed (dark on dark), two layout faults fixed (couples H2, venues gap), venues heading "Town halls and wedding photoshoot locations in London", four elopement headings given their search phrases (incl. "Also your London elopement planner", a positioning decision), Portfolio menu opens on hover. Tools added: tools/fit_text.js, fit_blocks.js, fit_measure.js, fit_links.js (pre-ship layout and link-contrast checks, now in the Copy Playbook section 7). Agents: handoff rule, every heading carries a phrase or is "label only".
 

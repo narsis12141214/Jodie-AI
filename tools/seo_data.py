@@ -22,8 +22,10 @@ import google_data as g
 
 SITE = g.GSC_SITE.rstrip('/')
 MIN_IMP_PER_WEEK = 10  # playbook gate 2: under ~10 impressions/week a position is noise
+FRESH = False  # --fresh: window ends yesterday and includes Google's preliminary (dataState=all) rows; added 8 Dec 2026
 
 def window(days, end_offset=3):
+    if FRESH: end_offset = 1
     end = dt.date.today() - dt.timedelta(days=end_offset)
     return end - dt.timedelta(days=days - 1), end
 
@@ -32,6 +34,7 @@ def fetch(s, start, end, dims, country=None, extra_filters=None, limit=25000):
     if country and country != 'all':
         filters.append({"dimension": "country", "operator": "equals", "expression": country})
     body = {"startDate": str(start), "endDate": str(end), "dimensions": dims, "rowLimit": limit}
+    if FRESH: body["dataState"] = "all"
     if filters:
         body["dimensionFilterGroups"] = [{"filters": filters}]
     return g.gsc(s, body).get('rows', [])
@@ -44,6 +47,7 @@ ANOMALIES = [  # Google Search Console data anomalies page (support.google.com/w
     (dt.date(2025, 9, 10), dt.date(2025, 9, 20), "num=100 removal: deep-page bot impressions vanished, positions 'improved' with no ranking change"),
     (dt.date(2026, 5, 7), dt.date(2026, 5, 7), "FAQ rich results withdrawn, FAQ impressions drop from here"),
     (dt.date(2026, 11, 9), dt.date(2026, 11, 11), "Generative AI in Search impressions under-logged (Google logging error, listed 6 Dec 2026 check); AI-feature impressions count in web totals, so treat these three days' impressions as possibly low"),
+    (dt.date(2026, 12, 5), dt.date(2026, 12, 5), "Search Console reclassified branded queries; affects its own branded-query FILTER only (this tool's regex filters are unaffected), Search itself unaffected (anomalies page, checked 8 Dec 2026)"),
 ]
 
 def anomaly_note(start, end):
@@ -52,7 +56,8 @@ def anomaly_note(start, end):
 
 def label(start, end, country):
     return (f"{start} to {end} ({(end - start).days + 1} days), country={country.upper() if country != 'all' else 'ALL'}, search type=web. "
-            f"'Position' = average topmost position per impression; image packs and AI Overview citations count as position 1" + anomaly_note(start, end) + ".")
+            f"'Position' = average topmost position per impression; image packs and AI Overview citations count as position 1" + anomaly_note(start, end)
+            + (". FRESH DATA: includes Google's preliminary rows for the last 1 to 2 days, which can still change" if FRESH else "") + ".")
 
 def pos_str(imp, pos, threshold):
     if imp < threshold:
@@ -188,7 +193,9 @@ def main():
     p.add_argument('--min-imp', type=int, default=0); p.add_argument('--limit', type=int, default=40)
     p.add_argument('--page'); p.add_argument('--query'); p.add_argument('--months', type=int, default=16)
     p.add_argument('--lo', type=float, default=8); p.add_argument('--hi', type=float, default=20); p.add_argument('--yoy', action='store_true')
+    p.add_argument('--fresh', action='store_true', help='end yesterday, include preliminary data (labelled)')
     a = p.parse_args()
+    if a.fresh: globals()["FRESH"] = True
     if a.days is None: a.days = 28 if a.cmd in ('compare', 'ga-landing') else 90
     if a.cmd == 'cannibal' and not a.match: p.error('cannibal needs --match')
     if a.cmd == 'page-groups' and not a.page: p.error('page-groups needs --page')
