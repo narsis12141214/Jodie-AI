@@ -10,7 +10,7 @@ Destination for every link: `/london-engagement-photographer`. Its new H1: "Docu
 | L3 | couples guide | one new paragraph at the end of section 3 | couples photographer in London | ready |
 | L4 | pre-wedding post | one new paragraph after the standalone-session paragraph (plus an optional two-word fact fix, L4b) | pre-wedding photographer in London | ready |
 | L5 | Yana and Roger post | new title (two options), new meta description, one sentence replaced to carry the link | London engagement photographer | ready, title needs Hadi's pick |
-| L6 | Anne post | none | couple photoshoot in London | BLOCKED: the post has no words of its own and no facts on file |
+| L6 | Anne post | one new opening paragraph, a retitle (two options), a meta description where there is none | couple photoshoot in London | ready (facts from Hadi, 8 Dec ~18:00), title needs Hadi's pick |
 
 ---
 
@@ -53,9 +53,9 @@ keyword: none on purpose (the place, "Hampstead Pergola", and "anniversary shoot
 
 | Item | Value |
 |---|---|
-| Links added | 3 in-body links to `/london-engagement-photographer` (L3, L4, L5); 0 for L6 |
-| Anchors | "couples photographer in London" (L3), "pre-wedding photographer in London" (L4), "London engagement photographer" (L5). Each shares "London" and "Photographer" with the destination H1 and matches the destination title's two halves (engagement; couples). 18 May rule met: every anchor sits on a sentence written to carry it, none on a nearby word |
-| Headings | none added or changed, except the L5 H1 (above) |
+| Links added | 4 in-body links to `/london-engagement-photographer` (L3, L4, L5, L6) |
+| Anchors | "couples photographer in London" (L3), "pre-wedding photographer in London" (L4), "London engagement photographer" (L5), "couple photoshoot in London" (L6). L3 to L5 share "London" and "Photographer" with the destination H1; L6 shares "London" and carries the destination title's "Couples Photoshoots" half and the post's own category tag. All match the destination title's two halves (engagement; couples). 18 May rule met: every anchor sits on a sentence written to carry it, none on a nearby word |
+| Headings | none added or changed, except the L5 and L6 H1s (retitles; neither carries a primary phrase, by design) |
 | L5 title tag, H1, og:title, schema headline | the same text (options below) |
 | L5 meta description | rewritten, 152 characters (below); the old one repeats the old title |
 
@@ -176,13 +176,73 @@ New:
 
 **Flag, not changed (outside the brief):** the post's H2 is "A romantic couple Photoshoot in London" followed by an en dash and "Yana & Roger". After the retitle it still carries "couple photoshoot in London", the engagement page's secondary phrase, inside a heading. The SEO Expert decides whether it becomes "label only" (for example "Yana and Roger, autumn at the Pergola"); I have not written it because the brief gives it no row.
 
-### L6. Anne post: BLOCKED
+### L6. Anne post (unblocked 8 Dec, evening)
 
-File: `.../blog/london-couple-engagement-photoshoot-anne/index.html`
+File: `.../blog/london-couple-engagement-photoshoot-anne/index.html` (URL stays; the slug is not touched).
 
-The post has **no words of its own**: after "filed under" the body is 15 gallery blocks (31 photographs, all with filename alt text) and no paragraph. The "about 40 words" in the brief are the shared sidebar, cards and footer. Its meta description is empty. There is no existing sentence to carry "couple photoshoot in London", and a new sentence would need facts I do not have. Writing one from the title alone would be the invented-fact failure (audit root cause 6).
+Hadi's facts, verbatim, 8 Dec about 18:00: "the photoshoot happened in Old Royal Naval College, it was a couple shoot to celebrate their love. They came from the Netherlands. They had to change their shoot day a couple of times due to COVID restrictions. She initially booked the session in 2019, then COVID hit, and they had to reschedule."
 
-To unblock, Hadi gives two facts in one line: **where in London the session was, and what it was for** (engagement, anniversary, a visit). With those, the deck adds one opening sentence, for example in the form "[Place], [season]: Anne and [partner]'s couple photoshoot in London, [reason]." plus a matching meta description, since the empty one is also a gap. Until then, L6 is skipped; it is optional in the brief.
+What the post is: a couples session, not an engagement. The current title, H1 and schema call it "London Couple Engagement Photoshoot", which is both untrue to the session and the engagement page's own territory. Hence the retitle below.
+
+#### L6a. The opening paragraph (the post's first words of its own)
+
+Where: inside the post body text element `sie-post-content-area_1-text` (the flowing WordPress area that holds the 15 galleries). There is no empty text element to reuse; the element's first child is the first gallery. Insert the new `<p>` immediately after the element's opening tag and BEFORE the first gallery. Exact match (raw HTML, occurs once in the file; the `\n` is a literal newline):
+
+```
+se-wpt-pc">\n<figure class="wp-block-gallery alignwide columns-1 is-cropped wp-block-gallery-1 
+```
+
+Replace with:
+
+```
+se-wpt-pc">\n<p>Anne first booked this <a href="/london-engagement-photographer">couple photoshoot in London</a> in 2019: she and her partner were coming over from the Netherlands to celebrate their love. Then COVID hit, and restrictions moved the date more than once. When it could finally go ahead, I photographed the two of them at the Old Royal Naval College in Greenwich.</p>\n<figure class="wp-block-gallery alignwide columns-1 is-cropped wp-block-gallery-1 
+```
+
+So it sits below the featured image (`sie-post-content-area_0`) and above gallery 1 of 15.
+
+- Anchor: "couple photoshoot in London". Href: `/london-engagement-photographer`. Matches the post's own category tag ("couple photoshoot", already linked to the same page in the sidebar) and the destination title's second half.
+- Word count: post body 0 to 55 words (three sentences: 24, 11, 20).
+- Fit note: flowing text area, not a fixed box; about five lines at 412. Run `fit_text.js` on the post at 1440 and 412 as a precaution, and `fit_links.js` for the anchor's contrast. No apostrophe or ampersand, so no entities needed.
+- Rationale: told plainly in Hadi's order (booked in 2019, COVID, moved more than once, then the session). The only first person is "I photographed", which is what happened. Nothing is said about the college itself (no light, crowds, access or best time), since Hadi stated none. No partner name (not given); "her partner" follows Hadi's "She initially booked". "celebrate their love" is Hadi's phrase. Because the meta description was empty, this paragraph is also what Google will show as the snippet, so it leads with the place-and-why facts.
+- Trace: Hadi 8 Dec ~18:00 (all facts); brief §3 L6 (anchor, destination); 18 May anchor rule; post sidebar category tag.
+
+#### L6b. Title (title tag, H1, og:title, schema headline and names: same text)
+
+| Option | Text | Characters |
+|---|---|---|
+| **A (my pick)** | Old Royal Naval College Photoshoot: Anne, from the Netherlands | 62 |
+| B | Anne at the Old Royal Naval College, Greenwich | 46 |
+
+Why A: it leads with the venue phrase someone would type ("Old Royal Naval College photoshoot"), then the couple and where they came from; it carries no engagement or couples phrase, so the post stops competing with `/london-engagement-photographer` (same treatment as L5). 62 is inside Maddie's range and 2 over the canon's 60. B is shorter and calmer, with Greenwich in it, but has no search term beyond the place name. Neither carries a retired word; no apostrophe or ampersand, so no escaping in the schema. Cross-out test: no other photographer's name fits "Anne, from the Netherlands".
+Trace: Hadi 8 Dec (place, Netherlands); brief §3 L6; canon 2b (title length).
+
+Retired by this change: "London Couple Engagement Photoshoot" (inaccurate: it was a couples session; and the engagement page's phrase) and the old " - Anne" hyphen format.
+
+**Every place the old title appears (8 Dec retitle rule).** Searched the whole rebuild; the string "London couple engagement photoshoot" (any case) appears in two files only, plus the slug in `sitemap.xml` (URL only, unchanged).
+
+In `blog/london-couple-engagement-photoshoot-anne/index.html` (9 occurrences):
+1. L6 `<title>London Couple Engagement Photoshoot - Anne</title>` : new title
+2. L11 `<meta property="og:title" content="London Couple Engagement Photoshoot - Anne" />` : new title
+3. L103 schema BreadcrumbList `"name": "London couple engagement photoshoot – Anne"` (en dash) : new title
+4. L112 schema WebPage `"name": "London Couple Engagement Photoshoot - Anne"` : new title
+5. L128 schema BlogPosting `"headline"` : new title
+6. L129 schema BlogPosting `"keywords": "London couple engagement photoshoot"` : `"Old Royal Naval College photoshoot, Greenwich"`
+7. L142 schema BlogPosting `"name"` : new title
+8. L161 `<h1 class="se-t sie-post-header_3-text ...">London couple engagement photoshoot &#8211; Anne</h1>` : new title (old H1 is 42 characters, new A is 62: run `fit_text.js` at 1440 and 412)
+9. L251 comment form `<input type="hidden" name="title" value="London Couple Engagement Photoshoot - Anne">` : new title
+
+In `blog/index.html` (3 occurrences, the post-2 card): the card link `title="London couple engagement photoshoot &#8211; Anne"` (twice, on `sie-post-2_view-1_0` and `_5`) and the card H2 link text : new title. Check the card heading box at 412.
+
+#### L6c. Meta description (new; the page has none)
+
+The page has `<meta name="description" content="">`, no og:description and no schema description. Fill the first and add the other two with the same text (og:description after the og:title line; `"description"` in the BlogPosting node):
+
+> Anne and her partner booked from the Netherlands in 2019. COVID moved the date more than once, then the session went ahead at the Old Royal Naval College.
+
+154 characters, 28 words, two sentences. Works with either title. "COVID moved the date" shortens Hadi's "due to COVID restrictions"; the body paragraph carries "restrictions".
+Trace: Hadi 8 Dec ~18:00.
+
+**Flag, not changed (outside the brief):** all 30 gallery photographs carry filename alt text ("london-couple-engagement-photoshoot-hadi-yazdani-photographer-w1500-2705"). Maddie's checklist asks for descriptive, accurate alt text, and these repeat the engagement phrase 30 times on a couples-session post. Describing them needs someone to look at each photograph; suggest a later alt pass (Jodie or the SEO Expert), alongside the homepage alt contact sheet.
 
 ---
 
@@ -199,6 +259,11 @@ To unblock, Hadi gives two facts in one line: **where in London the session was,
 | L5 description | post body, three lines quoted above |
 | L5 "Most couples who book me as a London engagement photographer come to mark a new chapter." | Hadi 9b Q1, 8 Dec |
 | L5 "For Yana and Roger, the chapter was their seventh year together, and Yana wanted it photographed." | post body ("their 7th year together"; "Yana had arranged for a surprise photoshoot") |
+| L6 "Anne first booked this couple photoshoot in London in 2019: she and her partner were coming over from the Netherlands to celebrate their love." | Hadi 8 Dec ~18:00 ("She initially booked the session in 2019"; "They came from the Netherlands"; "a couple shoot to celebrate their love"); brief §3 L6 (anchor) |
+| L6 "Then COVID hit, and restrictions moved the date more than once." | Hadi 8 Dec ~18:00 ("then COVID hit"; "change their shoot day a couple of times due to COVID restrictions") |
+| L6 "When it could finally go ahead, I photographed the two of them at the Old Royal Naval College in Greenwich." | Hadi 8 Dec ~18:00 ("the photoshoot happened in Old Royal Naval College"); Greenwich is the college's location (public fact, no condition asserted) |
+| L6 title A / B | Hadi 8 Dec ~18:00 (place, Netherlands); brief §3 L6 |
+| L6 description | Hadi 8 Dec ~18:00 |
 
 ## FACTS USED
 
@@ -210,6 +275,7 @@ To unblock, Hadi gives two facts in one line: **where in London the session was,
 | Couples come to celebrate a new chapter | Hadi 9b Q1, 8 Dec |
 | Yana and Roger: autumn, Pergola, surprise, seventh year together | the post itself |
 | The Pergola is at Hampstead | pre-wedding post ("The Pergola at Hampstead Heath"); brief §9c |
+| Anne: couples session to celebrate their love, at the Old Royal Naval College; came from the Netherlands; booked 2019; moved more than once by COVID restrictions | Hadi verbatim, 8 Dec ~18:00 |
 
 No price is added anywhere. "£680" appears only where it already stands.
 
@@ -218,10 +284,27 @@ No price is added anywhere. "£680" appears only where it already stands.
 | Fact | Blocks |
 |---|---|
 | Pick title A or B for the Yana and Roger post | L5a (A is used if he does not say) |
-| Anne's session: where in London, and what it was for | L6 (optional; skipped until then) |
+| Pick title A or B for the Anne post | L6b (A is used if he does not say) |
+| Optional: Anne's partner's name, if he wants it in the paragraph or title | nothing blocked; the paragraph reads complete without it |
 | Confirm L4b ("one area of London" in place of "one location") | L4b only; L4 ships without it |
 
 ## SELF-CHECK
+
+**L6 addendum (8 Dec, evening).** `tools/copy_check.py` on a scratch module of the L6 paragraph, both titles and the description, file `/private/tmp/claude-501/-Users-hadi-Developer-Jodie-AI/c1e7e74f-83a6-4d71-9c4e-7679ffa4dd4d/scratchpad/l6_anne.py`, run with `--justify "COVID:acronym, proper noun"`:
+
+```
+Sentences 7, words 100, average sentence 14 words, longest 24.
+
+## PASS (blocking checks)
+
+## Warnings
+- ALL-CAPS words: COVID
+- 'I/we' (1) outnumber 'you' (0); Maddie's audit: talk to the couple
+```
+
+Both warnings kept on purpose: COVID is an acronym, not emphasis; a real-session post is written about the couple, not to the reader, and the one "I" is "I photographed". Ledger items tested for L6: 2026-04-13 (no em dash; the old en dash in the H1 goes with the retitle); 2026-05-13 (no price, no inclusion added); 2026-06-12 (method not mentioned); 2026-09-04 (nothing asserted about the college's crowds, light or access); 2026-12-06 (no audience line); 8 Dec retitle rule (all 12 occurrences listed). Retired words: none ("engagement" leaves the title because it was untrue, not because it is banned). Read aloud: it reads like Hadi introducing a couple whose session was a long time coming, told without drama.
+
+**Original run (L3 to L5):**
 
 `tools/copy_check.py` on a scratch module of every new line (the three paragraphs, the L4b words, both titles, the description), file `/private/tmp/claude-501/-Users-hadi-Developer-Jodie-AI/c1e7e74f-83a6-4d71-9c4e-7679ffa4dd4d/scratchpad/linkpkg_new.py`:
 
