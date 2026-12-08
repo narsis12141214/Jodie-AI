@@ -23,7 +23,9 @@
       '.scr .sib-top-menu-white::before,.scr .sib-top-menu-black::before{opacity:1}' +
       '.scr .sib-top-menu-black>.ss-bg{opacity:0}.scr .sib-top-menu-black>.ss{background-color:transparent!important}' +
       '.sie-top-menu-black_view-1_15{transition:transform .25s ease}' +
-      '.scr .sie-top-menu-black_view-1_15{transform:translateX(calc(8*var(--u)))}}' +
+      '.scr .sie-top-menu-black_view-1_15{transform:translateX(calc(8*var(--u)))}' +
+      // 8 Dec 2026 (Hadi): on phones the bar slides away when scrolling down and returns as soon as the reader scrolls up
+      '.sib-top-menu-white,.sib-top-menu-black{transition:transform .3s ease;will-change:transform}}' +
       // desktop: the menu scrolls away as designed; when the reader scrolls back UP it slides in
       // as a floating frosted bar, and slides out again as soon as they scroll down
       '@media (min-width:768px){' +
@@ -44,13 +46,26 @@
       '[class*="sie-top-menu-white_view-"][class$="_13"],[class*="sie-top-menu-black_view-"][class$="_13"]{transition:transform .25s ease}' +
       '.mup [class*="sie-top-menu-white_view-"][class$="_13"],.mup [class*="sie-top-menu-black_view-"][class$="_13"]{transform:translateX(14px)}}';
     doc.head.appendChild(st);
-    var on = false, up = false, lastY = window.scrollY || 0;
+    var on = false, up = false, down = false, lastY = window.scrollY || 0;
     var bar = function () { return one('.sib-top-menu-white') || one('.sib-top-menu-black'); };
     var chk = function () {
       var y = window.scrollY || 0, s = y > 10;
       if (s !== on) { on = s; root.classList.toggle('scr', s); }
-      if (!mq.matches) { if (up) { up = false; root.classList.remove('mup'); } lastY = y; return; }
-      var b = bar(); if (!b) return;
+      var b = bar(); if (!b) { lastY = y; return; }
+      if (!mq.matches) {
+        // phones (8 Dec 2026): hide the bar when scrolling down past it, bring it back on any scroll up or at the top
+        var ph = b.offsetHeight;
+        all('[class*="sie-"]', b).forEach(function (e) { var r = e.getBoundingClientRect(), t = b.getBoundingClientRect().top; if (r.height && r.bottom - t > ph) ph = r.bottom - t; });
+        var pd = y - lastY;
+        if (y <= 10) down = false;
+        else if (pd > 4 && y > ph) down = true;
+        else if (pd < -4) down = false;
+        if (Math.abs(pd) > 4 || y <= 10) lastY = y;
+        if (up) { up = false; root.classList.remove('mup'); }
+        root.classList.toggle('mdn', down);
+        b.style.transform = down ? 'translateY(-' + Math.ceil(ph + 16) + 'px)' : '';
+        return;
+      }
       // the block itself can be 1px tall with the menu overflowing it, so measure what it shows
       var bt = b.getBoundingClientRect().top, h = b.offsetHeight;
       all('[class*="sie-"]', b).forEach(function (e) { var r = e.getBoundingClientRect(); if (r.height && r.bottom - bt > h) h = r.bottom - bt; });
