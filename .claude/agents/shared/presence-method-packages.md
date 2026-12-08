@@ -188,7 +188,7 @@ These are available to any commission. Priced separately unless noted as include
 
 | Add-on | Price | Notes |
 |---|---|---|
-| Pre-wedding shoot (60-90 min) | £680 standalone | Included in Glow + Odyssey |
+| Pre-wedding, engagement or couples session (up to 90 minutes; 70 edited photographs chosen from 300 to 400 proofs; more can be bought, price agreed per couple, never published; 30% deposit; questionnaire after booking, then recommendations and a Zoom, WhatsApp or phone call if wanted; updated 8 Dec 2026) | £680 standalone | Included in Glow + Odyssey |
 | Location scouting session | £150 | Included in Glow + Odyssey; add-on for Bloom |
 | Style guide + outfit consultation | Included all tiers | PDF guide on what to wear, colours, dos/don'ts |
 | Vendor coordination pack | Included Glow + Odyssey | Curated list of florists, hair/makeup, celebrants, restaurants |
