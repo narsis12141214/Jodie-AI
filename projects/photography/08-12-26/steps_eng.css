@@ -1,0 +1,22 @@
+/* 8 Dec 2026 (Jodie, Hadi's check): How-it-works steps on phones, each next step pulled up to 100px below the paragraph above; card and section shortened */
+@media (max-width:767px){
+.sie-our-approach-text_5{top:calc(606.8*var(--u))}
+.sie-our-approach-text_6{top:calc(853.8*var(--u))}
+.sie-our-approach-text_7{top:calc(896.8*var(--u))}
+.sie-our-approach-text_8{top:calc(984.8*var(--u))}
+.sie-our-approach-text_9{top:calc(1258.8*var(--u))}
+.sie-our-approach-text_10{top:calc(1509.8*var(--u))}
+.sie-our-approach-text_11{top:calc(1549.8*var(--u))}
+.sie-our-approach-text_12{top:calc(1636.8*var(--u))}
+.sie-our-approach-text_13{top:calc(1982.6*var(--u))}
+.sie-our-approach-text_14{top:calc(2230.6*var(--u))}
+.sie-our-approach-text_15{top:calc(2270.6*var(--u))}
+.sie-our-approach-text_16{top:calc(2340.6*var(--u))}
+.sie-our-approach-text_17{top:calc(1522.6*var(--u))}
+.sie-our-approach-text_0{height:calc(2619.3*var(--u))}
+.sib-our-approach-text{height:calc(2597.3*var(--u))}
+.sib-the-process-01{height:calc(619.2*var(--u))}
+.sib-the-process-02{height:calc(616.3*var(--u))}
+.sib-the-process-03{height:calc(598.0*var(--u))}
+.sib-the-process-04{height:calc(650.7*var(--u))}
+}

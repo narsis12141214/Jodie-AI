@@ -1,0 +1,21 @@
+/* 8 Dec 2026 (Jodie, Hadi's check): How-it-works steps on phones, each next step pulled up to 100px below the paragraph above; card and section shortened; booking steps' tails to 70px */
+@media (max-width:767px){
+.sie-our-approach-text_5{top:calc(681.4*var(--u))}
+.sie-our-approach-text_6{top:calc(928.4*var(--u))}
+.sie-our-approach-text_7{top:calc(971.4*var(--u))}
+.sie-our-approach-text_8{top:calc(1059.4*var(--u))}
+.sie-our-approach-text_9{top:calc(1493.2*var(--u))}
+.sie-our-approach-text_10{top:calc(1744.2*var(--u))}
+.sie-our-approach-text_11{top:calc(1784.2*var(--u))}
+.sie-our-approach-text_12{top:calc(1871.2*var(--u))}
+.sie-our-approach-text_13{top:calc(2325.8*var(--u))}
+.sie-our-approach-text_14{top:calc(2573.8*var(--u))}
+.sie-our-approach-text_15{top:calc(2613.8*var(--u))}
+.sie-our-approach-text_16{top:calc(2683.8*var(--u))}
+.sie-our-approach-text_17{top:calc(1375.8*var(--u))}
+.sie-our-approach-text_0{height:calc(2984.7*var(--u))}
+.sib-our-approach-text{height:calc(2975.5*var(--u))}
+.sib-elopement-booking-process-01{height:calc(724.7*var(--u))}
+.sib-elopement-booking-process-02{height:calc(562.3*var(--u))}
+.sib-elopement-booking-process-03{height:calc(596.5*var(--u))}
+}

@@ -125,7 +125,7 @@ NEW = [
 ("our-approach-text_11", "The places, by season and hour"),
 ("our-approach-text_12", "Which places, and when, depends on your day. When we build your plan, I walk you through the best places for that date and time of year. Around Tower Bridge, the hours between 7 and 8:30 in the morning are rush hour, and even a 7am start runs into it. In summer it is very busy at that hour. Winter is different. If your time is fixed, we talk it through and choose the places that suit it. And if there is one place you want a photograph at whatever happens, we settle its time in advance, so nothing disappoints on the day."),
 ("our-approach-text_15", "After: proofs, then your gallery"),
-("our-approach-text_16", "Your proof gallery arrives within 2 to 3 days: 300 to 400 photographs to look through. You see every one of them before you choose, so the choice is yours, not mine. You choose the 70 you want edited. Your final gallery, edited and in high resolution, arrives within two weeks of your choice, all at once. If you love more than 70, you can add more, and we agree that together."),
+("our-approach-text_16", "Your proof gallery arrives within 2 to 3 days: 300 to 400 photographs to look through. You see every one of them before you choose, so the choice is yours, not mine. You choose the 70 you want edited. Your final gallery, edited and in high resolution, arrives within two weeks of your choice, all at once. If you love more than 70, you can purchase additional high-res images at an extra charge."),
 
 # Block 18: divider
 ("image-divider_4", "London engagement photography, step by step"),
