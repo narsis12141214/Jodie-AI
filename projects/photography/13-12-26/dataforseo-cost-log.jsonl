@@ -1,0 +1,147 @@
+{"ts": "2026-12-13T23:38:40", "endpoint": "backlinks/summary/live", "label": "backlinks test ours", "cost": 0.024036, "running_total": 0.024036, "status": 20000}
+{"ts": "2026-12-13T23:38:41", "endpoint": "dataforseo_labs/google/keyword_overview/live", "label": "price test kw_overview", "cost": 0.01224, "running_total": 0.036276, "status": 20000}
+{"ts": "2026-12-13T23:38:54", "endpoint": "dataforseo_labs/google/related_keywords/live", "label": "related london elopement photographer", "cost": 0.01536, "running_total": 0.051636, "status": 20000}
+{"ts": "2026-12-13T23:38:55", "endpoint": "dataforseo_labs/google/related_keywords/live", "label": "related london wedding photographer", "cost": 0.01704, "running_total": 0.068676, "status": 20000}
+{"ts": "2026-12-13T23:38:56", "endpoint": "dataforseo_labs/google/related_keywords/live", "label": "related london engagement photographer", "cost": 0.01752, "running_total": 0.086196, "status": 20000}
+{"ts": "2026-12-13T23:38:58", "endpoint": "dataforseo_labs/google/keyword_suggestions/live", "label": "sugg elopement photographer", "cost": 0.024, "running_total": 0.110196, "status": 20000}
+{"ts": "2026-12-13T23:38:59", "endpoint": "dataforseo_labs/google/keyword_suggestions/live", "label": "sugg wedding photographer london", "cost": 0.024, "running_total": 0.134196, "status": 20000}
+{"ts": "2026-12-13T23:39:01", "endpoint": "dataforseo_labs/google/keyword_suggestions/live", "label": "sugg engagement photoshoot", "cost": 0.024, "running_total": 0.158196, "status": 20000}
+{"ts": "2026-12-13T23:39:03", "endpoint": "dataforseo_labs/google/keyword_suggestions/live", "label": "sugg couple photoshoot london", "cost": 0.01416, "running_total": 0.172356, "status": 20000}
+{"ts": "2026-12-13T23:39:05", "endpoint": "dataforseo_labs/google/keyword_suggestions/live", "label": "sugg pre wedding photoshoot", "cost": 0.024, "running_total": 0.196356, "status": 20000}
+{"ts": "2026-12-13T23:39:06", "endpoint": "dataforseo_labs/google/keyword_suggestions/live", "label": "sugg town hall wedding photographer", "cost": 0.01404, "running_total": 0.210396, "status": 20000}
+{"ts": "2026-12-13T23:39:07", "endpoint": "dataforseo_labs/google/keyword_suggestions/live", "label": "sugg proposal photographer london", "cost": 0.01344, "running_total": 0.223836, "status": 20000}
+{"ts": "2026-12-13T23:39:08", "endpoint": "dataforseo_labs/google/keyword_suggestions/live", "label": "sugg elopement london", "cost": 0.0174, "running_total": 0.241236, "status": 20000}
+{"ts": "2026-12-13T23:39:11", "endpoint": "dataforseo_labs/google/keyword_ideas/live", "label": "ideas primaries", "cost": 0.036, "running_total": 0.277236, "status": 20000}
+{"ts": "2026-12-13T23:39:35", "endpoint": "dataforseo_labs/google/keyword_overview/live", "label": "kw table overview UK", "cost": 0.02796, "running_total": 0.305196, "status": 20000}
+{"ts": "2026-12-13T23:39:37", "endpoint": "dataforseo_labs/google/bulk_keyword_difficulty/live", "label": "kw table bulk KD UK", "cost": 0.02916, "running_total": 0.334356, "status": 20000}
+{"ts": "2026-12-13T23:40:31", "endpoint": "serp/google/organic/live/advanced", "label": "serp desktop london wedding photographer", "cost": 0.016, "running_total": 0.350356, "status": 20000}
+{"ts": "2026-12-13T23:41:14", "endpoint": "serp/google/organic/live/advanced", "label": "serp mobile london wedding photographer", "cost": 0.018, "running_total": 0.368356, "status": 20000}
+{"ts": "2026-12-13T23:41:38", "endpoint": "serp/google/organic/live/advanced", "label": "serp desktop london elopement photographer", "cost": 0.02, "running_total": 0.388356, "status": 20000}
+{"ts": "2026-12-13T23:42:04", "endpoint": "serp/google/organic/live/advanced", "label": "serp mobile london elopement photographer", "cost": 0.02, "running_total": 0.408356, "status": 20000}
+{"ts": "2026-12-13T23:42:23", "endpoint": "serp/google/organic/live/advanced", "label": "serp desktop london engagement photographer", "cost": 0.016, "running_total": 0.424356, "status": 20000}
+{"ts": "2026-12-13T23:43:08", "endpoint": "serp/google/organic/live/advanced", "label": "serp mobile london engagement photographer", "cost": 0.02, "running_total": 0.444356, "status": 20000}
+{"ts": "2026-12-13T23:43:11", "endpoint": "serp/google/organic/live/advanced", "label": "serp test se_domain co.uk elopement", "cost": 0.002, "running_total": 0.446356, "status": 20000}
+{"ts": "2026-12-13T23:43:20", "endpoint": "dataforseo_labs/google/serp_competitors/live", "label": "labs serp_competitors core 20", "cost": 0.0192, "running_total": 0.465556, "status": 20000}
+{"ts": "2026-12-13T23:43:30", "endpoint": "serp/google/organic/live/advanced", "label": "serp desktop elopement photographer london", "cost": 0.02, "running_total": 0.485556, "status": 20000}
+{"ts": "2026-12-13T23:43:37", "endpoint": "dataforseo_labs/google/domain_rank_overview/live", "label": "domain_rank hadiphotographylondon.com", "cost": 0.01212, "running_total": 0.497676, "status": 20000}
+{"ts": "2026-12-13T23:43:39", "endpoint": "dataforseo_labs/google/ranked_keywords/live", "label": "ranked_keywords hadiphotographylondon.com", "cost": 0.02124, "running_total": 0.518916, "status": 20000}
+{"ts": "2026-12-13T23:43:41", "endpoint": "dataforseo_labs/google/relevant_pages/live", "label": "relevant_pages hadiphotographylondon.com", "cost": 0.01284, "running_total": 0.531756, "status": 20000}
+{"ts": "2026-12-13T23:43:42", "endpoint": "backlinks/referring_domains/live", "label": "refdomains hadiphotographylondon.com", "cost": 0.0258, "running_total": 0.557556, "status": 20000}
+{"ts": "2026-12-13T23:43:43", "endpoint": "backlinks/anchors/live", "label": "anchors hadiphotographylondon.com", "cost": 0.02454, "running_total": 0.582096, "status": 20000}
+{"ts": "2026-12-13T23:43:45", "endpoint": "domain_analytics/whois/overview/live", "label": "whois hadiphotographylondon.com", "cost": 0.1212, "running_total": 0.703296, "status": 20000}
+{"ts": "2026-12-13T23:43:46", "endpoint": "dataforseo_labs/google/domain_rank_overview/live", "label": "domain_rank chrisboland.com", "cost": 0.01212, "running_total": 0.715416, "status": 20000}
+{"ts": "2026-12-13T23:43:49", "endpoint": "dataforseo_labs/google/ranked_keywords/live", "label": "ranked_keywords chrisboland.com", "cost": 0.024, "running_total": 0.739416, "status": 20000}
+{"ts": "2026-12-13T23:43:51", "endpoint": "dataforseo_labs/google/relevant_pages/live", "label": "relevant_pages chrisboland.com", "cost": 0.0144, "running_total": 0.753816, "status": 20000}
+{"ts": "2026-12-13T23:43:52", "endpoint": "backlinks/summary/live", "label": "backlinks_summary chrisboland.com", "cost": 0.024036, "running_total": 0.777852, "status": 20000}
+{"ts": "2026-12-13T23:43:53", "endpoint": "serp/google/organic/live/advanced", "label": "serp desktop wedding photographer london", "cost": 0.016, "running_total": 0.793852, "status": 20000}
+{"ts": "2026-12-13T23:43:53", "endpoint": "backlinks/referring_domains/live", "label": "refdomains chrisboland.com", "cost": 0.0258, "running_total": 0.819652, "status": 20000}
+{"ts": "2026-12-13T23:43:54", "endpoint": "backlinks/anchors/live", "label": "anchors chrisboland.com", "cost": 0.02472, "running_total": 0.844372, "status": 20000}
+{"ts": "2026-12-13T23:43:55", "endpoint": "domain_analytics/whois/overview/live", "label": "whois chrisboland.com", "cost": 0.1212, "running_total": 0.965572, "status": 20000}
+{"ts": "2026-12-13T23:43:56", "endpoint": "dataforseo_labs/google/domain_rank_overview/live", "label": "domain_rank emma-janephotography.co.uk", "cost": 0.01212, "running_total": 0.977692, "status": 20000}
+{"ts": "2026-12-13T23:43:59", "endpoint": "dataforseo_labs/google/ranked_keywords/live", "label": "ranked_keywords emma-janephotography.co.uk", "cost": 0.024, "running_total": 1.001692, "status": 20000}
+{"ts": "2026-12-13T23:44:00", "endpoint": "dataforseo_labs/google/relevant_pages/live", "label": "relevant_pages emma-janephotography.co.uk", "cost": 0.0144, "running_total": 1.016092, "status": 20000}
+{"ts": "2026-12-13T23:44:02", "endpoint": "backlinks/summary/live", "label": "backlinks_summary emma-janephotography.co.uk", "cost": 0.024036, "running_total": 1.040128, "status": 20000}
+{"ts": "2026-12-13T23:44:03", "endpoint": "backlinks/referring_domains/live", "label": "refdomains emma-janephotography.co.uk", "cost": 0.0258, "running_total": 1.065928, "status": 20000}
+{"ts": "2026-12-13T23:44:04", "endpoint": "business_data/google/my_business_info/live", "label": "gbp ours", "cost": 0.0054, "running_total": 1.071328, "status": 20000}
+{"ts": "2026-12-13T23:44:04", "endpoint": "backlinks/anchors/live", "label": "anchors emma-janephotography.co.uk", "cost": 0.02472, "running_total": 1.096048, "status": 20000}
+{"ts": "2026-12-13T23:44:05", "endpoint": "domain_analytics/whois/overview/live", "label": "whois emma-janephotography.co.uk", "cost": 0.1212, "running_total": 1.217248, "status": 20000}
+{"ts": "2026-12-13T23:44:07", "endpoint": "dataforseo_labs/google/domain_rank_overview/live", "label": "domain_rank kristianlevenphotography.co.uk", "cost": 0.01212, "running_total": 1.229368, "status": 20000}
+{"ts": "2026-12-13T23:44:09", "endpoint": "dataforseo_labs/google/ranked_keywords/live", "label": "ranked_keywords kristianlevenphotography.co.uk", "cost": 0.024, "running_total": 1.253368, "status": 20000}
+{"ts": "2026-12-13T23:44:10", "endpoint": "dataforseo_labs/google/relevant_pages/live", "label": "relevant_pages kristianlevenphotography.co.uk", "cost": 0.0144, "running_total": 1.267768, "status": 20000}
+{"ts": "2026-12-13T23:44:11", "endpoint": "backlinks/summary/live", "label": "backlinks_summary kristianlevenphotography.co.uk", "cost": 0.024036, "running_total": 1.291804, "status": 20000}
+{"ts": "2026-12-13T23:44:12", "endpoint": "backlinks/referring_domains/live", "label": "refdomains kristianlevenphotography.co.uk", "cost": 0.0258, "running_total": 1.317604, "status": 20000}
+{"ts": "2026-12-13T23:44:13", "endpoint": "backlinks/anchors/live", "label": "anchors kristianlevenphotography.co.uk", "cost": 0.02472, "running_total": 1.342324, "status": 20000}
+{"ts": "2026-12-13T23:44:14", "endpoint": "domain_analytics/whois/overview/live", "label": "whois kristianlevenphotography.co.uk", "cost": 0.1212, "running_total": 1.463524, "status": 20000}
+{"ts": "2026-12-13T23:44:15", "endpoint": "dataforseo_labs/google/domain_rank_overview/live", "label": "domain_rank alinapullenphoto.com", "cost": 0.01212, "running_total": 1.475644, "status": 20000}
+{"ts": "2026-12-13T23:44:17", "endpoint": "dataforseo_labs/google/ranked_keywords/live", "label": "ranked_keywords alinapullenphoto.com", "cost": 0.02064, "running_total": 1.496284, "status": 20000}
+{"ts": "2026-12-13T23:44:18", "endpoint": "dataforseo_labs/google/relevant_pages/live", "label": "relevant_pages alinapullenphoto.com", "cost": 0.0126, "running_total": 1.508884, "status": 20000}
+{"ts": "2026-12-13T23:44:20", "endpoint": "backlinks/summary/live", "label": "backlinks_summary alinapullenphoto.com", "cost": 0.024036, "running_total": 1.53292, "status": 20000}
+{"ts": "2026-12-13T23:44:21", "endpoint": "backlinks/referring_domains/live", "label": "refdomains alinapullenphoto.com", "cost": 0.0258, "running_total": 1.55872, "status": 20000}
+{"ts": "2026-12-13T23:44:22", "endpoint": "backlinks/anchors/live", "label": "anchors alinapullenphoto.com", "cost": 0.02472, "running_total": 1.58344, "status": 20000}
+{"ts": "2026-12-13T23:44:23", "endpoint": "domain_analytics/whois/overview/live", "label": "whois alinapullenphoto.com", "cost": 0.1212, "running_total": 1.70464, "status": 20000}
+{"ts": "2026-12-13T23:44:24", "endpoint": "dataforseo_labs/google/domain_rank_overview/live", "label": "domain_rank beatriciphotography.co.uk", "cost": 0.01212, "running_total": 1.71676, "status": 20000}
+{"ts": "2026-12-13T23:44:26", "endpoint": "dataforseo_labs/google/ranked_keywords/live", "label": "ranked_keywords beatriciphotography.co.uk", "cost": 0.02352, "running_total": 1.74028, "status": 20000}
+{"ts": "2026-12-13T23:44:27", "endpoint": "dataforseo_labs/google/relevant_pages/live", "label": "relevant_pages beatriciphotography.co.uk", "cost": 0.01368, "running_total": 1.75396, "status": 20000}
+{"ts": "2026-12-13T23:44:29", "endpoint": "backlinks/summary/live", "label": "backlinks_summary beatriciphotography.co.uk", "cost": 0.024036, "running_total": 1.777996, "status": 20000}
+{"ts": "2026-12-13T23:44:30", "endpoint": "backlinks/referring_domains/live", "label": "refdomains beatriciphotography.co.uk", "cost": 0.0258, "running_total": 1.803796, "status": 20000}
+{"ts": "2026-12-13T23:44:30", "endpoint": "on_page/task_post", "label": "onpage crawl chrisboland.com", "cost": 0.015, "running_total": 1.818796, "status": 20000}
+{"ts": "2026-12-13T23:44:31", "endpoint": "backlinks/anchors/live", "label": "anchors beatriciphotography.co.uk", "cost": 0.02472, "running_total": 1.843516, "status": 20000}
+{"ts": "2026-12-13T23:44:31", "endpoint": "on_page/task_post", "label": "onpage crawl kristianlevenphotography.co.uk", "cost": 0.015, "running_total": 1.858516, "status": 20000}
+{"ts": "2026-12-13T23:44:32", "endpoint": "on_page/task_post", "label": "onpage crawl alinapullenphoto.com", "cost": 0.015, "running_total": 1.873516, "status": 20000}
+{"ts": "2026-12-13T23:44:32", "endpoint": "domain_analytics/whois/overview/live", "label": "whois beatriciphotography.co.uk", "cost": 0.1212, "running_total": 1.994716, "status": 20000}
+{"ts": "2026-12-13T23:44:33", "endpoint": "dataforseo_labs/google/domain_rank_overview/live", "label": "domain_rank flemingphoto.co.uk", "cost": 0.01212, "running_total": 2.006836, "status": 20000}
+{"ts": "2026-12-13T23:44:33", "endpoint": "on_page/task_post", "label": "onpage crawl hadiphotographylondon.com", "cost": 0.015, "running_total": 2.021836, "status": 20000}
+{"ts": "2026-12-13T23:44:34", "endpoint": "business_data/google/my_business_info/live", "label": "gbp Kristian Leven Photography", "cost": 0.0054, "running_total": 2.027236, "status": 20000}
+{"ts": "2026-12-13T23:44:35", "endpoint": "dataforseo_labs/google/ranked_keywords/live", "label": "ranked_keywords flemingphoto.co.uk", "cost": 0.024, "running_total": 2.051236, "status": 20000}
+{"ts": "2026-12-13T23:44:36", "endpoint": "dataforseo_labs/google/relevant_pages/live", "label": "relevant_pages flemingphoto.co.uk", "cost": 0.0144, "running_total": 2.065636, "status": 20000}
+{"ts": "2026-12-13T23:44:38", "endpoint": "backlinks/summary/live", "label": "backlinks_summary flemingphoto.co.uk", "cost": 0.024036, "running_total": 2.089672, "status": 20000}
+{"ts": "2026-12-13T23:44:39", "endpoint": "backlinks/referring_domains/live", "label": "refdomains flemingphoto.co.uk", "cost": 0.0258, "running_total": 2.115472, "status": 20000}
+{"ts": "2026-12-13T23:44:40", "endpoint": "backlinks/anchors/live", "label": "anchors flemingphoto.co.uk", "cost": 0.02472, "running_total": 2.140192, "status": 20000}
+{"ts": "2026-12-13T23:44:41", "endpoint": "domain_analytics/whois/overview/live", "label": "whois flemingphoto.co.uk", "cost": 0.1212, "running_total": 2.261392, "status": 20000}
+{"ts": "2026-12-13T23:44:43", "endpoint": "dataforseo_labs/google/domain_rank_overview/live", "label": "domain_rank dianavphotography.co.uk", "cost": 0.01212, "running_total": 2.273512, "status": 20000}
+{"ts": "2026-12-13T23:44:45", "endpoint": "dataforseo_labs/google/ranked_keywords/live", "label": "ranked_keywords dianavphotography.co.uk", "cost": 0.024, "running_total": 2.297512, "status": 20000}
+{"ts": "2026-12-13T23:44:46", "endpoint": "dataforseo_labs/google/relevant_pages/live", "label": "relevant_pages dianavphotography.co.uk", "cost": 0.0144, "running_total": 2.311912, "status": 20000}
+{"ts": "2026-12-13T23:44:48", "endpoint": "business_data/google/my_business_info/live", "label": "gbp The Snapper - London Wedding Photographer", "cost": 0.0054, "running_total": 2.317312, "status": 20000}
+{"ts": "2026-12-13T23:44:49", "endpoint": "backlinks/summary/live", "label": "backlinks_summary dianavphotography.co.uk", "cost": 0.024036, "running_total": 2.341348, "status": 20000}
+{"ts": "2026-12-13T23:44:50", "endpoint": "backlinks/referring_domains/live", "label": "refdomains dianavphotography.co.uk", "cost": 0.0258, "running_total": 2.367148, "status": 20000}
+{"ts": "2026-12-13T23:44:51", "endpoint": "backlinks/anchors/live", "label": "anchors dianavphotography.co.uk", "cost": 0.02472, "running_total": 2.391868, "status": 20000}
+{"ts": "2026-12-13T23:44:53", "endpoint": "domain_analytics/whois/overview/live", "label": "whois dianavphotography.co.uk", "cost": 0.1212, "running_total": 2.513068, "status": 20000}
+{"ts": "2026-12-13T23:44:54", "endpoint": "dataforseo_labs/google/domain_rank_overview/live", "label": "domain_rank ollyknightphotography.co.uk", "cost": 0.01212, "running_total": 2.525188, "status": 20000}
+{"ts": "2026-12-13T23:44:56", "endpoint": "dataforseo_labs/google/ranked_keywords/live", "label": "ranked_keywords ollyknightphotography.co.uk", "cost": 0.024, "running_total": 2.549188, "status": 20000}
+{"ts": "2026-12-13T23:44:57", "endpoint": "dataforseo_labs/google/relevant_pages/live", "label": "relevant_pages ollyknightphotography.co.uk", "cost": 0.0144, "running_total": 2.563588, "status": 20000}
+{"ts": "2026-12-13T23:44:58", "endpoint": "backlinks/summary/live", "label": "backlinks_summary ollyknightphotography.co.uk", "cost": 0.024036, "running_total": 2.587624, "status": 20000}
+{"ts": "2026-12-13T23:44:59", "endpoint": "backlinks/referring_domains/live", "label": "refdomains ollyknightphotography.co.uk", "cost": 0.0258, "running_total": 2.613424, "status": 20000}
+{"ts": "2026-12-13T23:45:01", "endpoint": "backlinks/anchors/live", "label": "anchors ollyknightphotography.co.uk", "cost": 0.02472, "running_total": 2.638144, "status": 20000}
+{"ts": "2026-12-13T23:45:02", "endpoint": "domain_analytics/whois/overview/live", "label": "whois ollyknightphotography.co.uk", "cost": 0.1212, "running_total": 2.759344, "status": 20000}
+{"ts": "2026-12-13T23:45:04", "endpoint": "dataforseo_labs/google/domain_rank_overview/live", "label": "domain_rank elliegillard.co.uk", "cost": 0.01212, "running_total": 2.771464, "status": 20000}
+{"ts": "2026-12-13T23:45:06", "endpoint": "dataforseo_labs/google/ranked_keywords/live", "label": "ranked_keywords elliegillard.co.uk", "cost": 0.024, "running_total": 2.795464, "status": 20000}
+{"ts": "2026-12-13T23:45:07", "endpoint": "dataforseo_labs/google/relevant_pages/live", "label": "relevant_pages elliegillard.co.uk", "cost": 0.0144, "running_total": 2.809864, "status": 20000}
+{"ts": "2026-12-13T23:45:08", "endpoint": "backlinks/summary/live", "label": "backlinks_summary elliegillard.co.uk", "cost": 0.024036, "running_total": 2.8339, "status": 20000}
+{"ts": "2026-12-13T23:45:09", "endpoint": "backlinks/referring_domains/live", "label": "refdomains elliegillard.co.uk", "cost": 0.0258, "running_total": 2.8597, "status": 20000}
+{"ts": "2026-12-13T23:45:09", "endpoint": "business_data/google/my_business_info/live", "label": "gbp Emma-Jane Photography London", "cost": 0.0054, "running_total": 2.8651, "status": 20000}
+{"ts": "2026-12-13T23:45:11", "endpoint": "backlinks/anchors/live", "label": "anchors elliegillard.co.uk", "cost": 0.02472, "running_total": 2.88982, "status": 20000}
+{"ts": "2026-12-13T23:45:12", "endpoint": "domain_analytics/whois/overview/live", "label": "whois elliegillard.co.uk", "cost": 0.1212, "running_total": 3.01102, "status": 20000}
+{"ts": "2026-12-13T23:45:16", "endpoint": "serp/google/organic/live/advanced", "label": "serp desktop documentary wedding photographer london", "cost": 0.02, "running_total": 3.03102, "status": 20000}
+{"ts": "2026-12-13T23:45:27", "endpoint": "business_data/google/my_business_info/live", "label": "gbp Chris Boland Photography", "cost": 0.0054, "running_total": 3.03642, "status": 20000}
+{"ts": "2026-12-13T23:45:45", "endpoint": "serp/google/organic/live/advanced", "label": "serp desktop engagement photoshoot london", "cost": 0.02, "running_total": 3.05642, "status": 20000}
+{"ts": "2026-12-13T23:45:56", "endpoint": "on_page/instant_pages", "label": "instant https://www.hadiphotographylondon.com/", "cost": 0.00015, "running_total": 3.05657, "status": 20000}
+{"ts": "2026-12-13T23:45:58", "endpoint": "on_page/instant_pages", "label": "instant https://www.hadiphotographylondon.com/elopement-photography-london", "cost": 0.00015, "running_total": 3.05672, "status": 20000}
+{"ts": "2026-12-13T23:45:59", "endpoint": "on_page/instant_pages", "label": "instant https://www.hadiphotographylondon.com/london-engagement-photographer", "cost": 0.00015, "running_total": 3.05687, "status": 20000}
+{"ts": "2026-12-13T23:46:00", "endpoint": "on_page/instant_pages", "label": "instant https://www.chrisboland.com/london-couple-photoshoots/", "cost": 0.00015, "running_total": 3.05702, "status": 20000}
+{"ts": "2026-12-13T23:46:01", "endpoint": "on_page/instant_pages", "label": "instant https://www.chrisboland.com/", "cost": 0.00015, "running_total": 3.05717, "status": 20000}
+{"ts": "2026-12-13T23:46:03", "endpoint": "on_page/instant_pages", "label": "instant https://kristianlevenphotography.co.uk/", "cost": 0.00015, "running_total": 3.05732, "status": 20000}
+{"ts": "2026-12-13T23:46:03", "endpoint": "business_data/google/my_business_info/live", "label": "gbp Alina Pullen Photography", "cost": 0.0054, "running_total": 3.06272, "status": 20000}
+{"ts": "2026-12-13T23:46:05", "endpoint": "on_page/instant_pages", "label": "instant https://kristianlevenphotography.co.uk/10-unique-small-london-wedding-venues", "cost": 0.00015, "running_total": 3.06287, "status": 20000}
+{"ts": "2026-12-13T23:46:06", "endpoint": "on_page/instant_pages", "label": "instant https://www.alinapullenphoto.com/elopement/", "cost": 0.00015, "running_total": 3.06302, "status": 20000}
+{"ts": "2026-12-13T23:46:07", "endpoint": "serp/google/organic/live/advanced", "label": "serp desktop couple photoshoot london", "cost": 0.014, "running_total": 3.07702, "status": 20000}
+{"ts": "2026-12-13T23:46:08", "endpoint": "on_page/instant_pages", "label": "instant https://www.alinapullenphoto.com/blog/wedding-at-the-old-marylebone-town-hall-what-happens-during-the-civil-ceremony/", "cost": 0.00015, "running_total": 3.07717, "status": 20000}
+{"ts": "2026-12-13T23:46:09", "endpoint": "on_page/instant_pages", "label": "instant https://www.alinapullenphoto.com/preweddingphotoshoot/", "cost": 0.00015, "running_total": 3.07732, "status": 20000}
+{"ts": "2026-12-13T23:46:12", "endpoint": "on_page/instant_pages", "label": "instant https://beatriciphotography.co.uk/london-engagement-shoots/", "cost": 0.00015, "running_total": 3.07747, "status": 20000}
+{"ts": "2026-12-13T23:46:13", "endpoint": "on_page/instant_pages", "label": "instant https://www.flemingphoto.co.uk/old-marylebone-town-hall-wedding-rooms/", "cost": 0.00015, "running_total": 3.07762, "status": 20000}
+{"ts": "2026-12-13T23:46:14", "endpoint": "on_page/instant_pages", "label": "instant https://www.flemingphoto.co.uk/elopement-photography-london/", "cost": 0.00015, "running_total": 3.07777, "status": 20000}
+{"ts": "2026-12-13T23:46:17", "endpoint": "on_page/instant_pages", "label": "instant https://www.dianavphotography.co.uk/london-elopement-photographer", "cost": 0.00015, "running_total": 3.07792, "status": 20000}
+{"ts": "2026-12-13T23:46:19", "endpoint": "on_page/instant_pages", "label": "instant https://www.ollyknightphotography.co.uk/", "cost": 0.00015, "running_total": 3.07807, "status": 20000}
+{"ts": "2026-12-13T23:46:21", "endpoint": "on_page/instant_pages", "label": "instant https://www.elliegillard.co.uk/blog/old-marylebone-town-hall-wedding-photography/", "cost": 0.00015, "running_total": 3.07822, "status": 20000}
+{"ts": "2026-12-13T23:46:21", "endpoint": "serp/google/organic/live/advanced", "label": "serp desktop couples photographer london", "cost": 0.02, "running_total": 3.09822, "status": 20000}
+{"ts": "2026-12-13T23:46:22", "endpoint": "on_page/instant_pages", "label": "instant https://www.emma-janephotography.co.uk/", "cost": 0.00015, "running_total": 3.09837, "status": 20000}
+{"ts": "2026-12-13T23:46:23", "endpoint": "business_data/google/my_business_info/live", "label": "gbp Beatrici Photography", "cost": 0.0054, "running_total": 3.10377, "status": 20000}
+{"ts": "2026-12-13T23:46:33", "endpoint": "serp/google/organic/live/advanced", "label": "serp desktop pre wedding photoshoot london", "cost": 0.02, "running_total": 3.12377, "status": 20000}
+{"ts": "2026-12-13T23:47:02", "endpoint": "business_data/google/my_business_info/live", "label": "gbp Lex Fleming Photography", "cost": 0.0054, "running_total": 3.12917, "status": 20000}
+{"ts": "2026-12-13T23:47:17", "endpoint": "serp/google/organic/live/advanced", "label": "serp desktop proposal photographer london", "cost": 0.02, "running_total": 3.14917, "status": 20000}
+{"ts": "2026-12-13T23:47:25", "endpoint": "serp/google/organic/live/advanced", "label": "serp desktop micro wedding photographer london", "cost": 0.014, "running_total": 3.16317, "status": 20000}
+{"ts": "2026-12-13T23:47:26", "endpoint": "business_data/google/my_business_info/live", "label": "gbp Diana V Photography", "cost": 0.0054, "running_total": 3.16857, "status": 20000}
+{"ts": "2026-12-13T23:47:45", "endpoint": "serp/google/organic/live/advanced", "label": "serp desktop old marylebone town hall wedding photographer", "cost": 0.02, "running_total": 3.18857, "status": 20000}
+{"ts": "2026-12-13T23:47:49", "endpoint": "business_data/google/my_business_info/live", "label": "gbp Olly Knight Photography", "cost": 0.0054, "running_total": 3.19397, "status": 20000}
+{"ts": "2026-12-13T23:48:14", "endpoint": "serp/google/organic/live/advanced", "label": "serp desktop chelsea old town hall wedding photographer", "cost": 0.02, "running_total": 3.21397, "status": 20000}
+{"ts": "2026-12-13T23:48:24", "endpoint": "business_data/google/my_business_info/live", "label": "gbp Ellie Gillard Photography", "cost": 0.0054, "running_total": 3.21937, "status": 20000}
+{"ts": "2026-12-13T23:48:45", "endpoint": "serp/google/organic/live/advanced", "label": "serp desktop islington town hall wedding photographer", "cost": 0.02, "running_total": 3.23937, "status": 20000}
+{"ts": "2026-12-13T23:49:01", "endpoint": "business_data/google/my_business_info/live", "label": "gbp The Photo Team London", "cost": 0.0054, "running_total": 3.24477, "status": 20000}
+{"ts": "2026-12-13T23:49:29", "endpoint": "serp/google/organic/live/advanced", "label": "serp desktop wedding photography london", "cost": 0.016, "running_total": 3.26077, "status": 20000}
+{"ts": "2026-12-13T23:49:51", "endpoint": "serp/google/organic/live/advanced", "label": "serp desktop alternative wedding photographer london", "cost": 0.018, "running_total": 3.27877, "status": 20000}
+{"ts": "2026-12-13T23:50:35", "endpoint": "serp/google/organic/live/advanced", "label": "serp AIO desktop london engagement photographer", "cost": 0.002, "running_total": 3.28077, "status": 20000}
+{"ts": "2026-12-13T23:50:47", "endpoint": "serp/google/organic/live/advanced", "label": "serp AIO mobile london elopement photographer", "cost": 0.002, "running_total": 3.28277, "status": 20000}
+{"ts": "2026-12-13T23:51:12", "endpoint": "serp/google/organic/live/advanced", "label": "serp AIO desktop engagement photoshoot london", "cost": 0.002, "running_total": 3.28477, "status": 20000}
+{"ts": "2026-12-13T23:51:32", "endpoint": "serp/google/organic/live/advanced", "label": "serp AIO desktop micro wedding photographer london", "cost": 0.004, "running_total": 3.28877, "status": 20000}
+{"ts": "2026-12-13T23:51:44", "endpoint": "serp/google/organic/live/advanced", "label": "serp AIO desktop islington town hall wedding photographer", "cost": 0.004, "running_total": 3.29277, "status": 20000}
+{"ts": "2026-12-13T23:51:52", "endpoint": "serp/google/organic/live/advanced", "label": "serp AIO desktop alternative wedding photographer london", "cost": 0.004, "running_total": 3.29677, "status": 20000}
+{"ts": "2026-12-13T23:53:08", "endpoint": "backlinks/backlinks/live", "label": "backlinks list ours one_per_domain", "cost": 0.02706, "running_total": 3.32383, "status": 20000}

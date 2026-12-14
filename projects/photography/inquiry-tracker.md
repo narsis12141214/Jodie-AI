@@ -1,30 +1,19 @@
 # Photography inquiry tracker: LIVE
 **Canonical state for every open inquiry and every booked client's next milestone.**
-Updated: 5 October 2026 (Steva paid in full, wedding-week questionnaire built, Yusuf reply sent). Jodie maintains this. It opens every morning brief.
+Updated: 13 December 2026 (Selina and Steva review-flow rows; Steva Christmas gift). Jodie maintains this. It opens every morning brief.
 Cadence and templates: `.claude/templates/inquiry-follow-up-playbook.md`
 
 ---
 
 ## ⚠️ OVERDUE TODAY
 
-| Who | Track | Last contact | Days | Touches missed | Action now |
-|---|---|---|---|---|---|
-| **Nicole & Ioannis** | A | 21 Sept (inquiry reply) | **8** | Day 2 email, Day 5 WhatsApp | CONFIRMED SILENT (Hadi, 29 Sept). Follow-up #1 drafted: `projects/photography/29-09-26/followups-nicole-margareth.md`. Send today, same thread. |
-| **Margareth & Liviu** | A | 21 Sept (discovery questions) | **8** | Day 2 email, Day 5 WhatsApp | CONFIRMED SILENT (Hadi, 29 Sept). Follow-up #1 drafted, ask deliberately shrunk to two questions. Send today, same thread. |
-
-Both confirmed silent by Hadi on 29 Sept. Drafts ready.
-
-**Also today:** Steva asked whether we hold public liability insurance (council park permit). We do. Reply drafted at `projects/photography/29-09-26/email-steva-public-liability.md`. ⚠️ Check the cover level against the council's stated minimum before sending.
+None. No open inquiry.
 
 ---
 
 ## OPEN INQUIRIES
 
-| Who | Date / event | Value | Track | Stage | Next touch | When |
-|---|---|---|---|---|---|---|
-| Nicole Wong & Ioannis Andoniou | 17 Jun 2027, Islington Town Hall → Underground → Royal Exchange → Waterhouse Project | The Bloom £2,300 (Glow £3,500 realistic) | A | Inquiry reply sent 21 Sept, The Bloom named, asked to hold the date | Follow-up #1 | **OVERDUE** |
-| Margareth Cartagena & Liviu Tudor | 24 May 2027 (Mon), Chelsea Old Town Hall. Wedding + pre-wedding | TBC, Glow-shaped if both | A | Discovery questions sent 21 Sept, no price yet | Follow-up #1 | **OVERDUE** |
-| **Yusuf Cakar & Melike** | **Fri 23 Oct 2026**, surprise proposal, Big Ben and Parliament. Window 21 to 26 Oct | Proposal collection from £680 (90 min) + floral setup £350 to £600. Video collections to follow | **B** | **Reply SENT 3 Oct.** Date held, morning recommended, £680 + £350-600 setup quoted, video collections held back pending his direction on flowers | Follow-up #1 (Track B: WhatsApp) | **Day 1 overdue. +90 533 041 0061** |
+None. Last inbound inquiry on record: Yusuf Cakar, 3 Oct 2026. Ten weeks without a new inquiry is the number behind the SEO and Google Business Profile work.
 
 ---
 
@@ -32,12 +21,8 @@ Both confirmed silent by Hadi on 29 Sept. Drafts ready.
 
 | Who | Event | Status | Next milestone | When |
 |---|---|---|---|---|
-| **Steva Alexander & Percy Jacks** | **Sat 10 Oct 2026, Bexleyheath historic house + park. The Bloom £2,300, 4 hrs** | **PAID IN FULL** (deposit 14 Aug, balance 5 Oct) | **Questionnaire out, answers needed Wed 7 Oct** | **5 DAYS. Draft: `projects/photography/05-10-26/questionnaire-steva-wedding-week.md`** |
-| | | | Planning conversation, 20 min | **Wed 7 or Thu 8 Oct.** Promised 13 Aug, never confirmed held. Questionnaire now carries most of it. |
-| | | | Plan + forecast + exact timings to her (also the 48h weather check) | **Thu 8 Oct** |
-| | | | ⚠️ Park permit: still an application as of 29 Sept | **Confirm by Wed 7 Oct or the park leaves the route** |
-| **Selina Khuu & Marli Oshlack** | Shot 12 Sept, Westminster. Grace collection, paid | 50 selections received 2 Oct ✅ Reply sent confirming delivery date | **Final gallery delivered** | **Fri 16 Oct, committed in writing** |
-| | | | **Review ask + referral ask** go IN the 16 Oct gallery email | Not a separate task. Template: `.claude/templates/delivery-email-standard-paragraphs.md`. Have the Google review link ready. First use of both paragraphs. |
+| **Selina Khuu & Marli Oshlack** | Shot 12 Sept, Westminster. Grace collection, paid | Final gallery delivered 16 Oct; access fault fixed 19 Oct; they replied with a short thank-you (Hadi, 13 Dec); website status unknown | **Standalone Google review ask (link on file: g.page/r/CXSGTE0HQeKgEAE/review)** | **Drafting 13 Dec (Copywriter). Hadi signs off the HTML, sends, logs here** |
+| **Steva Alexander & Percy Jacks** | Sat 10 Oct 2026, Bexleyheath. The Bloom £2,300, paid in full. Repeat client | Delivered (100 edited). Gallery email sent by Zizi WITHOUT the review paragraph (Hadi, 13 Dec). Additional-edit options (16 Oct) not taken; Hadi reads her as a little upset at the price | **Christmas gift email: 20 more edited photographs, no charge (prep `13-12-26/prep-steva-christmas-gift.md`). Review ask goes with the delivery of the 20, January** | **Drafting 13 Dec. Turnaround line needs Hadi's number before send** |
 
 ---
 
@@ -45,6 +30,9 @@ Both confirmed silent by Hadi on 29 Sept. Drafts ready.
 
 | Who | Outcome | Date | Why it matters |
 |---|---|---|---|
+| **Nicole Wong & Ioannis Andoniou** | **SILENT, closed.** Declined the seven-hour plan 3 Nov (eleven-course tasting menu, one 19:15 sitting), four hours rebuilt and sent 3 Nov, no reply. Hadi, 27 Nov: ghosted. | 12 Dec | 17 Jun 2027 wedding, Islington Town Hall. A one-line January close-out costs nothing. Hadi's call. |
+| **Margareth Cartagena & Liviu Tudor** | **SILENT, closed.** Discovery questions 21 Sept, follow-up drafted 29 Sept, send never confirmed. | 12 Dec | 24 May 2027, Chelsea Old Town Hall. Glow-shaped if it ever returns. |
+| **Yusuf Cakar & Melike** | **SILENT, closed.** Reply 3 Oct (date held, £680 + floral setup quoted), no answer; proposal date 23 Oct passed. Hadi, 27 Nov: ghosted. | 12 Dec | Track B lead never phoned. Same failure as Michael & Carly. |
 | **Arijit Deb & Raima Banerjee** | **LOST.** Said yes 21 Sept, asked for next steps, booking link sent, no payment, no reply. Shoot date 23 Sept passed. | 29 Sept | **Hadi's read (29 Sept): they opened the email, the link and the proposal, then went quiet. Their plans likely changed.** So this was probably a decision rather than an oversight, and a follow-up may not have converted it. What a day-1 call WOULD have done is tell us why, which is worth knowing. Still the Track C stage that killed LaMure, still no mechanism at the time. £680. |
 | **Michael Curtis & Carly** | **LOST.** Silent since our reply 4 Sept. Day-5 phone trigger written into the priorities file, never fired. Shoot dates 23/24 Sept passed. | 29 Sept | **Track B failure.** Fixed travel dates from Orlando. The one lead type where email alone never works, and email alone is what they got. £680. |
 | John Waite & Oksana Ryjouk | Silent since 24 Aug (36 days). 10 Jul 2027 wedding. Day-14 close-out never sent. | 29 Sept | Close out properly or leave dormant. Hadi's call. Wedding is 9 months out so a Track A close-out email costs nothing and may reopen it. |

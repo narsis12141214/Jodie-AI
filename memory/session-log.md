@@ -1,5 +1,10 @@
 # Session Log
 
+## 2026-12-13 into 14 (Sat evening to Mon 00:30: review flow drafted, DataForSEO research, plan re-ranked)
+Done: Notion dropped from the protocol; inquiry tracker closed to zero open (Nicole, Margareth, Yusuf silent); agency rows set aside by Hadi. SEO status read (6 clicks and 5,868 UK impressions in the 28 days to 11 Dec; elopement page's first 14 impressions; no crawl break). Copywriter: Selina review ask, Steva Christmas-gift email (20 edited photographs, turnaround line blocked), GBP product text in two variants; all pass copy_check; none sent yet. DataForSEO credentials in .env, tools/dataforseo.py built (cost log, cache, hard stop), first keyword, page-one and competitor pass for $3.32: real links 2 vs 9 to 50+, venue guides are the missing page type (Marylebone 2,400 a month, KD 0), primaries 50 a month, Business Profile already in the pack. Hadi agreed the re-ranked plan and gave his venue list (Old Marylebone, Wembley, Chelsea; East London excluded).
+Next: Monday brief with the weekly audit; Hadi's three sign-offs; SEO Expert brief for the Old Marylebone venue guide; Top linking sites export; 16 Dec read.
+Pipeline: no open inquiries (three closed as silent); Steva and Selina in the review flow; agency rows parked by Hadi, not closed.
+
 ## 2026-12-09 (Wed, after midnight: ElevenLabs badge)
 Done: Hadi relayed ElevenLabs support (dashboard strips disable_banner on publish; use the embed attribute). Verified no released widget build reads that attribute; shipped a loader that fetches the agent's public widget config, flips the flag and passes it via override-config, falling back to the plain load on failure; blog page 2 moved to the same lazy loader; verified live on all 27 pages at 412 and 1440; Hadi confirmed the badge is gone.
 Next: GBP review flow (Selina first); Old Marylebone photos; SEO Expert Yana H2 row and 16 Dec read; authority-asks guide when Hadi has time; alt pass.

@@ -242,13 +242,13 @@ Read @context/decisions.md
 Read @memory/session-log.md (last 3 entries only)
 Read @context/goals.md — pull today's tasks from both 60-day plans
 Produce the morning brief (shared/admin) — including 60-day plan tasks
-Push today's tasks to Notion → Daily Operations → Today's Tasks
+(Notion push PAUSED, Hadi 12 Dec 2026: not in use for now. No push, no Notion line in the brief.)
 State today's top priority before doing anything else
 
 WHEN HADI SAYS "let's call it a day":
 
 1. Run the shutdown review (shared/admin)
-2. Push EOD summary to Notion → Daily Operations → EOD Summary
+2. (Notion EOD push PAUSED, 12 Dec 2026. Skip.)
 3. Update @context/current-priorities.md — mark completed, add carry-forwards, update pipeline
 4. Append to @memory/session-log.md — 3 lines max (done / next / pipeline changes)
 5. Log any quality issues to @memory/quality-log.md
@@ -262,8 +262,7 @@ Never start work without reading context first
 Never end a session without completing the full shutdown sequence
 Pipeline status must always reflect reality, not hope
 Always identify which business a request belongs to before acting
-Always push Today's Tasks to Notion at session start
-Always push EOD Summary to Notion before closing
+Notion pushes are PAUSED (Hadi, 12 Dec 2026). Reinstate only when Hadi says so; IDs stay in context/notion-ids.md
 
 
 Archives

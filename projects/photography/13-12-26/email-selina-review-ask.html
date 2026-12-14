@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Selina and Marli Review Ask</title>
+<style>
+  :root{
+    --cream:#FBF6EE; --cream-dk:#F3EBDD; --charcoal:#1A1613; --ink:#2A2320;
+    --body:#3A322D; --gold:#B8945A; --gold-dk:#8F6E3A; --taupe:#8A7A6D;
+    --hair:#E4D8C6; --white:#fff; --warn:#8a3a2a; --warn-bg:#fdf3f0;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+    --serif:ui-serif,Georgia,"Iowan Old Style","Times New Roman",serif;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--cream); color:var(--body);
+    font:16px/1.65 var(--sans); -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:780px; margin:0 auto; padding:0 16px 80px}
+
+  header{
+    background:var(--charcoal); color:var(--cream); margin:0 -16px 28px;
+    padding:26px 24px 22px; border-bottom:2px solid var(--gold);
+  }
+  header .eyebrow{
+    font-size:11px; letter-spacing:.18em; text-transform:uppercase;
+    color:var(--gold); margin:0 0 8px;
+  }
+  header h1{font:600 24px/1.25 var(--serif); margin:0 0 10px; color:var(--cream)}
+  header .facts{font-size:13px; color:#C9BDAD; margin:0}
+  header .facts b{color:var(--cream)}
+
+  .bar{
+    display:flex; flex-wrap:wrap; gap:10px; align-items:center;
+    margin:0 0 22px;
+  }
+  button{
+    font:600 13px/1 var(--sans); letter-spacing:.02em;
+    padding:11px 16px; border-radius:3px; cursor:pointer;
+    border:1px solid var(--gold-dk); background:var(--charcoal); color:var(--cream);
+    transition:background .15s, transform .05s;
+  }
+  button:hover{background:#2a241f}
+  button:active{transform:translateY(1px)}
+  button.ghost{background:transparent; color:var(--ink); border-color:var(--hair)}
+  button.ghost:hover{background:var(--cream-dk)}
+  .hint{font-size:12.5px; color:var(--taupe)}
+
+  .label{
+    font-size:11px; letter-spacing:.16em; text-transform:uppercase;
+    color:var(--gold-dk); margin:0 0 7px; font-weight:600;
+  }
+  .subject{
+    background:var(--white); border:1px solid var(--hair);
+    border-left:3px solid var(--gold); padding:12px 14px;
+    font:15px/1.4 var(--serif); color:var(--ink); margin:0 0 26px;
+  }
+
+  /* the region that gets copied */
+  #email{
+    background:var(--white); border:1px solid var(--hair);
+    padding:34px 36px; font:16.5px/1.72 var(--serif); color:var(--ink);
+  }
+  #email p{margin:0 0 15px}
+  #email p:last-child{margin-bottom:0}
+  #email strong{color:var(--charcoal)}
+  #email .grp{
+    font:600 12px/1 var(--sans); letter-spacing:.14em; text-transform:uppercase;
+    color:var(--gold-dk); margin:30px 0 14px; padding-top:18px;
+    border-top:1px solid var(--hair);
+  }
+  #email ol{margin:0 0 15px; padding-left:24px}
+  #email ol li{margin:0 0 13px; padding-left:4px}
+  #email .opt{color:var(--taupe); font-style:italic}
+  #email hr{border:0; border-top:1px solid var(--hair); margin:26px 0}
+  #email .sig{margin-top:22px}
+
+  details.notes{
+    margin:34px 0 0; background:var(--cream-dk);
+    border:1px solid var(--hair); border-radius:3px;
+  }
+  details.notes>summary{
+    cursor:pointer; padding:14px 18px; font:600 13px/1 var(--sans);
+    letter-spacing:.04em; color:var(--ink); list-style:none;
+  }
+  details.notes>summary::-webkit-details-marker{display:none}
+  details.notes>summary::before{content:"▸ "; color:var(--gold-dk)}
+  details.notes[open]>summary::before{content:"▾ "}
+  details.notes .inner{padding:0 18px 18px; font-size:14.5px}
+  details.notes h3{
+    font:600 13px/1.3 var(--sans); letter-spacing:.03em;
+    color:var(--charcoal); margin:18px 0 6px;
+  }
+  details.notes p{margin:0 0 10px}
+  details.notes ul{margin:0 0 10px; padding-left:20px}
+  details.notes li{margin:0 0 5px}
+  .flag{
+    background:var(--warn-bg); border-left:3px solid var(--warn);
+    padding:11px 14px; margin:0 0 12px; font-size:14px; color:#5a2a1e;
+  }
+  .flag b{color:var(--warn)}
+  .tl{width:100%; border-collapse:collapse; margin:0 0 12px; font-size:14px}
+  .tl td{padding:6px 10px 6px 0; border-bottom:1px solid var(--hair); vertical-align:top}
+  .tl td:first-child{white-space:nowrap; font-weight:600; color:var(--charcoal); width:1%}
+
+  .toast{
+    position:fixed; left:50%; bottom:26px; transform:translateX(-50%) translateY(14px);
+    background:var(--charcoal); color:var(--cream); padding:12px 20px;
+    border-radius:3px; font:600 13px/1 var(--sans); border:1px solid var(--gold-dk);
+    opacity:0; pointer-events:none; transition:opacity .2s, transform .2s; z-index:9;
+  }
+  .toast.on{opacity:1; transform:translateX(-50%) translateY(0)}
+
+  @media (max-width:560px){
+    #email{padding:24px 20px; font-size:16px}
+    header h1{font-size:21px}
+  }
+  @media print{
+    body{background:#fff}
+    header{background:#fff; color:#000; border-bottom:1px solid #000}
+    header h1,header .facts b{color:#000}
+    .bar,.toast,details.notes{display:none}
+    #email{border:0; padding:0}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap" style="padding-bottom:0">
+    <p class="eyebrow">Hadi Photography London</p>
+    <h1>Selina and Marli: Google review ask</h1>
+    <p class="facts">
+      Selina &amp; Marli &nbsp;·&nbsp; couples session 12 Sept, Westminster, Grace collection<br>
+      Gallery delivered 16 Oct, access fixed 19 Oct &nbsp;·&nbsp; reply on the existing gallery thread, to both
+      &nbsp;·&nbsp; <b>one ask, one link, nothing offered</b>
+    </p>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <div class="bar">
+    <button id="copyBtn">Copy the email</button>
+    <button class="ghost" id="selBtn">Select it instead</button>
+    <span class="hint">Referral sentence is in by default. Strike it if you prefer.</span>
+  </div>
+
+  <p class="label">Subject line</p>
+  <p class="subject">Keep the existing gallery thread subject. Do not start a new one.</p>
+
+  <p class="label">The email</p>
+
+  <div id="email">
+    <p>Hi Selina and Marli,</p>
+
+    <p>Selina, you told me before the shoot that the two of you are always like two kids together.
+    We had a great time with you both by the river that evening, and I hope you see it in the
+    photographs.</p>
+
+    <p>One small thing, and only if the photographs are what you hoped for. A few honest lines on
+    Google is how the next couple finds me, and it matters more than anything I could say about
+    myself. It takes two minutes, and here is the link:</p>
+
+    <p><a href="https://g.page/r/CXSGTE0HQeKgEAE/review">https://g.page/r/CXSGTE0HQeKgEAE/review</a></p>
+
+    <p>If you know anyone planning a day in London, wedding, elopement, engagement or just the two of
+    them, I would be glad to meet them.</p>
+
+    <p class="sig">Warmly,<br>Hadi</p>
+  </div>
+
+  <details class="notes">
+    <summary>Internal notes, not part of the email</summary>
+    <div class="inner">
+      <h3>Before you send</h3>
+      <ul>
+        <li><b>Send to both</b>, on the existing gallery thread, so it sits under the 16 October delivery.</li>
+        <li><b>Referral sentence:</b> in by default, because you did not answer. Strike the last paragraph before the sign-off if you prefer one ask only.</li>
+        <li><b>"We had a great time"</b> is your own debrief line from 13 September. "We" is true because your assistant was there; change to "I" if you would rather it be you alone.</li>
+        <li>Tap the link once on the preview to check it opens the review box on your profile.</li>
+      </ul>
+
+      <h3>Why it is worded this way</h3>
+      <ul>
+        <li><b>Her own line handed back.</b> "We're always like two kids together" is what Selina wrote in her questionnaire. Only you could send it, which is what makes the email read as yours and not a template.</li>
+        <li><b>The ask stays conditional.</b> Their reply after 19 October was a short thank-you with no words we can quote, so the email does not claim they love the photographs.</li>
+        <li><b>Nothing about October.</b> No second apology for the access fault, no mention of the eight weeks, no mention of their website. The fault was fixed and closed on 19 October.</li>
+        <li><b>Nothing offered.</b> A review with anything attached breaks Google's rules.</li>
+        <li><b>"Whenever you like" was dropped</b> from the template line: it sits too close to "whenever you're ready", and the email should end on the ask.</li>
+        <li><b>The link is on its own line</b> so a full stop cannot break it on a phone.</li>
+      </ul>
+
+      <h3>After it goes</h3>
+      <p>Log it in the inquiry tracker the day it is sent. Steva's review ask goes with the delivery of her twenty, not in the gift email.</p>
+    </div>
+  </details>
+
+</div>
+
+<div class="toast" id="toast">Copied</div>
+
+<script>
+(function(){
+  var email = document.getElementById('email');
+  var toast = document.getElementById('toast');
+  var t;
+
+  function say(msg){
+    toast.textContent = msg;
+    toast.classList.add('on');
+    clearTimeout(t);
+    t = setTimeout(function(){ toast.classList.remove('on'); }, 1900);
+  }
+
+  function selectEmail(){
+    var r = document.createRange();
+    r.selectNodeContents(email);
+    var s = window.getSelection();
+    s.removeAllRanges();
+    s.addRange(r);
+    return r;
+  }
+
+  // Plain-text version, for clients that strip formatting.
+  function plain(){
+    var out = [];
+    email.childNodes.forEach(function(n){
+      if(n.nodeType !== 1) return;
+      if(n.tagName === 'P'){
+        out.push(n.textContent.replace(/\s+/g,' ').trim());
+      } else if(n.tagName === 'OL'){
+        var start = parseInt(n.getAttribute('start') || '1', 10);
+        n.querySelectorAll('li').forEach(function(li, i){
+          out.push((start + i) + '. ' + li.textContent.replace(/\s+/g,' ').trim());
+        });
+      } else if(n.tagName === 'HR'){
+        out.push('');
+      }
+    });
+    return out.join('\n\n');
+  }
+
+  function legacyCopy(){
+    selectEmail();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch(e){ ok = false; }
+    if(ok){
+      window.getSelection().removeAllRanges();
+      say('Copied');
+    } else {
+      say('Selected. Press Cmd+C');
+    }
+  }
+
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var html = email.innerHTML;
+    if(window.ClipboardItem && navigator.clipboard && navigator.clipboard.write){
+      navigator.clipboard.write([new ClipboardItem({
+        'text/html':  new Blob([html],   {type:'text/html'}),
+        'text/plain': new Blob([plain()],{type:'text/plain'})
+      })]).then(function(){ say('Copied'); }, legacyCopy);
+    } else {
+      legacyCopy();
+    }
+  });
+
+  document.getElementById('selBtn').addEventListener('click', function(){
+    selectEmail();
+    say('Selected. Press Cmd+C');
+  });
+})();
+</script>
+</body>
+</html>

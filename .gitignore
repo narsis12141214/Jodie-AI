@@ -19,3 +19,9 @@ projects/photography/27-11-26/rebuild/fonts/
 projects/photography/27-11-26/rebuild/wp-content/
 projects/photography/02-12-26/wp-rescue/media/
 .wrangler/
+
+# DataForSEO raw API responses (large JSON cache; the reports built from them are committed)
+**/dataforseo-raw/
+
+# Editor settings (local)
+.vscode/
