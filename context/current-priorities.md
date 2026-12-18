@@ -1,9 +1,22 @@
 # Current Priorities
 
-Last updated: 2026-12-14 (Monday, 00:30, at close)
+Last updated: 2026-12-18 (Friday, 00:10, at close of the Thursday 17 Dec session)
 Note: Window 3 targets still not formally set. Window 2 never got a final read.
 
-## MONDAY 14 DECEMBER
+## FRIDAY 18 DECEMBER
+
+**Closed Thu 17 Dec just after midnight. Hadi: "I'll come back to this tomorrow." No session ran 14 to 16 Dec. Open with:**
+1. **Hadi's three sign-offs, now five days waiting, nothing sent:** Steva's turnaround number for the twenty, then the gift email; Selina's review ask; the GBP product picks (name 1 or 2, description A or B, Product or Update). Files in `projects/photography/13-12-26/`. Log each as sent in the tracker.
+2. **Old Marylebone venue guide, brief DELIVERED** (`17-12-26/prep-old-marylebone-venue-guide.md/.html`, sections G and J first). Needs Hadi's "yes to all five": outline (G), title A ("Old Marylebone Town Hall Wedding: Rooms, Fees, Photos | Hadi"), guide published in full before any Love My Dress pitch of the same wedding, the "collections from £1,400" line, the trims to the two elopement posts' Marylebone sections (L2, L5). Then his voice note (12 prompts in section J; the first five unblock most: consent and date, room and guests, the day in order, the confetti on the steps, Regent's Park after) and 25 to 40 photographs in day order. Then Copywriter deck, preview, fit checks, ship and index by 5 Jan; judge about 14 Apr 2027; kill condition under 130 UK impressions on Marylebone queries in 90 days. Primary "marylebone town hall wedding" 2,400 a month, KD 0, our baseline zero in 480 days. Edge over the three ranking guides: the council's 2026-27 fees (from £953 and £1,023; competitors still say about £800) and a plain answer on photographing inside.
+3. **Venue list** (`17-12-26/venue-list-17-dec.md`): Islington Town Hall 1,600 a month KD 0 (bigger than Chelsea; homepage says Hadi shot there: which couple?); Chelsea Old Town Hall 480 to 1,600; Wembley Town Hall has been a school since 2015, ceremonies now at Brent Civic Centre, 50 a month (which building and which year was Hadi's Wembley wedding? the homepage block names "Wembley Town Hall"); Asylum Chapel 90. Order after Marylebone: Islington, Chelsea, then only venues with a real wedding.
+4. **Hadi, small and quick:** URL Inspection on the couples guide (`/blog/london-couples-photography-everything-you-need-to-know-before-booking-a-shoot-2026-guide/`: 6 UK impressions in 28 days vs 121; screenshot of indexing status and Google-selected canonical); where the `/booking` link lives (Instagram bio or the Business Profile booking button) so it points straight at `/contact`; the Search Console "Top linking sites" export (due 14 Dec); one test submission of the contact form to confirm it lands on the new `/thank-you`.
+5. **Shipped 17 Dec:** `/booking` to `/contact` 301 (32 people had hit the 404 from an outside link since 4 Dec); `/thank-you` rebuilt and live (noindex; Copywriter deck `17-12-26/copy-deck-thank-you.md`; build script `17-12-26/build_thank_you.py`; the old page was unrecoverable). `tools/md2html.py` now in the repo. Reads on file: `17-12-26/seo-read-17-dec.md` (first readable week: nothing broken; homepage 3,322 impressions and 6 clicks vs 4,881 and 10, the slide pre-dates the ship; elopement page 36 vs 0; engagement page 1,350 vs 979; homepage still 100% of the wedding head terms and about 54% of the elopement primaries; next read 6 Jan) and `17-12-26/404-read-17-dec.md`.
+6. **Jodie's queue:** fix `tools/dataforseo.py bulk_volume()` (calls a path that does not exist; charged nothing); the best-places post's banned line "the next step is a conversation" and "cinematic" in its author line (own copy pass); the unsourced "most iconic wedding venue in the United Kingdom" and "thousands of ceremonies" claims in three posts (leave with the Marylebone trims); the contact page's pre-lock intro ("Your dream day begins here!", an em dash in the quote block) for a copy pass; the quality-log Patterns table (last reviewed June). Dubsado auto-reply: later, with Hadi's move to Click.
+7. **Carried:** the five authority asks before Christmas (seven days left; only realistic in one sitting together), MyWed and Fearless terms; Yana post H2 row; alt pass (Anne 30, homepage 34); proposal page brief after Marylebone; GBP photos towards 100, extra categories, the address question; Steva's review ask with the January delivery of the twenty.
+
+---
+
+## MONDAY 14 DECEMBER (SUPERSEDED)
 
 **Closed Mon 14 Dec 00:30. Hadi: "we will start in the morning tomorrow." The Monday brief includes the weekly quality audit. Open with:**
 1. **Three sign-offs owed from Sunday night, nothing sent yet:** Steva's turnaround number for the twenty, then the gift email; Selina's review ask; the GBP product picks (name 1 or 2, description A or B, Product or Update). Files in `projects/photography/13-12-26/`. Log each as sent in the tracker.
